@@ -1,0 +1,2825 @@
+{
+  "metadata": {
+    "deskripsi": "Kamus pasangan kata tidak baku -> baku untuk Cekdeh Lapis 1 (EXT-E-06, Bab IV EYD V, dan KBBI).",
+    "versi": "1.0.0",
+    "cara_menambah": [
+      "1. Buka berkas data/kamus/kata_baku.json dengan editor teks.",
+      "2. Tambahkan entri baru di dalam objek \"entri\" dengan huruf kecil semua sebagai kunci (kata tidak baku).",
+      "3. Isi \"baku\" (kata baku), \"kategori\" (mis. \"Kata Tidak Baku\" atau \"Unsur Serapan\"), dan \"rujukan\" (mis. \"KBBI / EYD V Bab IV\").",
+      "4. Jangan memasukkan kata yang bersifat homonim sah (mis. masa, rubah, sarat, bis, mengkaji) agar tidak memicu salah deteksi.",
+      "5. Simpan berkas dengan pengodean UTF-8, lalu jalankan pytest untuk memastikan kamus tetap valid."
+    ]
+  },
+  "entri": {
+    "abjat": {
+      "baku": "abjad",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab I.G.2 / KBBI"
+    },
+    "accesori": {
+      "baku": "aksesori",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.14"
+    },
+    "adzan": {
+      "baku": "azan",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "afdol": {
+      "baku": "afdal",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.33"
+    },
+    "ajeg": {
+      "baku": "ajek",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "akherat": {
+      "baku": "akhirat",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.40 / KBBI"
+    },
+    "akhlaq": {
+      "baku": "akhlak",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.63 / KBBI"
+    },
+    "akomodir": {
+      "baku": "akomodasi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "KBBI"
+    },
+    "aktifasi": {
+      "baku": "aktivasi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "aktifis": {
+      "baku": "aktivis",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "aktifitas": {
+      "baku": "aktivitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "aktifitasnya": {
+      "baku": "aktivitasnya",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "aktip": {
+      "baku": "aktif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "aktuil": {
+      "baku": "aktual",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "alenia": {
+      "baku": "alinea",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.27"
+    },
+    "alokir": {
+      "baku": "alokasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "alternatip": {
+      "baku": "alternatif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "amandemen": {
+      "baku": "amendemen",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ambeyen": {
+      "baku": "ambeien",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ambulan": {
+      "baku": "ambulans",
+      "kategori": "Unsur Serapan",
+      "rujukan": "KBBI"
+    },
+    "amien": {
+      "baku": "amin",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "amphibi": {
+      "baku": "amfibi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.57 / KBBI"
+    },
+    "analisa": {
+      "baku": "analisis",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "analisanya": {
+      "baku": "analisisnya",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "analisir": {
+      "baku": "analisis",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "anggerik": {
+      "baku": "anggrek",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "angota": {
+      "baku": "anggota",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "antar-golongan": {
+      "baku": "antargolongan",
+      "kategori": "Kata Turunan",
+      "rujukan": "EYD V Bab II.B.1.b"
+    },
+    "antopologi": {
+      "baku": "antropologi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "antri": {
+      "baku": "antre",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "antrian": {
+      "baku": "antrean",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "anugrah": {
+      "baku": "anugerah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "apartement": {
+      "baku": "apartemen",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "aplikatip": {
+      "baku": "aplikatif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "apotheek": {
+      "baku": "apotek",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.28"
+    },
+    "apotik": {
+      "baku": "apotek",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.28 / KBBI"
+    },
+    "apotiknya": {
+      "baku": "apoteknya",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.28 / KBBI"
+    },
+    "aquarium": {
+      "baku": "akuarium",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.62"
+    },
+    "aritmatika": {
+      "baku": "aritmetika",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "asesori": {
+      "baku": "aksesori",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.14 / KBBI"
+    },
+    "asesoris": {
+      "baku": "aksesori",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.14 / KBBI"
+    },
+    "assalamualaikum": {
+      "baku": "asalamualaikum",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.3 / KBBI"
+    },
+    "asterik": {
+      "baku": "asterisk",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "astronot": {
+      "baku": "astronaut",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "atheis": {
+      "baku": "ateis",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.73 / KBBI"
+    },
+    "atlit": {
+      "baku": "atlet",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "atmosfir": {
+      "baku": "atmosfer",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "automatis": {
+      "baku": "otomatis",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "azas": {
+      "baku": "asas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.65 / KBBI"
+    },
+    "azazi": {
+      "baku": "asasi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.65 / KBBI"
+    },
+    "bahwasannya": {
+      "baku": "bahwasanya",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "baligh": {
+      "baku": "balig",
+      "kategori": "Unsur Serapan",
+      "rujukan": "KBBI"
+    },
+    "balsam": {
+      "baku": "balsem",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "bandrol": {
+      "baku": "banderol",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "barokah": {
+      "baku": "berkah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "batalyon": {
+      "baku": "batalion",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "batere": {
+      "baku": "baterai",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "bathin": {
+      "baku": "batin",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.73 / KBBI"
+    },
+    "bazaar": {
+      "baku": "bazar",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.5 / KBBI"
+    },
+    "bebrapa": {
+      "baku": "beberapa",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "bedug": {
+      "baku": "beduk",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "belom": {
+      "baku": "belum",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "benahin": {
+      "baku": "benahi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "bener": {
+      "baku": "benar",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "beneran": {
+      "baku": "sungguhan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "beraktifitas": {
+      "baku": "beraktivitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "berantem": {
+      "baku": "bertengkar",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "berazas": {
+      "baku": "berasas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.65 / KBBI"
+    },
+    "berazaskan": {
+      "baku": "berasaskan",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.65 / KBBI"
+    },
+    "beresiko": {
+      "baku": "berisiko",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "berfikir": {
+      "baku": "berpikir",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "berijin": {
+      "baku": "berizin",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "beritahu": {
+      "baku": "beri tahu",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a / KBBI"
+    },
+    "berkwalitas": {
+      "baku": "berkualitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.62 / KBBI"
+    },
+    "bermilyar": {
+      "baku": "bermiliar",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "bernafas": {
+      "baku": "bernapas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "berobah": {
+      "baku": "berubah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "berpraktek": {
+      "baku": "berpraktik",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "bertandatangan": {
+      "baku": "bertanda tangan",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.d"
+    },
+    "bertanggungjawab": {
+      "baku": "bertanggung jawab",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.d"
+    },
+    "bertepuktangan": {
+      "baku": "bertepuk tangan",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.d"
+    },
+    "berterimakasih": {
+      "baku": "berterima kasih",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.d"
+    },
+    "bgt": {
+      "baku": "sangat",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "biadap": {
+      "baku": "biadab",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "billiard": {
+      "baku": "biliar",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "bioskup": {
+      "baku": "bioskop",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.52 / KBBI"
+    },
+    "birahi": {
+      "baku": "berahi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "bkn": {
+      "baku": "bukan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "blangko": {
+      "baku": "blanko",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "blm": {
+      "baku": "belum",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "bln": {
+      "baku": "bulan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "bolpoint": {
+      "baku": "bolpoin",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "bonafid": {
+      "baku": "bonafide",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "briliant": {
+      "baku": "brilian",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "budget": {
+      "baku": "bujet",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "budidaya": {
+      "baku": "budi daya",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a / KBBI"
+    },
+    "buget": {
+      "baku": "bujet",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "burokrasi": {
+      "baku": "birokrasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "cabe": {
+      "baku": "cabai",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "capek": {
+      "baku": "lelah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "catering": {
+      "baku": "katering",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.11 / KBBI"
+    },
+    "cenderamata": {
+      "baku": "cendera mata",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a"
+    },
+    "cendikiawan": {
+      "baku": "cendekiawan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "cengkram": {
+      "baku": "cengkeram",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "cengkrama": {
+      "baku": "cengkerama",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ceritera": {
+      "baku": "cerita",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "cidera": {
+      "baku": "cedera",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "coklat": {
+      "baku": "cokelat",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "cuman": {
+      "baku": "cuma",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "da'wah": {
+      "baku": "dakwah",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.23"
+    },
+    "dapet": {
+      "baku": "dapat",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "daptar": {
+      "baku": "daftar",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "defenisi": {
+      "baku": "definisi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "dekoratip": {
+      "baku": "dekoratif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "dekrit": {
+      "baku": "dekret",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "derajad": {
+      "baku": "derajat",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "desaian": {
+      "baku": "desain",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "deskriptip": {
+      "baku": "deskriptif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "deterjen": {
+      "baku": "detergen",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "detil": {
+      "baku": "detail",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.8 / KBBI"
+    },
+    "devinisi": {
+      "baku": "definisi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "dgn": {
+      "baku": "dengan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "diagnosa": {
+      "baku": "diagnosis",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "diaktipasi": {
+      "baku": "diaktivasi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "dianalisa": {
+      "baku": "dianalisis",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "diijinkan": {
+      "baku": "diizinkan",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "dikoordinir": {
+      "baku": "dikoordinasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "dilegalisir": {
+      "baku": "dilegalisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "dilipat-gandakan": {
+      "baku": "dilipatgandakan",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.c"
+    },
+    "diminimalisir": {
+      "baku": "diminimalisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "diobah": {
+      "baku": "diubah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "diperjual-belikan": {
+      "baku": "diperjualbelikan",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.c"
+    },
+    "dipertanggung-jawabkan": {
+      "baku": "dipertanggungjawabkan",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.c"
+    },
+    "dipraktekkan": {
+      "baku": "dipraktikkan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "dipungkiri": {
+      "baku": "dimungkiri",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "direkturisasi": {
+      "baku": "restrukturisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "dirobah": {
+      "baku": "diubah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "dirubah": {
+      "baku": "diubah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "disalah-gunakan": {
+      "baku": "disalahgunakan",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.c"
+    },
+    "diskripsi": {
+      "baku": "deskripsi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "diskriptif": {
+      "baku": "deskriptif",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "disyahkan": {
+      "baku": "disahkan",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.65 / KBBI"
+    },
+    "ditindak-lanjuti": {
+      "baku": "ditindaklanjuti",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.c"
+    },
+    "dlm": {
+      "baku": "dalam",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "do'a": {
+      "baku": "doa",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "dollar": {
+      "baku": "dolar",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.3 / KBBI"
+    },
+    "donatur": {
+      "baku": "donator",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "drajat": {
+      "baku": "derajat",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "dramatisir": {
+      "baku": "dramatisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "duren": {
+      "baku": "durian",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "dutabesar": {
+      "baku": "duta besar",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a"
+    },
+    "dzalim": {
+      "baku": "zalim",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "dzat": {
+      "baku": "zat",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "dzuhur": {
+      "baku": "zuhur",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "efektifitas": {
+      "baku": "efektivitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "efektip": {
+      "baku": "efektif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "eksekutip": {
+      "baku": "eksekutif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.87 / KBBI"
+    },
+    "ekslusif": {
+      "baku": "eksklusif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.89 / KBBI"
+    },
+    "eksport": {
+      "baku": "ekspor",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ekstra-kurikuler": {
+      "baku": "ekstrakurikuler",
+      "kategori": "Kata Turunan",
+      "rujukan": "EYD V Bab II.B.1.b"
+    },
+    "ekstrim": {
+      "baku": "ekstrem",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ekwivalen": {
+      "baku": "ekuivalen",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.80 / KBBI"
+    },
+    "elit": {
+      "baku": "elite",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "emang": {
+      "baku": "memang",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "enggak": {
+      "baku": "tidak",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ensiklopedi": {
+      "baku": "ensiklopedia",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ensklopedia": {
+      "baku": "ensiklopedia",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "esay": {
+      "baku": "esai",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "esklusif": {
+      "baku": "eksklusif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.89 / KBBI"
+    },
+    "essai": {
+      "baku": "esai",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "export": {
+      "baku": "ekspor",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "faham": {
+      "baku": "paham",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "faksimili": {
+      "baku": "faksimile",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "familier": {
+      "baku": "familiar",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "fardhu": {
+      "baku": "fardu",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.2 / KBBI"
+    },
+    "fariasi": {
+      "baku": "variasi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "fihak": {
+      "baku": "pihak",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "fikir": {
+      "baku": "pikir",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "fikiran": {
+      "baku": "pikiran",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "formil": {
+      "baku": "formal",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "fotocopy": {
+      "baku": "fotokopi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "frekwensi": {
+      "baku": "frekuensi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.62 / KBBI"
+    },
+    "frustasi": {
+      "baku": "frustrasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "gak": {
+      "baku": "tidak",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "garisbawahi": {
+      "baku": "garis bawahi",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.d"
+    },
+    "ghaib": {
+      "baku": "gaib",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.36 / KBBI"
+    },
+    "ghibah": {
+      "baku": "gibah",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.36 / KBBI"
+    },
+    "gimana": {
+      "baku": "bagaimana",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "gini": {
+      "baku": "begini",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "gisi": {
+      "baku": "gizi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "gitu": {
+      "baku": "begitu",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "gladi": {
+      "baku": "geladi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "goncang": {
+      "baku": "guncang",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "greget": {
+      "baku": "gereget",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "gubug": {
+      "baku": "gubuk",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "hadits": {
+      "baku": "hadis",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "hakekat": {
+      "baku": "hakikat",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.40 / KBBI"
+    },
+    "hakekatnya": {
+      "baku": "hakikatnya",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.40 / KBBI"
+    },
+    "handal": {
+      "baku": "andal",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "hapal": {
+      "baku": "hafal",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "haqiqat": {
+      "baku": "hakikat",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.63 / KBBI"
+    },
+    "hembus": {
+      "baku": "embus",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "hempas": {
+      "baku": "empas",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "hidrolik": {
+      "baku": "hidraulik",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.9 / KBBI"
+    },
+    "hierarkhi": {
+      "baku": "hierarki",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "himbau": {
+      "baku": "imbau",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "himbauan": {
+      "baku": "imbauan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "hipotesa": {
+      "baku": "hipotesis",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.25 / KBBI"
+    },
+    "hirarki": {
+      "baku": "hierarki",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "hisap": {
+      "baku": "isap",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "hobby": {
+      "baku": "hobi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "horisontal": {
+      "baku": "horizontal",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "hutang": {
+      "baku": "utang",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "i'tikad": {
+      "baku": "iktikad",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.3"
+    },
+    "ibukota": {
+      "baku": "ibu kota",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a"
+    },
+    "ijasah": {
+      "baku": "ijazah",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.44 / KBBI"
+    },
+    "ijin": {
+      "baku": "izin",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "ijinkan": {
+      "baku": "izinkan",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "ijinnya": {
+      "baku": "izinnya",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "iklas": {
+      "baku": "ikhlas",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "indera": {
+      "baku": "indra",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "inisiatip": {
+      "baku": "inisiatif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "inopasi": {
+      "baku": "inovasi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "instrument": {
+      "baku": "instrumen",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "inteligen": {
+      "baku": "intelijen",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "intensip": {
+      "baku": "intensif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "interen": {
+      "baku": "intern",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "intermezo": {
+      "baku": "intermeso",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "intropeksi": {
+      "baku": "introspeksi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "isteri": {
+      "baku": "istri",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "istighfar": {
+      "baku": "istigfar",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.36 / KBBI"
+    },
+    "itikad": {
+      "baku": "iktikad",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.3 / KBBI"
+    },
+    "jadual": {
+      "baku": "jadwal",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.84 / KBBI"
+    },
+    "jahiliyah": {
+      "baku": "jahiliah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "jamaah": {
+      "baku": "jemaah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "jaman": {
+      "baku": "zaman",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "jamannya": {
+      "baku": "zamannya",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "jenasah": {
+      "baku": "jenazah",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "jendral": {
+      "baku": "jenderal",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "jgn": {
+      "baku": "jangan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "jinah": {
+      "baku": "zina",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.94 / KBBI"
+    },
+    "jizim": {
+      "baku": "jisim",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "jln": {
+      "baku": "jalan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "jogging": {
+      "baku": "joging",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.3 / KBBI"
+    },
+    "jum'at": {
+      "baku": "Jumat",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "EYD V Bab I.F.13 / KBBI"
+    },
+    "kaedah": {
+      "baku": "kaidah",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.2 / KBBI"
+    },
+    "kaffah": {
+      "baku": "kafah",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.3"
+    },
+    "kalo": {
+      "baku": "kalau",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kambinghitam": {
+      "baku": "kambing hitam",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a"
+    },
+    "kaos": {
+      "baku": "kaus",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "karir": {
+      "baku": "karier",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "karna": {
+      "baku": "karena",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "katagori": {
+      "baku": "kategori",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "keadan": {
+      "baku": "keadaan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kedele": {
+      "baku": "kedelai",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kemaren": {
+      "baku": "kemarin",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kendor": {
+      "baku": "kendur",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kenpo": {
+      "baku": "kempo",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.48"
+    },
+    "kerjasama": {
+      "baku": "kerja sama",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a / KBBI"
+    },
+    "kesatria": {
+      "baku": "ksatria",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ketidak-adilan": {
+      "baku": "ketidakadilan",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.c"
+    },
+    "ketidak-pastian": {
+      "baku": "ketidakpastian",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.c"
+    },
+    "ketidak-sesuaian": {
+      "baku": "ketidaksesuaian",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.c"
+    },
+    "ketrampilan": {
+      "baku": "keterampilan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kharisma": {
+      "baku": "karisma",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.16 / KBBI"
+    },
+    "khiyanat": {
+      "baku": "khianat",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.93 / KBBI"
+    },
+    "khusu": {
+      "baku": "khusyuk",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "khutbah": {
+      "baku": "khotbah",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "klu": {
+      "baku": "kalau",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kmrn": {
+      "baku": "kemarin",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kofein": {
+      "baku": "kafein",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "komersil": {
+      "baku": "komersial",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "komoditi": {
+      "baku": "komoditas",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "komplek": {
+      "baku": "kompleks",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.87 / KBBI"
+    },
+    "komplit": {
+      "baku": "komplet",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "komprehenship": {
+      "baku": "komprehensif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "konektifitas": {
+      "baku": "konektivitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "konggres": {
+      "baku": "kongres",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.49 / KBBI"
+    },
+    "kongkret": {
+      "baku": "konkret",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "konkrit": {
+      "baku": "konkret",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "konperensi": {
+      "baku": "konferensi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "konsekwen": {
+      "baku": "konsekuen",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.79 / KBBI"
+    },
+    "konsekwensi": {
+      "baku": "konsekuensi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.79 / KBBI"
+    },
+    "kontinyu": {
+      "baku": "kontinu",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "koordinir": {
+      "baku": "koordinasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "korma": {
+      "baku": "kurma",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "korslet": {
+      "baku": "korsleting",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kpd": {
+      "baku": "kepada",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kran": {
+      "baku": "keran",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kreatifitas": {
+      "baku": "kreativitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "kreatip": {
+      "baku": "kreatif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "krn": {
+      "baku": "karena",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kuatir": {
+      "baku": "khawatir",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kuisioner": {
+      "baku": "kuesioner",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kurnia": {
+      "baku": "karunia",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "kusus": {
+      "baku": "khusus",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.45 / KBBI"
+    },
+    "kwalitas": {
+      "baku": "kualitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.62 / KBBI"
+    },
+    "kwalitasnya": {
+      "baku": "kualitasnya",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.62 / KBBI"
+    },
+    "kwantitas": {
+      "baku": "kuantitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.62 / KBBI"
+    },
+    "kwitansi": {
+      "baku": "kuitansi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.62 / KBBI"
+    },
+    "kwota": {
+      "baku": "kuota",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.81 / KBBI"
+    },
+    "lafadz": {
+      "baku": "lafal",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "lapal": {
+      "baku": "lafal",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "legalisir": {
+      "baku": "legalisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "lembab": {
+      "baku": "lembap",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "liat": {
+      "baku": "lihat",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "lobang": {
+      "baku": "lubang",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "lokalisir": {
+      "baku": "lokalisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "lunpia": {
+      "baku": "lumpia",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.48"
+    },
+    "ma'af": {
+      "baku": "maaf",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ma'lum": {
+      "baku": "maklum",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.38 / KBBI"
+    },
+    "ma'mum": {
+      "baku": "makmum",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.38"
+    },
+    "madzhab": {
+      "baku": "mazhab",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "maghrib": {
+      "baku": "magrib",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.36 / KBBI"
+    },
+    "magnetik": {
+      "baku": "magnetis",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "maha-kuasa": {
+      "baku": "Maha Kuasa",
+      "kategori": "Kata Turunan",
+      "rujukan": "EYD V Bab II.B.1.e"
+    },
+    "mahaagung": {
+      "baku": "Maha Agung",
+      "kategori": "Kata Turunan",
+      "rujukan": "EYD V Bab II.B.1.e"
+    },
+    "mahabesar": {
+      "baku": "Maha Besar",
+      "kategori": "Kata Turunan",
+      "rujukan": "EYD V Bab II.B.1.e"
+    },
+    "mahaesa": {
+      "baku": "Maha Esa",
+      "kategori": "Kata Turunan",
+      "rujukan": "EYD V Bab II.B.1.e"
+    },
+    "mahakuasa": {
+      "baku": "Maha Kuasa",
+      "kategori": "Kata Turunan",
+      "rujukan": "EYD V Bab II.B.1.e"
+    },
+    "mahapengampun": {
+      "baku": "Maha Pengampun",
+      "kategori": "Kata Turunan",
+      "rujukan": "EYD V Bab II.B.1.e"
+    },
+    "mahapengasih": {
+      "baku": "Maha Pengasih",
+      "kategori": "Kata Turunan",
+      "rujukan": "EYD V Bab II.B.1.e"
+    },
+    "mahapenyayang": {
+      "baku": "Maha Penyayang",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "EYD V Bab II.B.1.e"
+    },
+    "mahatahu": {
+      "baku": "Maha Tahu",
+      "kategori": "Kata Turunan",
+      "rujukan": "EYD V Bab II.B.1.e"
+    },
+    "mahluk": {
+      "baku": "makhluk",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.45 / KBBI"
+    },
+    "majlis": {
+      "baku": "majelis",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "makasih": {
+      "baku": "terima kasih",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "managemen": {
+      "baku": "manajemen",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "manajement": {
+      "baku": "manajemen",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mandeg": {
+      "baku": "mandek",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mas'alah": {
+      "baku": "masalah",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.4"
+    },
+    "masarakat": {
+      "baku": "masyarakat",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "masgul": {
+      "baku": "masygul",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "masyur": {
+      "baku": "masyhur",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "materai": {
+      "baku": "meterai",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mejatulis": {
+      "baku": "meja tulis",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a"
+    },
+    "melegalisir": {
+      "baku": "melegalisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "meminimalisir": {
+      "baku": "meminimalisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mempedulikan": {
+      "baku": "memedulikan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mempengaruhi": {
+      "baku": "memengaruhi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mempesona": {
+      "baku": "memesona",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mempopulerkan": {
+      "baku": "memopulerkan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mempraktekkan": {
+      "baku": "mempraktikkan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mempungkiri": {
+      "baku": "memungkiri",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mencengkram": {
+      "baku": "mencengkeram",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mendramatisir": {
+      "baku": "mendramatisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "menetralisir": {
+      "baku": "menetralisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mengakomodir": {
+      "baku": "mengakomodasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "menganaksungai": {
+      "baku": "menganak sungai",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.d"
+    },
+    "menganalisa": {
+      "baku": "menganalisis",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "menggaris-bawahi": {
+      "baku": "menggarisbawahi",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.c"
+    },
+    "menghembuskan": {
+      "baku": "mengembuskan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "menghempaskan": {
+      "baku": "mengempaskan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "menghimbau": {
+      "baku": "mengimbau",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "menghisap": {
+      "baku": "mengisap",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mengijinkan": {
+      "baku": "mengizinkan",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "mengkomunikasikan": {
+      "baku": "mengomunikasikan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mengkonsumsi": {
+      "baku": "mengonsumsi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mengkoordinir": {
+      "baku": "mengoordinasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mengokohkan": {
+      "baku": "mengukuhkan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mengoptimalisir": {
+      "baku": "mengoptimalisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mengorganisir": {
+      "baku": "mengorganisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "menindak-lanjuti": {
+      "baku": "menindaklanjuti",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.c"
+    },
+    "mensosialisasikan": {
+      "baku": "menyosialisasikan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mensukseskan": {
+      "baku": "menyukseskan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mensurvei": {
+      "baku": "menyurvei",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "menterjemahkan": {
+      "baku": "menerjemahkan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mentertawakan": {
+      "baku": "menertawakan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "menyebar-luaskan": {
+      "baku": "menyebarluaskan",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.c"
+    },
+    "menyolok": {
+      "baku": "mencolok",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "merealisir": {
+      "baku": "merealisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "merobah": {
+      "baku": "mengubah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "merubah": {
+      "baku": "mengubah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "methode": {
+      "baku": "metode",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.73"
+    },
+    "metoda": {
+      "baku": "metode",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.73 / KBBI"
+    },
+    "mhs": {
+      "baku": "mahasiswa",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "milyar": {
+      "baku": "miliar",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "milyard": {
+      "baku": "miliar",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "minimalisir": {
+      "baku": "minimalisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mkn": {
+      "baku": "makan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "moderen": {
+      "baku": "modern",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mozaik": {
+      "baku": "mosaik",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mu'min": {
+      "baku": "mukmin",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.38"
+    },
+    "mubadir": {
+      "baku": "mubazir",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "musium": {
+      "baku": "museum",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "mutlaq": {
+      "baku": "mutlak",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.63 / KBBI"
+    },
+    "nafas": {
+      "baku": "napas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "nafasnya": {
+      "baku": "napasnya",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "nahkoda": {
+      "baku": "nakhoda",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "nampak": {
+      "baku": "tampak",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "nanya": {
+      "baku": "bertanya",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "nasehat": {
+      "baku": "nasihat",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.40 / KBBI"
+    },
+    "nasehatnya": {
+      "baku": "nasihatnya",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.40 / KBBI"
+    },
+    "negri": {
+      "baku": "negeri",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "netralisir": {
+      "baku": "netralisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ngambil": {
+      "baku": "mengambil",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ngasih": {
+      "baku": "memberi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ngerti": {
+      "baku": "mengerti",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "nggak": {
+      "baku": "tidak",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ngikut": {
+      "baku": "mengikuti",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ngomong": {
+      "baku": "berbicara",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "non-aktif": {
+      "baku": "nonaktif",
+      "kategori": "Kata Turunan",
+      "rujukan": "EYD V Bab II.B.1.b"
+    },
+    "nopember": {
+      "baku": "November",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab I.F.13 & IV.A.83"
+    },
+    "notulen": {
+      "baku": "notula",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "nulis": {
+      "baku": "menulis",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "nyampe": {
+      "baku": "sampai",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "nyari": {
+      "baku": "mencari",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "nyoba": {
+      "baku": "mencoba",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "obyek": {
+      "baku": "objek",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.91 / KBBI"
+    },
+    "obyeknya": {
+      "baku": "objeknya",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.91 / KBBI"
+    },
+    "obyektif": {
+      "baku": "objektif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.91 / KBBI"
+    },
+    "obyektivitas": {
+      "baku": "objektivitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.91 / KBBI"
+    },
+    "omset": {
+      "baku": "omzet",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "optimalisir": {
+      "baku": "optimalisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "orangtua": {
+      "baku": "orang tua",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a"
+    },
+    "org": {
+      "baku": "orang",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "organisir": {
+      "baku": "organisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "orisinil": {
+      "baku": "orisinal",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "otentik": {
+      "baku": "autentik",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "otobiografi": {
+      "baku": "autobiografi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "otopsi": {
+      "baku": "autopsi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "pake": {
+      "baku": "pakai",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "paktor": {
+      "baku": "faktor",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "parap": {
+      "baku": "paraf",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "pasca-sarjana": {
+      "baku": "pascasarjana",
+      "kategori": "Kata Turunan",
+      "rujukan": "EYD V Bab II.B.1.b"
+    },
+    "pasip": {
+      "baku": "pasif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "pebruari": {
+      "baku": "Februari",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab I.F.13 & IV.A.34"
+    },
+    "pedes": {
+      "baku": "pedas",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "pengen": {
+      "baku": "ingin",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "penghancur-leburan": {
+      "baku": "penghancurleburan",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.c"
+    },
+    "penterjemah": {
+      "baku": "penerjemah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "peraktik": {
+      "baku": "praktik",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "perduli": {
+      "baku": "peduli",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "perobahan": {
+      "baku": "perubahan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "personil": {
+      "baku": "personel",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "pertanggung-jawaban": {
+      "baku": "pertanggungjawaban",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.c"
+    },
+    "phase": {
+      "baku": "fase",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.57"
+    },
+    "phisik": {
+      "baku": "fisik",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.57 / KBBI"
+    },
+    "photo": {
+      "baku": "foto",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.57 / KBBI"
+    },
+    "pilem": {
+      "baku": "film",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "pinalti": {
+      "baku": "penalti",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "pingin": {
+      "baku": "ingin",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "piranti": {
+      "baku": "peranti",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "pondasi": {
+      "baku": "fondasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "populeritas": {
+      "baku": "popularitas",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "praktek": {
+      "baku": "praktik",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "prakteknya": {
+      "baku": "praktiknya",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "prangko": {
+      "baku": "perangko",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "prawira": {
+      "baku": "perwira",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "produktifitas": {
+      "baku": "produktivitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "projek": {
+      "baku": "proyek",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "propinsi": {
+      "baku": "provinsi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "prosen": {
+      "baku": "persen",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "prosentase": {
+      "baku": "persentase",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "psikotest": {
+      "baku": "psikotes",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "pungsi": {
+      "baku": "fungsi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "putera": {
+      "baku": "putra",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "puteri": {
+      "baku": "putri",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "qiyam": {
+      "baku": "kiam",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.63"
+    },
+    "qiyas": {
+      "baku": "kias",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.93"
+    },
+    "ramadhan": {
+      "baku": "Ramadan",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab I.H.1 & III.J.2"
+    },
+    "rapih": {
+      "baku": "rapi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "raport": {
+      "baku": "rapor",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "realisir": {
+      "baku": "realisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "rejeki": {
+      "baku": "rezeki",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab II.B.1.e / KBBI"
+    },
+    "rekomendir": {
+      "baku": "rekomendasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "resiko": {
+      "baku": "risiko",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "EYD V Bab I.F.15 / KBBI"
+    },
+    "resikonya": {
+      "baku": "risikonya",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "EYD V Bab I.F.15 / KBBI"
+    },
+    "respon": {
+      "baku": "respons",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ridho": {
+      "baku": "rida",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.1 / KBBI"
+    },
+    "rohaniawan": {
+      "baku": "rohaniwan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ruku'": {
+      "baku": "rukuk",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.3"
+    },
+    "rumahsakit": {
+      "baku": "rumah sakit",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a"
+    },
+    "sakharin": {
+      "baku": "sakarin",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.15"
+    },
+    "sampe": {
+      "baku": "sampai",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "samudera": {
+      "baku": "samudra",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "sarap": {
+      "baku": "saraf",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "sbg": {
+      "baku": "sebagai",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "sblm": {
+      "baku": "sebelum",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "sdh": {
+      "baku": "sudah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "sebarluaskan": {
+      "baku": "sebar luaskan",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.d"
+    },
+    "sebelom": {
+      "baku": "sebelum",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "segiempat": {
+      "baku": "segi empat",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a"
+    },
+    "sejarahwan": {
+      "baku": "sejarawan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "sekedar": {
+      "baku": "sekadar",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "sekertaris": {
+      "baku": "sekretaris",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "seksama": {
+      "baku": "saksama",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "sensitifitas": {
+      "baku": "sensitivitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "sepiritus": {
+      "baku": "spiritus",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "seterika": {
+      "baku": "setrika",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "shalat": {
+      "baku": "salat",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "shg": {
+      "baku": "sehingga",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "shohih": {
+      "baku": "sahih",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.40 / KBBI"
+    },
+    "sholat": {
+      "baku": "salat",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "silahkan": {
+      "baku": "silakan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "sintesa": {
+      "baku": "sintesis",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.25 / KBBI"
+    },
+    "sistim": {
+      "baku": "sistem",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.91 / KBBI"
+    },
+    "sistimatis": {
+      "baku": "sistematis",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.91 / KBBI"
+    },
+    "sistimnya": {
+      "baku": "sistemnya",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.91 / KBBI"
+    },
+    "skrg": {
+      "baku": "sekarang",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "souvenir": {
+      "baku": "suvenir",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.55 / KBBI"
+    },
+    "spesis": {
+      "baku": "spesies",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.43 / KBBI"
+    },
+    "sportifitas": {
+      "baku": "sportivitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "spy": {
+      "baku": "supaya",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "standard": {
+      "baku": "standar",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "standarisasi": {
+      "baku": "standardisasi",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "stasion": {
+      "baku": "stasiun",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "stress": {
+      "baku": "stres",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.3 / KBBI"
+    },
+    "sub-bagian": {
+      "baku": "subbagian",
+      "kategori": "Kata Turunan",
+      "rujukan": "EYD V Bab II.B.1.b"
+    },
+    "subyek": {
+      "baku": "subjek",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.91 / KBBI"
+    },
+    "subyeknya": {
+      "baku": "subjeknya",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.91 / KBBI"
+    },
+    "subyektif": {
+      "baku": "subjektif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.91 / KBBI"
+    },
+    "subyektivitas": {
+      "baku": "subjektivitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.91 / KBBI"
+    },
+    "sumatera": {
+      "baku": "Sumatra",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "supir": {
+      "baku": "sopir",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "survey": {
+      "baku": "survei",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab I.D.2 / KBBI"
+    },
+    "sutera": {
+      "baku": "sutra",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ta'wil": {
+      "baku": "takwil",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.38"
+    },
+    "tahayul": {
+      "baku": "takhayul",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "tammat": {
+      "baku": "tamat",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.3"
+    },
+    "tandatangan": {
+      "baku": "tanda tangan",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a / KBBI"
+    },
+    "taqwa": {
+      "baku": "takwa",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.84 / KBBI"
+    },
+    "tarip": {
+      "baku": "tarif",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.34 / KBBI"
+    },
+    "tauladan": {
+      "baku": "teladan",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "tdk": {
+      "baku": "tidak",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "tehnik": {
+      "baku": "teknik",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.16 / KBBI"
+    },
+    "tekhnik": {
+      "baku": "teknik",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.16 / KBBI"
+    },
+    "tekhnologi": {
+      "baku": "teknologi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.16 / KBBI"
+    },
+    "tekwondo": {
+      "baku": "taekwondo",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.7"
+    },
+    "telpon": {
+      "baku": "telepon",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "tenpura": {
+      "baku": "tempura",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.48"
+    },
+    "tentram": {
+      "baku": "tenteram",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "terimakasih": {
+      "baku": "terima kasih",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a / KBBI"
+    },
+    "terlanjur": {
+      "baku": "telanjur",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "terlantar": {
+      "baku": "telantar",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "terlentang": {
+      "baku": "telentang",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "terpercaya": {
+      "baku": "tepercaya",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "tgl": {
+      "baku": "tanggal",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "thesis": {
+      "baku": "tesis",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.73"
+    },
+    "thn": {
+      "baku": "tahun",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "tilpun": {
+      "baku": "telepon",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.4 / KBBI"
+    },
+    "trampil": {
+      "baku": "terampil",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "trilyun": {
+      "baku": "triliun",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "EYD V Bab II.G.5 / KBBI"
+    },
+    "trotoir": {
+      "baku": "trotoar",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "tsb": {
+      "baku": "tersebut",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "udah": {
+      "baku": "sudah",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "ukhuwah": {
+      "baku": "ukhuah",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.85"
+    },
+    "ummat": {
+      "baku": "umat",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.3 / KBBI"
+    },
+    "umroh": {
+      "baku": "umrah",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.1 / KBBI"
+    },
+    "unipersitas": {
+      "baku": "universitas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.83 / KBBI"
+    },
+    "ustad": {
+      "baku": "ustaz",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "ustadz": {
+      "baku": "ustaz",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.95 / KBBI"
+    },
+    "utk": {
+      "baku": "untuk",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "vacum": {
+      "baku": "vakum",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.82 / KBBI"
+    },
+    "varitas": {
+      "baku": "varietas",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.43 / KBBI"
+    },
+    "voucher": {
+      "baku": "voucer",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.56"
+    },
+    "walikota": {
+      "baku": "wali kota",
+      "kategori": "Gabungan Kata",
+      "rujukan": "EYD V Bab II.B.3.a"
+    },
+    "wassalam": {
+      "baku": "wasalam",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.B.3 / KBBI"
+    },
+    "wudhu": {
+      "baku": "wudu",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.39 / KBBI"
+    },
+    "yg": {
+      "baku": "yang",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "zinah": {
+      "baku": "zina",
+      "kategori": "Kata Tidak Baku",
+      "rujukan": "KBBI"
+    },
+    "zologi": {
+      "baku": "zoologi",
+      "kategori": "Unsur Serapan",
+      "rujukan": "EYD V Bab IV.A.54 / KBBI"
+    }
+  }
+}

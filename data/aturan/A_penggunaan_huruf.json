@@ -1,0 +1,835 @@
+{
+  "metadata": {
+    "sumber": "SK Kepala Badan Pengembangan dan Pembinaan Bahasa No. 0424/I/BS.00.01/2022 tentang Ejaan Bahasa Indonesia yang Disempurnakan (EYD Edisi V, 16 Agustus 2022)",
+    "file_sumber": "docs/SK_EYD_Edisi_V_16082022.pdf",
+    "kelompok": "A. Penggunaan Huruf",
+    "bab_eyd": "Bab I",
+    "catatan_umum": "Mencakup Bab I EYD Edisi V (hlm. 4-16): huruf abjad, vokal, konsonan, gabungan huruf vokal (monoftong dan diftong), gabungan huruf konsonan, huruf kapital (butir 1-23 beserta catatan a-c pada butir 23), huruf miring, dan huruf tebal."
+  },
+  "aturan": [
+    {
+      "id": "EYD5-I-A",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Abjad",
+      "rujukan": "Bab I, Bagian A (hlm. 4-5)",
+      "deskripsi": "Huruf dalam abjad bahasa Indonesia berjumlah 26 huruf, terdiri atas huruf kapital (A-Z) dan nonkapital (a-z).",
+      "contoh_benar": [
+        "A, a",
+        "Q, q (diucapkan ki)",
+        "V, v (diucapkan fe)",
+        "X, x (diucapkan eks)"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Inventaris huruf abjad bersifat deskriptif/referensi, bukan kaidah koreksi langsung."
+    },
+    {
+      "id": "EYD5-I-B",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Vokal",
+      "rujukan": "Bab I, Bagian B (hlm. 5)",
+      "deskripsi": "Huruf vokal dalam bahasa Indonesia dilambangkan dengan lima huruf, yaitu a, e, i, o, dan u. Untuk membedakan pelafalan e pepet [ə], dapat diberikan tanda diakritik (ê).",
+      "contoh_benar": [
+        "api, padi, lusa",
+        "enak, petak, sore",
+        "emas, kena, tipe",
+        "Upacara itu dihadiri pejabat teras [têras] Bank Indonesia.",
+        "Pertandingan itu berakhir seri [sêri]."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Tanda diakritik (ê) bersifat opsional untuk pembedaan pelafalan/penjelasan fonetis."
+    },
+    {
+      "id": "EYD5-I-C",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Konsonan",
+      "rujukan": "Bab I, Bagian C (hlm. 5-6)",
+      "deskripsi": "Huruf konsonan dalam bahasa Indonesia dilambangkan dengan 21 huruf (b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z). Huruf q dan x khusus digunakan untuk nama diri dan keperluan bidang tertentu.",
+      "contoh_benar": [
+        "qariah, iqra, Benuaq",
+        "xenon, marxisme, Max",
+        "bahasa, cakap, variasi, zeni"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Huruf x pada awal kata diucapkan [s] dan pada posisi tengah/akhir diucapkan [ks]. Pemeriksaan kata yang memakai q/x yang tidak baku ditangani melalui kamus kata baku."
+    },
+    {
+      "id": "EYD5-I-D-01",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Gabungan Huruf Vokal - Monoftong",
+      "rujukan": "Bab I, Bagian D, Butir 1 (hlm. 6)",
+      "deskripsi": "Monoftong dalam bahasa Indonesia dilambangkan dengan gabungan huruf vokal eu yang dilafalkan [ɘ].",
+      "contoh_benar": [
+        "eurih",
+        "seudati",
+        "sadeu"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan fonologis/inventaris gabungan huruf vokal; tidak dapat diperiksa otomatis tanpa kamus khusus."
+    },
+    {
+      "id": "EYD5-I-D-02",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Gabungan Huruf Vokal - Diftong",
+      "rujukan": "Bab I, Bagian D, Butir 2 (hlm. 6-7)",
+      "deskripsi": "Diftong dalam bahasa Indonesia dilambangkan dengan gabungan huruf vokal ai, au, ei, dan oi.",
+      "contoh_benar": [
+        "aikido, kailan, pandai",
+        "audit, taufik, harimau",
+        "eigendom, geiser, survei",
+        "oikumene, boikot, koboi"
+      ],
+      "contoh_salah": [
+        "survey",
+        "panday"
+      ],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kesalahan penulisan diftong pada kata serapan (mis. survey -> survei) ditangani melalui kamus kata baku pada Lapis 1."
+    },
+    {
+      "id": "EYD5-I-E",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Gabungan Huruf Konsonan",
+      "rujukan": "Bab I, Bagian E (hlm. 7)",
+      "deskripsi": "Gabungan huruf konsonan kh, ng, ny, dan sy melambangkan satu bunyi konsonan.",
+      "contoh_benar": [
+        "khusus, akhir, tarikh",
+        "ngarai, bangun, senang",
+        "nyata, banyak",
+        "syarat, musyawarah, arasy"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan inventaris digraf konsonan; salah eja kata tertentu (mis. sarat vs syarat) bergantung konteks atau kamus."
+    },
+    {
+      "id": "EYD5-I-F-01",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 1 (hlm. 7)",
+      "deskripsi": "Huruf kapital digunakan sebagai huruf pertama awal kalimat.",
+      "contoh_benar": [
+        "Apa maksudnya?",
+        "Tolong ambilkan buku itu!",
+        "Kita harus bekerja keras.",
+        "Pekerjaan itu akan selesai dalam 1 jam."
+      ],
+      "contoh_salah": [
+        "apa maksudnya?",
+        "kita harus bekerja keras."
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "penuh",
+      "status_implementasi": "diimplementasikan_lapis_1",
+      "catatan": "Pengecualian untuk awalan setelah singkatan bertitik (a.n., dkk., S.E., dll.), angka desimal, elipsis, dan span terlindungi (URL, kode, kutipan)."
+    },
+    {
+      "id": "EYD5-I-F-02",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 2 (hlm. 7)",
+      "deskripsi": "Huruf kapital digunakan sebagai huruf pertama unsur nama orang, termasuk julukan.",
+      "contoh_benar": [
+        "Amir Hamzah",
+        "Dewi Sartika",
+        "André-Marie Ampère",
+        "James Watt",
+        "Bapak Koperasi",
+        "Jenderal Kancil"
+      ],
+      "contoh_salah": [
+        "amir hamzah",
+        "jenderal kancil"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Nama orang dilindungi dari perubahan otomatis sembarangan; pemeriksaan kapitalisasi nama diri hanya aman via konteks Lapis 2 dengan kewaspadaan tinggi terhadap nama unik/gaya penulisan khusus."
+    },
+    {
+      "id": "EYD5-I-F-03",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 3 (hlm. 8)",
+      "deskripsi": "Huruf kapital tidak digunakan sebagai huruf pertama nama orang yang digunakan sebagai nama jenis atau satuan ukuran.",
+      "contoh_benar": [
+        "5 ampere",
+        "15 watt",
+        "ikan mujair",
+        "mesin diesel"
+      ],
+      "contoh_salah": [
+        "5 Ampere",
+        "ikan Mujair",
+        "mesin Diesel"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Di tengah kalimat dapat dideteksi untuk satuan umum (ampere, watt, volt, hertz) dan contoh jenis umum; perlu konteks agar tidak salah menandai singkatan simbol (A, W, V)."
+    },
+    {
+      "id": "EYD5-I-F-04",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 4 (hlm. 8)",
+      "deskripsi": "Huruf kapital digunakan pada nama orang seperti pada nama teori, hukum, dan rumus.",
+      "contoh_benar": [
+        "teori Darwin",
+        "hukum Archimedes",
+        "rumus Pythagoras"
+      ],
+      "contoh_salah": [
+        "teori darwin",
+        "hukum archimedes"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Anomali cetak di PDF sumber (hlm. 8): tertulis 'rumus Phytagoras' alih-alih 'Pythagoras'. Kaidah intinya adalah kapitalisasi nama tokoh pada teori/hukum/rumus."
+    },
+    {
+      "id": "EYD5-I-F-05",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 5 (hlm. 8)",
+      "deskripsi": "Huruf kapital tidak digunakan untuk menuliskan huruf pertama kata yang bermakna 'anak dari' (seperti bin, binti, boru, dan van), kecuali dituliskan sebagai awal nama atau huruf pertama kata tugas dari.",
+      "contoh_benar": [
+        "Abdul Rahman bin Zaini",
+        "Fatimah binti Salim",
+        "Indani boru Sitanggang",
+        "Ayam Jantan dari Timur",
+        "Charles Adriaan van Ophuijsen",
+        "Salah satu pencetak gol terbanyak adalah Van Basten."
+      ],
+      "contoh_salah": [
+        "Abdul Rahman Bin Zaini",
+        "Fatimah Binti Salim",
+        "Ayam Jantan Dari Timur"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Hati-hati pada awal kalimat atau dokumen resmi/kartu identitas yang sengaja memakai gaya kapital tertentu."
+    },
+    {
+      "id": "EYD5-I-F-06",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 6 (hlm. 8)",
+      "deskripsi": "Huruf kapital digunakan pada awal kalimat dalam petikan langsung.",
+      "contoh_benar": [
+        "Ibu berpesan, \"Berhati-hatilah, Nak!\"",
+        "\"Mereka berhasil meraih medali emas,\" katanya.",
+        "\"Besok pagi,\" kata Rino, \"mereka akan berangkat.\""
+      ],
+      "contoh_salah": [
+        "Ibu berpesan, \"berhati-hatilah, Nak!\"",
+        "\"mereka berhasil meraih medali emas,\" katanya."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Perlu membedakan petikan kalimat utuh vs lanjutan kalimat yang terpotong sisipan (\"mereka akan berangkat\") dan kutipan fragmen kata."
+    },
+    {
+      "id": "EYD5-I-F-07",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 7 (hlm. 8-9)",
+      "deskripsi": "Huruf kapital digunakan sebagai huruf pertama dalam hal tertentu yang berkaitan dengan nama agama, kitab suci, dan Tuhan, termasuk sebutan dan kata ganti Tuhan serta singkatan nama Tuhan.",
+      "contoh_benar": [
+        "Islam, Kristen, Hindu, Buddha, Konghucu",
+        "Al-Qur'an, Alkitab, Weda",
+        "Allah Yang Maha Kuasa akan menunjukkan jalan-Nya.",
+        "Ya, Tuhan, bimbinglah hamba ke jalan yang Engkau beri rahmat.",
+        "Tuhan YME (Yang Maha Esa)",
+        "Allah Swt. (Subhanahuwataala)"
+      ],
+      "contoh_salah": [
+        "agama islam",
+        "kitab alkitab",
+        "jalan-nya (merujuk kepada Tuhan)"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Nama agama/kitab suci dapat diperiksa sebagian via daftar kata; kata ganti Tuhan (-Nya, Engkau) bergantung konteks."
+    },
+    {
+      "id": "EYD5-I-F-08",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 8 (hlm. 9)",
+      "deskripsi": "Huruf kapital digunakan sebagai huruf pertama unsur nama gelar kehormatan, kebangsawanan, keturunan, keagamaan, atau akademik yang diikuti nama orang dan gelar akademik yang mengikuti nama orang.",
+      "contoh_benar": [
+        "Mahaputra Yamin",
+        "Teuku Umar",
+        "Kiai Haji Hasjim Asjarie",
+        "Doktor Mohammad Hatta",
+        "Irwansyah, Magister Humaniora"
+      ],
+      "contoh_salah": [
+        "doktor Mohammad Hatta",
+        "Irwansyah, magister humaniora"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Bila gelar tidak diikuti nama orang atau bukan sapaan (mis. 'dia ingin menjadi doktor'), ditulis nonkapital."
+    },
+    {
+      "id": "EYD5-I-F-09",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 9 (hlm. 9)",
+      "deskripsi": "Huruf kapital digunakan sebagai huruf pertama unsur nama gelar kehormatan, keturunan, keagamaan, profesi, serta nama jabatan dan kepangkatan yang digunakan sebagai sapaan.",
+      "contoh_benar": [
+        "Selamat datang, Yang Mulia.",
+        "Terima kasih, Kiai.",
+        "Selamat pagi, Dokter.",
+        "Silakan duduk, Prof.",
+        "Siap, Jenderal."
+      ],
+      "contoh_salah": [
+        "Selamat pagi, dokter.",
+        "Silakan duduk, prof."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Harus dibedakan antara sapaan langsung vs penyebutan profesi/jabatan biasa (mis. 'Saya bertemu dokter kemarin')."
+    },
+    {
+      "id": "EYD5-I-F-10",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 10 (hlm. 9-10)",
+      "deskripsi": "Huruf kapital digunakan sebagai huruf pertama unsur nama jabatan dan pangkat yang diikuti nama orang atau yang digunakan sebagai pengganti nama orang, nama instansi, atau nama tempat.",
+      "contoh_benar": [
+        "Wakil Presiden Adam Malik",
+        "Perdana Menteri Nehru",
+        "Profesor Anton M. Moeliono",
+        "Sekretaris Jenderal Kementerian Luar Negeri",
+        "Gubernur Papua Barat"
+      ],
+      "contoh_salah": [
+        "wakil presiden Adam Malik",
+        "gubernur Papua Barat"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Jabatan/pangkat yang tidak diikuti nama orang/instansi/tempat tetap nonkapital (mis. 'Siapa gubernur terpilih tahun ini?')."
+    },
+    {
+      "id": "EYD5-I-F-11",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 11 (hlm. 10)",
+      "deskripsi": "Huruf kapital digunakan sebagai huruf pertama pada nama bangsa, suku, bahasa, dan aksara.",
+      "contoh_benar": [
+        "bangsa Indonesia",
+        "suku Dani",
+        "bahasa Tolaki",
+        "aksara Kaganga"
+      ],
+      "contoh_salah": [
+        "bangsa indonesia",
+        "bahasa inggris",
+        "suku jawa"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Perlu membedakan nama bangsa/bahasa dari bentuk dasar kata turunan (lihat EYD5-I-F-12) atau kata penunjuk jenis."
+    },
+    {
+      "id": "EYD5-I-F-12",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 12 (hlm. 10)",
+      "deskripsi": "Huruf kapital tidak digunakan pada nama bangsa, suku, bahasa, dan aksara yang berupa bentuk dasar kata turunan.",
+      "contoh_benar": [
+        "pengindonesiaan kata asing",
+        "keinggris-inggrisan",
+        "kesunda-sundaan"
+      ],
+      "contoh_salah": [
+        "pengIndonesiaan kata asing",
+        "keInggris-Inggrisan"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Huruf kapital di tengah kata turunan tersebut tidak tepat kecuali ada kaidah tanda hubung pada singkatan/nama diri tertentu."
+    },
+    {
+      "id": "EYD5-I-F-13",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 13 (hlm. 10)",
+      "deskripsi": "Huruf kapital digunakan pada huruf pertama nama tahun, bulan, hari, dan hari besar atau hari raya.",
+      "contoh_benar": [
+        "tahun Hijriah",
+        "bulan Agustus",
+        "hari Jumat",
+        "hari Lebaran",
+        "tarikh Masehi",
+        "hari Natal"
+      ],
+      "contoh_salah": [
+        "bulan agustus",
+        "hari jumat",
+        "hari lebaran"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Kata 'bulan', 'hari', 'tahun' tetap nonkapital (kecuali di awal kalimat/judul); yang dikapitalkan adalah nama bulan/hari/tahun/hari raya. Waspadai homonim seperti 'minggu' (pekan vs hari Minggu) dan 'agustus'/'juli' dalam konteks khusus."
+    },
+    {
+      "id": "EYD5-I-F-14",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 14 (hlm. 10)",
+      "deskripsi": "Huruf kapital digunakan pada huruf pertama unsur nama peristiwa sejarah.",
+      "contoh_benar": [
+        "Konferensi Asia Afrika",
+        "Perang Dunia II",
+        "Proklamasi Kemerdekaan Indonesia",
+        "Hari Pendidikan Nasional"
+      ],
+      "contoh_salah": [
+        "konferensi asia afrika",
+        "perang dunia II"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Bandingkan dengan EYD5-I-F-15 bila tidak digunakan sebagai nama peristiwa resmi."
+    },
+    {
+      "id": "EYD5-I-F-15",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 15 (hlm. 11)",
+      "deskripsi": "Huruf pertama peristiwa sejarah yang tidak digunakan sebagai nama ditulis dengan huruf nonkapital.",
+      "contoh_benar": [
+        "Kami memperingati proklamasi kemerdekaan setiap tahun.",
+        "Perlombaan senjata membawa risiko pecahnya perang dunia."
+      ],
+      "contoh_salah": [
+        "Perlombaan senjata membawa risiko pecahnya Perang Dunia."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Sangat bergantung pada maksud penulis apakah merujuk konsep umum atau nama peristiwa spesifik."
+    },
+    {
+      "id": "EYD5-I-F-16",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 16 (hlm. 11)",
+      "deskripsi": "Huruf kapital digunakan sebagai huruf pertama nama geografi (termasuk jenis/unsur geografis yang diikuti nama diri).",
+      "contoh_benar": [
+        "Benua Afrika",
+        "Gunung Semeru",
+        "Danau Toba",
+        "Sungai Mamberamo",
+        "Kabupaten Konawe",
+        "Jalan Polonia",
+        "Lantai II Gedung Tabrani"
+      ],
+      "contoh_salah": [
+        "gunung Semeru",
+        "danau Toba",
+        "jalan Polonia"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Membutuhkan pengenalan entitas bernama (NER/konteks) agar unsur generik seperti 'gunung', 'sungai', 'jalan' hanya dikapitalkan jika diikuti nama diri."
+    },
+    {
+      "id": "EYD5-I-F-17",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 17 (hlm. 11)",
+      "deskripsi": "Huruf pertama unsur geografi yang tidak diikuti nama diri ditulis dengan huruf nonkapital.",
+      "contoh_benar": [
+        "berlayar ke teluk",
+        "mandi di sungai",
+        "menyeberangi selat",
+        "berenang di danau"
+      ],
+      "contoh_salah": [
+        "berlayar ke Teluk",
+        "mandi di Sungai"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Kecuali jika unsur geografi itu digunakan di awal kalimat atau bagian dari nama diri/judul."
+    },
+    {
+      "id": "EYD5-I-F-18",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 18 (hlm. 11-12)",
+      "deskripsi": "Huruf pertama nama diri geografi yang digunakan sebagai nama jenis ditulis dengan huruf nonkapital. Catatan: berlaku juga bila nama jenis tersebut dikontraskan atau disejajarkan dengan nama jenis lain dalam kelompoknya.",
+      "contoh_benar": [
+        "jeruk bali",
+        "kacang bogor",
+        "nangka belanda",
+        "petai cina",
+        "gula jawa, gula pasir, gula tebu, gula aren, dan gula anggur",
+        "kunci inggris, kunci tolak, dan kunci ring"
+      ],
+      "contoh_salah": [
+        "jeruk Bali",
+        "kacang Bogor",
+        "kunci Inggris"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Harus dibedakan dengan nama geografi yang menyatakan asal daerah (EYD5-I-F-19, mis. 'kopi Gayo', 'batik Cirebon')."
+    },
+    {
+      "id": "EYD5-I-F-19",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 19 (hlm. 12)",
+      "deskripsi": "Huruf kapital digunakan untuk nama geografi yang menyatakan asal daerah.",
+      "contoh_benar": [
+        "batik Cirebon",
+        "bubur Manado",
+        "film Indonesia",
+        "kopi Gayo",
+        "satai Madura",
+        "soto Banjar",
+        "tari Bali"
+      ],
+      "contoh_salah": [
+        "batik cirebon",
+        "kopi gayo",
+        "soto banjar"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Membutuhkan pembedaan semantik antara produk khas daerah (asal daerah) vs nama jenis umum (EYD5-I-F-18)."
+    },
+    {
+      "id": "EYD5-I-F-20",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 20 (hlm. 12)",
+      "deskripsi": "Huruf kapital digunakan sebagai huruf pertama semua kata (termasuk unsur bentuk ulang utuh) pada nama negara, lembaga, badan, organisasi, atau dokumen, kecuali kata tugas.",
+      "contoh_benar": [
+        "Bosnia dan Herzegovina",
+        "Ikatan Ahli Kesehatan Masyarakat Indonesia",
+        "Kitab Undang-Undang Hukum Pidana",
+        "Majelis Permusyawaratan Rakyat Republik Indonesia",
+        "Peraturan Presiden Republik Indonesia Nomor 63 Tahun 2019 tentang Penggunaan Bahasa Indonesia",
+        "Perserikatan Bangsa-Bangsa"
+      ],
+      "contoh_salah": [
+        "Perserikatan Bangsa-bangsa",
+        "Undang-undang Dasar 1945",
+        "Peraturan Presiden Tentang Penggunaan Bahasa"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Kata tugas seperti 'dan', 'tentang', 'untuk', 'di', 'ke', 'dari', 'yang' di tengah nama lembaga/dokumen tetap nonkapital. Nama lembaga resmi dilindungi agar tidak diubah sepihak."
+    },
+    {
+      "id": "EYD5-I-F-21",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 21 (hlm. 12-13)",
+      "deskripsi": "Huruf kapital digunakan sebagai huruf pertama setiap kata (termasuk unsur bentuk ulang utuh) di dalam judul buku, karangan, artikel, makalah, serta nama media massa, kecuali kata tugas yang tidak terletak pada posisi awal.",
+      "contoh_benar": [
+        "Saya telah membaca buku Dari Ave Maria ke Jalan Lain ke Roma.",
+        "Tulisan itu dimuat dalam majalah Bahasa dan Sastra.",
+        "Berita berjudul \"Listrik Sahabat Petani\" dimuat di paktani.com.",
+        "Ia menyajikan makalah \"Penerapan Asas-Asas Hukum Perdata\"."
+      ],
+      "contoh_salah": [
+        "Saya telah membaca buku Dari Ave Maria Ke Jalan Lain Ke Roma.",
+        "Ia menyajikan makalah \"Penerapan Asas-asas Hukum Perdata\"."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Alamat web media massa (mis. paktani.com) tidak dikapitalkan mengikuti gaya URL domain."
+    },
+    {
+      "id": "EYD5-I-F-22",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 22 (hlm. 13)",
+      "deskripsi": "Huruf kapital digunakan sebagai huruf pertama unsur singkatan nama gelar dan nama pangkat.",
+      "contoh_benar": [
+        "S.E.",
+        "M.Si.",
+        "Hj.",
+        "Pdt.",
+        "K.R.T.",
+        "Kol."
+      ],
+      "contoh_salah": [
+        "s.e.",
+        "m.si."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Perhatikan perbedaan huruf kapital pada singkatan gelar tertentu seperti 'Dr.' (doktor) vs 'dr.' (dokter) dan 'Sp.A.' (huruf awal tiap unsur atau konvensi baku)."
+    },
+    {
+      "id": "EYD5-I-F-23",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 23 (hlm. 13)",
+      "deskripsi": "Huruf kapital digunakan sebagai huruf pertama kata penunjuk hubungan kekerabatan (seperti bapak, ibu, kakak, adik) serta kata atau ungkapan lain (termasuk unsur bentuk ulang utuh) yang digunakan sebagai sapaan.",
+      "contoh_benar": [
+        "\"Kapan Bapak berangkat?\" tanya Hasan.",
+        "Dedi bertanya, \"Itu apa, Bu?\"",
+        "\"Silakan duduk, Dik!\" kata Rani.",
+        "Surat Saudara telah kami terima dengan baik.",
+        "\"Selamat belajar, Anak-Anak.\"",
+        "\"Sampai berjumpa kembali, Teman-Teman.\""
+      ],
+      "contoh_salah": [
+        "\"Kapan bapak berangkat?\" tanya Hasan.",
+        "\"Selamat belajar, anak-anak.\""
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Hanya berlaku bila berfungsi sebagai sapaan atau pengacuan (lihat EYD5-I-F-23b), bukan istilah kekerabatan umum atau milik (lihat EYD5-I-F-23c)."
+    },
+    {
+      "id": "EYD5-I-F-23a",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 23, Catatan a (hlm. 13)",
+      "deskripsi": "Kata Anda ditulis dengan huruf awal kapital.",
+      "contoh_benar": [
+        "Sudahkah Anda tahu?",
+        "Hanya teman Anda yang mengerti masalah itu."
+      ],
+      "contoh_salah": [
+        "Sudahkah anda tahu?",
+        "Hanya teman anda yang mengerti masalah itu."
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "penuh",
+      "status_implementasi": "diimplementasikan_lapis_1",
+      "catatan": "Berlaku pada kata 'anda' yang berdiri sendiri sebagai kata ganti orang kedua (dikecualikan pada URL, kode, dan kutipan langsung)."
+    },
+    {
+      "id": "EYD5-I-F-23b",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 23, Catatan b (hlm. 13-14)",
+      "deskripsi": "Kata atau ungkapan kekerabatan yang digunakan dalam pengacuan ditulis dengan huruf awal kapital.",
+      "contoh_benar": [
+        "\"Bu, saya sudah melaporkan hal ini kepada Bapak.\"",
+        "\"Besok Paman akan datang bersama kakakmu.\""
+      ],
+      "contoh_salah": [
+        "\"Bu, saya sudah melaporkan hal ini kepada bapak.\""
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Membutuhkan konteks wacana untuk membedakan pengacuan langsung kepada orang tertentu vs penyebutan umum."
+    },
+    {
+      "id": "EYD5-I-F-23c",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Kapital",
+      "rujukan": "Bab I, Bagian F, Butir 23, Catatan c (hlm. 14)",
+      "deskripsi": "Istilah kekerabatan yang diikuti oleh kata yang menunjukkan kepemilikan ditulis dengan huruf nonkapital.",
+      "contoh_benar": [
+        "Kita harus menghormati bapak dan ibu kita.",
+        "Semua kakak dan adik saya sudah berkeluarga."
+      ],
+      "contoh_salah": [
+        "Kita harus menghormati Bapak dan Ibu kita.",
+        "Semua Kakak dan Adik saya sudah berkeluarga."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Di tengah kalimat, pola '<Kekerabatan> saya/kita/kami/mereka/nya/mu' dengan huruf kapital dapat diperiksa dengan hati-hati (dikecualikan dari sapaan atau nama diri)."
+    },
+    {
+      "id": "EYD5-I-G-01",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Miring",
+      "rujukan": "Bab I, Bagian G, Butir 1 (hlm. 14)",
+      "deskripsi": "Huruf miring digunakan untuk menuliskan judul buku, judul film, judul album lagu, judul acara televisi, judul siniar, judul lakon, dan nama media massa yang dikutip dalam tulisan, termasuk dalam daftar pustaka.",
+      "contoh_benar": [
+        "Saya sudah membaca buku Salah Asuhan karangan Abdoel Moeis.",
+        "Majalah Poedjangga Baroe menggelorakan semangat kebangsaan.",
+        "Acara Bulan Bahasa dimuat di kabarbahasa.com.",
+        "Siniar Celetuk Bahasa mengangkat tema kebahasaan."
+      ],
+      "contoh_salah": [
+        "Saya sudah membaca buku \"Salah Asuhan\" karangan Abdoel Moeis."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Pada .docx pemeriksaan memerlukan inspeksi gaya run (run.italic); pada teks polos tanpa format, pemeriksaan hanya bersifat saran/peringatan."
+    },
+    {
+      "id": "EYD5-I-G-02",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Miring",
+      "rujukan": "Bab I, Bagian G, Butir 2 (hlm. 14)",
+      "deskripsi": "Huruf miring digunakan untuk menegaskan atau mengkhususkan huruf, bagian kata, kata, atau kelompok kata dalam kalimat.",
+      "contoh_benar": [
+        "Huruf terakhir kata abad adalah d.",
+        "Imbuhan ber- pada kata berjasa bermakna 'memiliki'.",
+        "Dalam bab ini tidak dibahas penggunaan tanda baca."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Penegasan adalah pilihan retoris penulis; sistem tidak boleh memaksa atau menghapus penegasan miring yang disengaja."
+    },
+    {
+      "id": "EYD5-I-G-03",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Miring",
+      "rujukan": "Bab I, Bagian G, Butir 3 (hlm. 15)",
+      "deskripsi": "Huruf miring digunakan untuk menuliskan kata atau ungkapan dalam bahasa daerah dan bahasa asing, termasuk nama ilmiah.",
+      "contoh_benar": [
+        "Nama ilmiah buah manggis adalah Garcinia mangostana.",
+        "Weltanschauung bermakna 'pandangan dunia'.",
+        "Ungkapan tut wuri handayani merupakan semboyan pendidikan.",
+        "Istilah men sana in corpore sano sering digunakan dalam bidang olahraga."
+      ],
+      "contoh_salah": [
+        "Nama ilmiah buah manggis adalah Garcinia mangostana (ditulis tegak tanpa miring).",
+        "Pendekatan machine learning (ditulis tegak tanpa miring) digunakan dalam studi ini."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Dalam .docx, teks yang sudah bergaya miring dihormati sebagai penanda istilah asing/daerah. Untuk teks polos, LLM hanya menandai istilah asing yang jelas belum diserap."
+    },
+    {
+      "id": "EYD5-I-G-03a",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Miring",
+      "rujukan": "Bab I, Bagian G, Butir 3, Catatan a (hlm. 15)",
+      "deskripsi": "Nama diri, seperti nama orang, lembaga, organisasi, atau merek dagang dalam bahasa asing atau bahasa daerah tidak ditulis dengan huruf miring.",
+      "contoh_benar": [
+        "Microsoft Word (ditulis tegak)",
+        "World Health Organization (ditulis tegak)",
+        "Universitas Oxford (ditulis tegak)"
+      ],
+      "contoh_salah": [
+        "World Health Organization (ditulis miring)"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Catatan b (garis bawah satu untuk tulisan tangan/mesin tik) tidak relevan untuk naskah digital .docx."
+    },
+    {
+      "id": "EYD5-I-H-01",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Tebal",
+      "rujukan": "Bab I, Bagian H, Butir 1 (hlm. 15)",
+      "deskripsi": "Huruf tebal digunakan untuk menegaskan bagian tulisan yang sudah ditulis miring.",
+      "contoh_benar": [
+        "Huruf dh, seperti pada kata Ramadhan, tidak terdapat dalam ejaan bahasa Indonesia. (dh tebal-miring)",
+        "Kata et dalam ungkapan ora et labora berarti 'dan'. (et tebal-miring)"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pilihan penekanan penulis; tidak diubah otomatis agar tidak merusak gaya penulisan."
+    },
+    {
+      "id": "EYD5-I-H-02",
+      "kelompok": "A. Penggunaan Huruf",
+      "subkelompok": "Huruf Tebal",
+      "rujukan": "Bab I, Bagian H, Butir 2 (hlm. 15-16)",
+      "deskripsi": "Huruf tebal digunakan untuk menegaskan bagian karangan, seperti bab atau subbab.",
+      "contoh_benar": [
+        "BAB I PENDAHULUAN",
+        "1.1 Latar Belakang dan Masalah"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bergantung pada gaya/templat penulisan dokumen (.docx styles) dan bukan kesalahan ejaan teks."
+    }
+  ]
+}

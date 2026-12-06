@@ -1,0 +1,148 @@
+{
+  "metadata": {
+    "sumber": "Kaidah kalimat efektif dan kebakuan kata di luar EYD Edisi V (merujuk KBBI dan Tata Bahasa Baku Bahasa Indonesia)",
+    "file_sumber": "docs/SK_EYD_Edisi_V_16082022.pdf (rujukan silang untuk 'daripada' di Bab II.B.3.e hlm. 21)",
+    "kelompok": "E. Tambahan di Luar Ejaan",
+    "bab_eyd": "Di luar EYD V",
+    "catatan_umum": "Semua temuan pada Kelompok E bertingkat keparahan 'saran' (bukan 'kesalahan' ejaan EYD V) agar tidak merusak gaya penulis dan tidak diterapkan otomatis tanpa persetujuan pengguna."
+  },
+  "aturan": [
+    {
+      "id": "EXT-E-01",
+      "kelompok": "E. Tambahan di Luar Ejaan",
+      "subkelompok": "Kalimat Tidak Efektif - Subjek Ganda / Terhalang Preposisi",
+      "rujukan": "Tata bahasa baku (di luar EYD V)",
+      "deskripsi": "Hindari kalimat tanpa subjek jelas akibat preposisi di awal subjek (mis. 'Bagi mahasiswa harus...', 'Dalam penelitian ini membahas...') atau subjek ganda yang tidak perlu.",
+      "contoh_benar": [
+        "Penelitian ini membahas efektivitas metode pembelajaran.",
+        "Mahasiswa yang terlambat harus melapor ke panitia."
+      ],
+      "contoh_salah": [
+        "Dalam penelitian ini membahas efektivitas metode pembelajaran.",
+        "Bagi mahasiswa yang terlambat harus melapor ke panitia."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Hanya berupa saran terpisah oleh Lapis 2; tidak pernah diterapkan otomatis."
+    },
+    {
+      "id": "EXT-E-02",
+      "kelompok": "E. Tambahan di Luar Ejaan",
+      "subkelompok": "Kalimat Tidak Efektif - Kata Mubazir / Pleonasme",
+      "rujukan": "Tata bahasa baku (di luar EYD V)",
+      "deskripsi": "Hindari pengulangan makna yang mubazir (pleonasme), seperti 'agar supaya', 'para hadirin sekalian', 'sangat ... sekali', 'adalah merupakan', 'demi untuk', 'naik ke atas', 'banyak orang-orang'.",
+      "contoh_benar": [
+        "Agar tugas selesai tepat waktu, kita perlu menyusun jadwal.",
+        "Hadirin dimohon berdiri.",
+        "Rumah itu sangat luas."
+      ],
+      "contoh_salah": [
+        "Agar supaya tugas selesai tepat waktu...",
+        "Para hadirin sekalian dimohon berdiri.",
+        "Rumah itu sangat luas sekali.",
+        "Hal tersebut adalah merupakan masalah utama."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Frasa mubazir tertentu dapat dikenali sebagai saran di Lapis 1/Lapis 2, namun tidak pernah diubah otomatis."
+    },
+    {
+      "id": "EXT-E-03",
+      "kelompok": "E. Tambahan di Luar Ejaan",
+      "subkelompok": "Kalimat Tidak Efektif - Ketidakparalelan",
+      "rujukan": "Tata bahasa baku (di luar EYD V)",
+      "deskripsi": "Unsur perincian yang setara sebaiknya menggunakan kelas kata atau bentuk imbuhan yang sejajar (paralel).",
+      "contoh_benar": [
+        "Tahap kegiatan meliputi perencanaan, pelaksanaan, dan pelaporan."
+      ],
+      "contoh_salah": [
+        "Tahap kegiatan meliputi perencanaan, melaksanakan, dan pelaporan."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Saran terpisah dari Lapis 2; tidak pernah diterapkan otomatis."
+    },
+    {
+      "id": "EXT-E-04",
+      "kelompok": "E. Tambahan di Luar Ejaan",
+      "subkelompok": "Pemakaian 'di mana' dan 'yang mana'",
+      "rujukan": "Tata bahasa baku (di luar EYD V)",
+      "deskripsi": "Kata tanya 'di mana' dan 'yang mana' sebaiknya tidak dipakai sebagai kata sambung (terjemahan harfiah 'where'/'which' dalam bahasa Inggris) di tengah kalimat pernyataan; gunakan 'tempat', 'yang', atau susun ulang kalimat.",
+      "contoh_benar": [
+        "Ruangan tempat mahasiswa berdiskusi cukup nyaman.",
+        "Metode yang digunakan dalam penelitian ini bersifat kualitatif."
+      ],
+      "contoh_salah": [
+        "Ruangan di mana mahasiswa berdiskusi cukup nyaman.",
+        "Metode yang mana digunakan dalam penelitian ini bersifat kualitatif."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Wajib mengecualikan kalimat tanya langsung maupun tidak langsung yang sah (mis. 'Di mana dia tinggal?' atau 'Saya tidak tahu di mana dia tinggal.')."
+    },
+    {
+      "id": "EXT-E-05",
+      "kelompok": "E. Tambahan di Luar Ejaan",
+      "subkelompok": "Pemakaian 'daripada' vs 'dari pada'",
+      "rujukan": "Tata bahasa baku & rujukan silang Bab II, Bagian B, Butir 3.e (hlm. 21)",
+      "deskripsi": "Gabungan kata 'daripada' selalu ditulis serangkai (EYD5-II-B-3e), bukan 'dari pada'. Dalam pemakaian kalimat, 'daripada' digunakan untuk menyatakan perbandingan, bukan penanda hubungan milik atau asal.",
+      "contoh_benar": [
+        "Membaca buku lebih bermanfaat daripada bermain gim seharian.",
+        "Tujuan penelitian ini adalah menguji hipotesis."
+      ],
+      "contoh_salah": [
+        "Membaca buku lebih bermanfaat dari pada bermain gim seharian.",
+        "Tujuan daripada penelitian ini adalah menguji hipotesis."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Kesalahan ejaan 'dari pada' (terpisah) merupakan pelanggaran pasti EYD5-II-B-3e, sedangkan penggunaan 'daripada' untuk penanda milik ('tujuan daripada...') merupakan saran gaya kalimat efektif."
+    },
+    {
+      "id": "EXT-E-06",
+      "kelompok": "E. Tambahan di Luar Ejaan",
+      "subkelompok": "Kata Tidak Baku",
+      "rujukan": "KBBI & data/kamus/kata_baku.json (di luar cakupan rinci EYD V)",
+      "deskripsi": "Penggunaan kata baku bahasa Indonesia sesuai KBBI dan daftar pasangan kata tidak baku -> baku pada kamus lokal.",
+      "contoh_benar": [
+        "aktivitas",
+        "risiko",
+        "analisis",
+        "apotek",
+        "silakan",
+        "mengubah",
+        "sekadar",
+        "sistem",
+        "praktik",
+        "izin"
+      ],
+      "contoh_salah": [
+        "aktifitas",
+        "resiko",
+        "analisa",
+        "apotik",
+        "silahkan",
+        "merubah",
+        "sekedar",
+        "sistim",
+        "praktek",
+        "ijin"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1",
+      "catatan": "Sesuai rincian Kelompok E, tingkat keparahan disetel 'saran' (perlu konfirmasi pengguna apakah kata tidak baku tetap 'saran' atau ingin dinaikkan menjadi 'kesalahan'). Kata yang belum ada di kamus lokal tidak langsung dianggap salah, melainkan berstatus 'perlu dicek'."
+    }
+  ]
+}

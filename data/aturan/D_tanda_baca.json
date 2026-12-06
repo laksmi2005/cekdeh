@@ -1,0 +1,1395 @@
+{
+  "metadata": {
+    "sumber": "SK Kepala Badan Pengembangan dan Pembinaan Bahasa No. 0424/I/BS.00.01/2022 tentang Ejaan Bahasa Indonesia yang Disempurnakan (EYD Edisi V, 16 Agustus 2022)",
+    "file_sumber": "docs/SK_EYD_Edisi_V_16082022.pdf",
+    "kelompok": "D. Pemakaian Tanda Baca",
+    "bab_eyd": "Bab III",
+    "catatan_umum": "Mencakup Bab III EYD Edisi V (hlm. 35-55): semua 15 subbagian tanda baca (A. Titik s.d. O. Apostrof) ditambah 3 aturan konvensi tipografi spasi penulisan digital (TIPO-SPASI-01 s.d. 03) untuk Lapis 1."
+  },
+  "aturan": [
+    {
+      "id": "EYD5-III-A-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik (.)",
+      "rujukan": "Bab III, Bagian A, Butir 1 (hlm. 35)",
+      "deskripsi": "Tanda titik digunakan pada akhir kalimat pernyataan.",
+      "contoh_benar": [
+        "Mereka duduk di sana.",
+        "Dia akan datang pada pertemuan itu."
+      ],
+      "contoh_salah": [
+        "Mereka duduk di sana (tanpa titik di akhir paragraf pernyataan)"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Jangan menandai judul, subjudul, butir daftar singkat, alamat/tanggal surat, atau judul tabel/gambar (lihat EYD5-III-A-06, A-10, A-11)."
+    },
+    {
+      "id": "EYD5-III-A-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik (.)",
+      "rujukan": "Bab III, Bagian A, Butir 2 (hlm. 35)",
+      "deskripsi": "Tanda titik digunakan untuk mengakhiri pernyataan lengkap yang diikuti perincian berupa kalimat baru, paragraf baru, atau subjudul baru.",
+      "contoh_benar": [
+        "Agar lebih jelas, latar belakang dan masalah akan diuraikan secara terpisah seperti tampak pada paparan berikut."
+      ],
+      "contoh_salah": [
+        "... seperti tampak pada paparan berikut: (lalu diikuti paragraf/subjudul baru)"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Membutuhkan konteks antarparagraf."
+    },
+    {
+      "id": "EYD5-III-A-03",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik (.)",
+      "rujukan": "Bab III, Bagian A, Butir 3 (hlm. 36)",
+      "deskripsi": "Tanda titik digunakan di belakang angka atau huruf dalam suatu daftar, perincian, tabel, atau bagan.",
+      "contoh_benar": [
+        "I. Kondisi Kebahasaan di Indonesia",
+        "A. Bahasa Indonesia",
+        "1. Kedudukan"
+      ],
+      "contoh_salah": [
+        "1 Kedudukan (tanpa titik dan tanpa kurung)"
+      ],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pada .docx penomoran sering dikelola oleh fitur numbering XML, bukan teks literal."
+    },
+    {
+      "id": "EYD5-III-A-04",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik (.)",
+      "rujukan": "Bab III, Bagian A, Butir 4 (hlm. 37)",
+      "deskripsi": "Tanda titik tidak digunakan di belakang angka terakhir pada deret nomor dalam perincian.",
+      "contoh_benar": [
+        "2.1 Bahasa",
+        "2.1.1 Fonologi",
+        "II.A.1 Fonologi"
+      ],
+      "contoh_salah": [
+        "2.1. Bahasa",
+        "2.1.1. Fonologi"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pola heading seperti '2.1. Latar Belakang' dapat dideteksi dengan tetap mengecualikan angka versi perangkat lunak atau nomor pasal dalam kutipan."
+    },
+    {
+      "id": "EYD5-III-A-05",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik (.)",
+      "rujukan": "Bab III, Bagian A, Butir 5 (hlm. 37)",
+      "deskripsi": "Tanda titik tidak digunakan pada angka atau huruf yang sudah bertanda kurung dalam perincian.",
+      "contoh_benar": [
+        "1) bahasa nasional",
+        "a) lambang kebanggaan nasional",
+        "(1) akta kelahiran"
+      ],
+      "contoh_salah": [
+        "1.) bahasa nasional",
+        "a.) lambang kebanggaan"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "penuh",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pola seperti '1.)' atau '(1).' di awal butir perincian dapat dideteksi deterministik."
+    },
+    {
+      "id": "EYD5-III-A-06",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik (.)",
+      "rujukan": "Bab III, Bagian A, Butir 6 (hlm. 38)",
+      "deskripsi": "Tanda titik tidak digunakan di belakang angka terakhir, baik satu digit maupun lebih, dalam judul tabel, bagan, grafik, atau gambar.",
+      "contoh_benar": [
+        "Tabel 1 Kondisi Kebahasaan di Indonesia",
+        "Tabel 1.1 Kondisi Bahasa Daerah",
+        "Gambar 1.1 Ruang Rapat"
+      ],
+      "contoh_salah": [
+        "Tabel 1. Kondisi Kebahasaan",
+        "Gambar 1.1. Ruang Rapat"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pola baris diawali 'Tabel/Bagan/Grafik/Gambar <angka>.' dapat dideteksi pada Lapis 1."
+    },
+    {
+      "id": "EYD5-III-A-07",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik (.)",
+      "rujukan": "Bab III, Bagian A, Butir 7 (hlm. 38)",
+      "deskripsi": "Tanda titik digunakan untuk memisahkan angka jam, menit, dan detik yang menunjukkan waktu atau jangka waktu.",
+      "contoh_benar": [
+        "pukul 01.35.20",
+        "01.35.20 jam",
+        "00.20.30 jam"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Catatan penting: EYD V juga membolehkan tanda titik dua (01:35:20) pada Bagian D, Butir 6 (hlm. 45-46). Jadi kedua bentuk (titik dan titik dua) sah."
+    },
+    {
+      "id": "EYD5-III-A-08",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik (.)",
+      "rujukan": "Bab III, Bagian A, Butir 8 (hlm. 38)",
+      "deskripsi": "Tanda titik digunakan untuk memisahkan bilangan ribuan atau kelipatannya yang menunjukkan jumlah.",
+      "contoh_benar": [
+        "Indonesia memiliki lebih dari 13.000 pulau.",
+        "Penduduk kota itu lebih dari 7.000.000 orang.",
+        "Rp225.000.000.000,00"
+      ],
+      "contoh_salah": [
+        "13,000 pulau (gaya Inggris untuk jumlah)",
+        "Rp225,000,000"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Harus hati-hati membedakan pemisah ribuan Inggris vs desimal."
+    },
+    {
+      "id": "EYD5-III-A-09",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik (.)",
+      "rujukan": "Bab III, Bagian A, Butir 9 (hlm. 38)",
+      "deskripsi": "Tanda titik tidak digunakan untuk memisahkan bilangan ribuan atau kelipatannya yang tidak menunjukkan jumlah (seperti tahun, halaman, nomor rekening, NIP).",
+      "contoh_benar": [
+        "tahun 1998",
+        "halaman 1553",
+        "0015645678",
+        "NIP 199701112015041002"
+      ],
+      "contoh_salah": [
+        "tahun 1.998",
+        "halaman 1.553"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pola 'tahun 2.022' atau 'halaman 1.234' dapat dideteksi."
+    },
+    {
+      "id": "EYD5-III-A-10",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik (.)",
+      "rujukan": "Bab III, Bagian A, Butir 10 (hlm. 39)",
+      "deskripsi": "Tanda titik tidak digunakan pada akhir judul dan subjudul.",
+      "contoh_benar": [
+        "Bentuk dan Kedaulatan (Bab I, UUD 1945)",
+        "Gambar 3 Alat Ucap Manusia",
+        "Tabel 5 Sikap Bahasa Generasi Muda Berdasarkan Pendidikan"
+      ],
+      "contoh_salah": [
+        "Bentuk dan Kedaulatan.",
+        "BAB I PENDAHULUAN."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pada .docx dapat memanfaatkan gaya paragraf Heading 1/2/3 untuk menghindari false positive pada kalimat biasa."
+    },
+    {
+      "id": "EYD5-III-A-11",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik (.)",
+      "rujukan": "Bab III, Bagian A, Butir 11 (hlm. 39)",
+      "deskripsi": "Tanda titik tidak digunakan di belakang alamat penerima surat serta tanggal surat.",
+      "contoh_benar": [
+        "Bandung (akhir alamat)",
+        "Jakarta Timur (akhir alamat)",
+        "12 Oktober 2021",
+        "Jakarta, 12 Oktober 2021"
+      ],
+      "contoh_salah": [
+        "Jakarta, 12 Oktober 2021."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Hanya berlaku untuk baris alamat/tanggal surat yang berdiri sendiri, bukan tanggal di akhir kalimat."
+    },
+    {
+      "id": "EYD5-III-B-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 1 (hlm. 39)",
+      "deskripsi": "Tanda koma digunakan di antara unsur-unsur dalam perincian berupa kata, frasa, atau bilangan (termasuk sebelum 'dan'/'atau' pada perincian tiga unsur atau lebih).",
+      "contoh_benar": [
+        "Telepon seluler, komputer, atau internet bukan barang mewah lagi.",
+        "Buku, majalah, dan jurnal termasuk sumber kepustakaan.",
+        "Satu, dua, ... tiga!"
+      ],
+      "contoh_salah": [
+        "Buku, majalah dan jurnal termasuk sumber kepustakaan."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Kaidah koma seri (Oxford comma) wajib di EYD V untuk perincian >=3 unsur sebelum 'dan'/'atau'."
+    },
+    {
+      "id": "EYD5-III-B-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 2 (hlm. 40)",
+      "deskripsi": "Tanda koma digunakan sebelum kata penghubung, seperti tetapi, melainkan, dan sedangkan, dalam kalimat majemuk pertentangan.",
+      "contoh_benar": [
+        "Saya ingin membeli kamera, tetapi uang saya belum cukup.",
+        "Ini bukan milik saya, melainkan milik ayah saya.",
+        "Dia membaca cerita pendek, sedangkan adiknya melukis panorama."
+      ],
+      "contoh_salah": [
+        "Saya ingin membeli kamera tetapi uang saya belum cukup.",
+        "Ini bukan milik saya melainkan milik ayah saya."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Jangan menandai jika 'sedangkan'/'tetapi' berada di awal kalimat atau didahului tanda baca lain seperti titik koma."
+    },
+    {
+      "id": "EYD5-III-B-03",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 3 (hlm. 40)",
+      "deskripsi": "Tanda koma digunakan untuk memisahkan anak kalimat yang mendahului induk kalimat.",
+      "contoh_benar": [
+        "Kalau diundang, saya akan datang.",
+        "Karena baik hati, dia mempunyai banyak teman.",
+        "Agar memiliki wawasan yang luas, kita harus banyak membaca buku."
+      ],
+      "contoh_salah": [
+        "Kalau diundang saya akan datang.",
+        "Karena baik hati dia mempunyai banyak teman."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Membutuhkan analisis struktur klausa melalui konteks Lapis 2."
+    },
+    {
+      "id": "EYD5-III-B-04",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 4 (hlm. 40)",
+      "deskripsi": "Tanda koma tidak digunakan jika induk kalimat mendahului anak kalimat.",
+      "contoh_benar": [
+        "Saya akan datang kalau diundang.",
+        "Dia mempunyai banyak teman karena baik hati.",
+        "Kita harus banyak membaca buku agar memiliki wawasan yang luas."
+      ],
+      "contoh_salah": [
+        "Saya akan datang, kalau diundang.",
+        "Dia mempunyai banyak teman, karena baik hati."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Waspadai kalimat panjang yang memiliki keterangan aposisi atau konjungsi pertentangan; hanya ditandai oleh Lapis 2 bila jelas induk-anak."
+    },
+    {
+      "id": "EYD5-III-B-05",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 5 (hlm. 40)",
+      "deskripsi": "Tanda koma digunakan di belakang kata atau ungkapan penghubung antarkalimat, seperti oleh karena itu, jadi, dengan demikian, sehubungan dengan itu, dan meskipun demikian.",
+      "contoh_benar": [
+        "Oleh karena itu, dia memperoleh beasiswa belajar di luar negeri.",
+        "Jadi, dia berhasil menjadi penulis terkenal.",
+        "Meskipun demikian, anak-anaknya berhasil menjadi sarjana."
+      ],
+      "contoh_salah": [
+        "Oleh karena itu dia memperoleh beasiswa.",
+        "Jadi dia berhasil menjadi penulis terkenal."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Ungkapan penghubung antarkalimat khas di awal kalimat (mis. 'Oleh karena itu,', 'Dengan demikian,', 'Selain itu,', 'Sementara itu,', 'Namun,') harus dibedakan dari fungsi preposisi/intrakalimat (mis. 'Oleh karena itu sangat penting...')."
+    },
+    {
+      "id": "EYD5-III-B-06",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 6 (hlm. 40-41)",
+      "deskripsi": "Tanda koma digunakan sebelum dan/atau sesudah kata seru (seperti o, ya, wah, aduh, hai) dan kata yang dipakai sebagai sapaan (seperti Bu, Dik, Nak).",
+      "contoh_benar": [
+        "O, begitu?",
+        "Wah, bukan main!",
+        "Hati-hati, ya, jalannya licin!",
+        "Nak, kapan kuliahmu selesai?",
+        "Siapa namamu, Dik?"
+      ],
+      "contoh_salah": [
+        "Siapa namamu Dik?",
+        "Wah bukan main!"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Membutuhkan konteks dialog/sapaan."
+    },
+    {
+      "id": "EYD5-III-B-07",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 7 (hlm. 41)",
+      "deskripsi": "Tanda koma digunakan untuk memisahkan petikan langsung dari bagian lain dalam kalimat.",
+      "contoh_benar": [
+        "Kata nenek saya, \"Kita harus berbagi dalam hidup ini.\"",
+        "\"Kita harus berbagi dalam hidup ini,\" kata nenek saya, \"karena manusia adalah makhluk sosial.\""
+      ],
+      "contoh_salah": [
+        "Kata nenek saya \"Kita harus berbagi dalam hidup ini.\""
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Isi di dalam tanda petik tidak diubah; hanya tanda koma pemisah di luar/batas petikan yang dicek."
+    },
+    {
+      "id": "EYD5-III-B-08",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 8 (hlm. 41)",
+      "deskripsi": "Tanda koma tidak digunakan untuk memisahkan petikan langsung yang diakhiri tanda tanya atau tanda seru dari bagian kalimat yang mengikutinya.",
+      "contoh_benar": [
+        "\"Di mana Saudara tinggal?\" tanya Pak Lurah.",
+        "\"Masuk ke dalam kelas sekarang!\" perintahnya."
+      ],
+      "contoh_salah": [
+        "\"Di mana Saudara tinggal?,\" tanya Pak Lurah."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Pola '?\" ,' atau '!\" ,' atau '?,'\" setelah petikan dapat dideteksi."
+    },
+    {
+      "id": "EYD5-III-B-09",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 9 (hlm. 41)",
+      "deskripsi": "Tanda koma digunakan di antara (a) nama dan alamat, (b) bagian-bagian alamat, (c) tempat dan tanggal, serta (d) nama tempat dan wilayah yang ditulis berurutan.",
+      "contoh_benar": [
+        "Sdr. Rahmat Hidayat, Jalan Sumbawa I/18, Kelurahan Merdeka, Kecamatan Sumurbandung, Bandung 40113",
+        "Surabaya, 10 Mei 1960",
+        "Sofifi, Maluku Utara"
+      ],
+      "contoh_salah": [
+        "Surabaya 10 Mei 1960",
+        "Sofifi Maluku Utara"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Kecuali jika alamat ditulis ke bawah baris per baris (EYD5-III-A-11)."
+    },
+    {
+      "id": "EYD5-III-B-10",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 10 (hlm. 41-42)",
+      "deskripsi": "Tanda koma digunakan sesudah salam pembuka, salam penutup, dan nama jabatan penanda tangan surat.",
+      "contoh_benar": [
+        "Dengan hormat,",
+        "Salam sejahtera,",
+        "Hormat kami,",
+        "Kepala Badan,"
+      ],
+      "contoh_salah": [
+        "Dengan hormat.",
+        "Hormat kami."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Berlaku pada bagian surat resmi."
+    },
+    {
+      "id": "EYD5-III-B-11",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 11 (hlm. 42)",
+      "deskripsi": "Tanda koma digunakan di antara nama orang dan singkatan gelar akademis yang mengikutinya untuk membedakannya dari singkatan nama diri, keluarga, atau marga. Spasi digunakan untuk memisahkan unsur nama dan singkatannya serta antargelar dan singkatannya.",
+      "contoh_benar": [
+        "B. Ratulangi, S.E.",
+        "Bambang Irawan, M.Hum.",
+        "Siti Aminah, S.H., M.H.",
+        "Prof. Dr. Muh. Muhlis, S.E., M.A., Ph.D."
+      ],
+      "contoh_salah": [
+        "Bambang Irawan M.Hum.",
+        "Siti Aminah, S.H.,M.H."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Daftar singkatan gelar akademis umum (S.E., S.H., S.Pd., S.Kom., M.Hum., M.Si., Ph.D., dsb.) membantu deteksi koma sebelum gelar dan spasi antargelar."
+    },
+    {
+      "id": "EYD5-III-B-12",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 12 (hlm. 42)",
+      "deskripsi": "Tanda koma digunakan sebelum angka desimal atau di antara rupiah dan sen yang dinyatakan dengan angka.",
+      "contoh_benar": [
+        "12,5 m",
+        "27,3 kg",
+        "Rp500,50",
+        "Rp750,00"
+      ],
+      "contoh_salah": [
+        "12.5 kg (gaya titik desimal bahasa Inggris dalam naskah Indonesia)"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Hati-hati pada naskah sains/teknik yang mungkin mengikuti konvensi penomoran subbab (2.5) atau tabel; jangan ubah angka tanpa konteks satuan/kalimat."
+    },
+    {
+      "id": "EYD5-III-B-13",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 13 (hlm. 43)",
+      "deskripsi": "Tanda koma digunakan untuk mengapit keterangan tambahan atau keterangan aposisi (berbeda dengan keterangan pewatas yang tidak diapit tanda koma).",
+      "contoh_benar": [
+        "Di daerah kami, misalnya, masih banyak bahan tambang yang belum diolah.",
+        "Soekarno, Presiden I Republik Indonesia, merupakan salah seorang pendiri Gerakan Nonblok.",
+        "Siswa yang lulus dengan nilai tinggi akan diterima tanpa tes. (keterangan pewatas, tanpa koma)"
+      ],
+      "contoh_salah": [
+        "Di daerah kami misalnya masih banyak bahan tambang."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Membutuhkan pemahaman fungsi aposisi vs pewatas di Lapis 2."
+    },
+    {
+      "id": "EYD5-III-B-14",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Koma (,)",
+      "rujukan": "Bab III, Bagian B, Butir 14 (hlm. 43)",
+      "deskripsi": "Tanda koma dapat digunakan di belakang keterangan yang terdapat pada awal kalimat untuk menghindari salah pengertian.",
+      "contoh_benar": [
+        "Dalam pengembangan bahasa Indonesia, kita dapat memanfaatkan bahasa daerah.",
+        "Atas perhatian Saudara, kami ucapkan terima kasih."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "EYD V menyatakan 'dapat digunakan' dan memberi contoh pembanding tanpa koma untuk kalimat yang tetap jelas; sehingga bersifat saran keterbacaan."
+    },
+    {
+      "id": "EYD5-III-C-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik Koma (;)",
+      "rujukan": "Bab III, Bagian C, Butir 1 (hlm. 43)",
+      "deskripsi": "Tanda titik koma dapat digunakan sebagai pengganti kata penghubung untuk memisahkan kalimat setara di dalam kalimat majemuk.",
+      "contoh_benar": [
+        "Hari sudah malam; anak-anak masih membaca buku.",
+        "Ayah menyelesaikan pekerjaan; ibu menulis makalah; adik membaca cerita pendek."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bersifat opsional ('dapat digunakan')."
+    },
+    {
+      "id": "EYD5-III-C-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik Koma (;)",
+      "rujukan": "Bab III, Bagian C, Butir 2 (hlm. 43-44)",
+      "deskripsi": "Tanda titik koma digunakan pada bagian perincian yang berupa frasa verbal.",
+      "contoh_benar": [
+        "Syarat mengikuti ujian penerimaan pegawai di lembaga ini adalah (1) berkewarganegaraan Indonesia; (2) berijazah sarjana S-1; (3) berbadan sehat; dan (4) bersedia ditempatkan di seluruh wilayah NKRI."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Diperiksa pada perincian bertingkat/daftar di Lapis 2."
+    },
+    {
+      "id": "EYD5-III-C-03",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik Koma (;)",
+      "rujukan": "Bab III, Bagian C, Butir 3 (hlm. 44)",
+      "deskripsi": "Tanda titik koma digunakan untuk memisahkan bagian-bagian perincian dalam kalimat yang sudah menggunakan tanda koma.",
+      "contoh_benar": [
+        "Ibu membeli buku, pensil, dan tinta; baju, celana, dan kaus; serta pisang, apel, dan jeruk."
+      ],
+      "contoh_salah": [
+        "Ibu membeli buku, pensil, dan tinta, baju, celana, dan kaus, serta pisang, apel, dan jeruk."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Membutuhkan analisis struktur perincian kompleks."
+    },
+    {
+      "id": "EYD5-III-C-04",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik Koma (;)",
+      "rujukan": "Bab III, Bagian C, Butir 4 (hlm. 44)",
+      "deskripsi": "Tanda titik koma digunakan untuk memisahkan sumber-sumber kutipan.",
+      "contoh_benar": [
+        "(Fishman, 1974; Moeliono, 1985; Samuel, 2008; Wardhaugh dan Fuller, 2015)"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Sitasi berada dalam rentang yang dilindungi agar tidak mengubah gaya pengutipan tugas mahasiswa."
+    },
+    {
+      "id": "EYD5-III-D-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik Dua (:)",
+      "rujukan": "Bab III, Bagian D, Butir 1 (hlm. 44)",
+      "deskripsi": "Tanda titik dua digunakan pada akhir suatu pernyataan lengkap yang langsung diikuti perincian atau penjelasan.",
+      "contoh_benar": [
+        "Mereka memerlukan perabot rumah tangga: kursi, meja, dan lemari.",
+        "Saya akan membeli alat tulis kantor: kertas, tinta, spidol, dan pensil."
+      ],
+      "contoh_salah": [
+        "Mereka memerlukan perabot rumah tangga; kursi, meja, dan lemari."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Bandingkan dengan EYD5-III-D-02 bila perincian merupakan bagian kalimat lengkap."
+    },
+    {
+      "id": "EYD5-III-D-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik Dua (:)",
+      "rujukan": "Bab III, Bagian D, Butir 2 (hlm. 44-45)",
+      "deskripsi": "Tanda titik dua tidak digunakan jika perincian atau penjelasan itu merupakan bagian dari kalimat lengkap.",
+      "contoh_benar": [
+        "Kita memerlukan kursi, meja, dan lemari.",
+        "Tahap penelitian yang harus dilakukan meliputi a. persiapan, b. pengumpulan data, c. pengolahan data, dan d. pelaporan."
+      ],
+      "contoh_salah": [
+        "Kita memerlukan: kursi, meja, dan lemari.",
+        "Tahap penelitian meliputi: persiapan, pengumpulan data, dan pelaporan."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Kesalahan sangat umum pada naskah mahasiswa: meletakkan ':' sesudah kata kerja/kata depan seperti 'meliputi:', 'yaitu:', 'adalah:', 'memerlukan:'."
+    },
+    {
+      "id": "EYD5-III-D-03",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik Dua (:)",
+      "rujukan": "Bab III, Bagian D, Butir 3 (hlm. 45)",
+      "deskripsi": "Tanda titik dua digunakan sesudah kata atau frasa yang memerlukan pemerian.",
+      "contoh_benar": [
+        "Ketua: Ahmad Wijaya",
+        "Narasumber: Prof. Dr. Saputra Effendi"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Biasa digunakan dalam format daftar identitas/susunan panitia."
+    },
+    {
+      "id": "EYD5-III-D-04",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik Dua (:)",
+      "rujukan": "Bab III, Bagian D, Butir 4 (hlm. 45)",
+      "deskripsi": "Tanda titik dua digunakan dalam naskah drama sesudah kata yang menunjukkan pelaku dalam percakapan.",
+      "contoh_benar": [
+        "Amir: \"Baik, Bu.\""
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Khusus naskah drama."
+    },
+    {
+      "id": "EYD5-III-D-05",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik Dua (:)",
+      "rujukan": "Bab III, Bagian D, Butir 5 (hlm. 45)",
+      "deskripsi": "Tanda titik dua digunakan di antara (a) jilid atau nomor dan halaman, (b) surah dan ayat dalam kitab suci, serta (c) judul dan anak judul suatu karangan.",
+      "contoh_benar": [
+        "Ultimart 5 (2): 98–105",
+        "Surah Ibrahim: 2–5",
+        "Dari Pemburu ke Terapeutik: Antologi Cerpen Mastera"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Konvensi penulisan rujukan dan subjudul."
+    },
+    {
+      "id": "EYD5-III-D-06",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik Dua (:)",
+      "rujukan": "Bab III, Bagian D, Butir 6 (hlm. 45-46)",
+      "deskripsi": "Tanda titik dua dapat digunakan untuk memisahkan angka jam, menit, dan detik yang menunjukkan waktu atau jangka waktu.",
+      "contoh_benar": [
+        "pukul 01:35:20",
+        "01:35:20 jam"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Alternatif sah selain tanda titik (lihat EYD5-III-A-07)."
+    },
+    {
+      "id": "EYD5-III-D-07",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Titik Dua (:)",
+      "rujukan": "Bab III, Bagian D, Butir 7 (hlm. 46)",
+      "deskripsi": "Tanda titik dua digunakan untuk menuliskan rasio dan hal lain yang menyatakan perbandingan dalam bentuk angka.",
+      "contoh_benar": [
+        "Skala peta ini 1:10.000.",
+        "Jumlah peserta didik laki-laki dan perempuan di kelas itu adalah 2:3."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Penting sebagai pengecualian pada aturan spasi sesudah titik dua (TIPO-SPASI-03)."
+    },
+    {
+      "id": "EYD5-III-E-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Hubung (-)",
+      "rujukan": "Bab III, Bagian E, Butir 1 (hlm. 46)",
+      "deskripsi": "Tanda hubung digunakan untuk menandai bagian kata yang terpenggal oleh pergantian baris.",
+      "contoh_benar": [
+        "ca- / ra",
+        "rum- / put"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan tata letak pergantian baris."
+    },
+    {
+      "id": "EYD5-III-E-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Hubung (-)",
+      "rujukan": "Bab III, Bagian E, Butir 2 (hlm. 46)",
+      "deskripsi": "Tanda hubung digunakan untuk menyambung unsur bentuk ulang.",
+      "contoh_benar": [
+        "anai-anai",
+        "anak-anak",
+        "berulang-ulang",
+        "kemerah-merahan",
+        "mengorek-ngorek"
+      ],
+      "contoh_salah": [
+        "berulang ulang",
+        "kemerah merahan"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Terkait erat dengan EYD5-II-B-2a."
+    },
+    {
+      "id": "EYD5-III-E-03",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Hubung (-)",
+      "rujukan": "Bab III, Bagian E, Butir 3 (hlm. 47)",
+      "deskripsi": "Tanda hubung digunakan untuk (a) menyambung tanggal, bulan, dan tahun yang dinyatakan dengan angka, (b) menyambung huruf dalam kata yang dieja satu demi satu, dan (c) menyatakan skor pertandingan.",
+      "contoh_benar": [
+        "11-11-2022",
+        "p-a-n-i-t-i-a",
+        "2-1"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pola tanggal, ejaan huruf, dan skor."
+    },
+    {
+      "id": "EYD5-III-E-04",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Hubung (-)",
+      "rujukan": "Bab III, Bagian E, Butir 4 (hlm. 47)",
+      "deskripsi": "Tanda hubung digunakan untuk memperjelas hubungan bagian kata atau ungkapan.",
+      "contoh_benar": [
+        "ber-evolusi (vs be-revolusi)",
+        "meng-urus (vs me-ngurus)",
+        "dua-puluh-lima ribuan (25 x 1.000)"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Klarifikasi semantik sesuai maksud penulis."
+    },
+    {
+      "id": "EYD5-III-E-05",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Hubung (-)",
+      "rujukan": "Bab III, Bagian E, Butir 5 (hlm. 47-48)",
+      "deskripsi": "Tanda hubung digunakan untuk merangkaikan unsur yang berbeda, yaitu di antara huruf kapital dan nonkapital serta di antara huruf dan angka.",
+      "contoh_benar": [
+        "se-Indonesia",
+        "peringkat ke-2",
+        "tahun 2000-an",
+        "hari-H",
+        "ber-KTP",
+        "di-SK-kan",
+        "ciptaan-Nya",
+        "D-3",
+        "S-1",
+        "KTP-mu"
+      ],
+      "contoh_salah": [
+        "seIndonesia",
+        "peringkat ke 2",
+        "tahun 2000an",
+        "ciptaanNya"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pola seperti 'ke-2', '2000-an', 'ciptaan-Nya', 'se-Indonesia' dapat dicek Lapis 1 dengan tetap mengecualikan kasus EYD5-III-E-06 (angka melambangkan jumlah huruf)."
+    },
+    {
+      "id": "EYD5-III-E-06",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Hubung (-)",
+      "rujukan": "Bab III, Bagian E, Butir 6 (hlm. 48)",
+      "deskripsi": "Tanda hubung tidak digunakan di antara huruf dan angka jika angka tersebut melambangkan jumlah huruf.",
+      "contoh_benar": [
+        "BP2MI",
+        "P4TK",
+        "P3K"
+      ],
+      "contoh_salah": [
+        "P3-K"
+      ],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Menjadi pengecualian bagi EYD5-III-E-05."
+    },
+    {
+      "id": "EYD5-III-E-07",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Hubung (-)",
+      "rujukan": "Bab III, Bagian E, Butir 7 (hlm. 48)",
+      "deskripsi": "Tanda hubung digunakan untuk merangkai unsur bahasa Indonesia dengan unsur bahasa daerah, bahasa asing, atau slang.",
+      "contoh_benar": [
+        "di-slepet",
+        "ber-pariban",
+        "mem-back up",
+        "di-tafsil",
+        "di-bokisin"
+      ],
+      "contoh_salah": [
+        "membackup",
+        "diupload",
+        "mendownload"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bentuk campur kode populer di tulisan mahasiswa seperti 'diupload', 'mendownload', 'mengupdate' tanpa tanda hubung dapat disarankan pemakaian tanda hubung + miring atau padanan Indonesia-nya."
+    },
+    {
+      "id": "EYD5-III-E-08",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Hubung (-)",
+      "rujukan": "Bab III, Bagian E, Butir 8 (hlm. 48)",
+      "deskripsi": "Tanda hubung digunakan untuk menandai imbuhan atau bentuk terikat yang menjadi objek bahasan.",
+      "contoh_benar": [
+        "Imbuhan pe- pada pekerja bermakna 'orang yang'.",
+        "Bentuk terikat pasca- berasal dari bahasa Sanskerta.",
+        "Bentuk terikat -anda."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Khusus pembahasan linguistik/tata bahasa."
+    },
+    {
+      "id": "EYD5-III-E-09",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Hubung (-)",
+      "rujukan": "Bab III, Bagian E, Butir 9 (hlm. 48)",
+      "deskripsi": "Tanda hubung digunakan untuk menandai dua unsur yang merupakan satu kesatuan.",
+      "contoh_benar": [
+        "suami-istri",
+        "Soekarno-Hatta",
+        "Konferensi Asia-Afrika"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bergantung pada maksud penulis."
+    },
+    {
+      "id": "EYD5-III-F-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Pisah (—)",
+      "rujukan": "Bab III, Bagian F, Butir 1 (hlm. 49)",
+      "deskripsi": "Tanda pisah dapat digunakan untuk mengapit keterangan atau penjelasan yang bukan bagian utama kalimat.",
+      "contoh_benar": [
+        "Kemerdekaan bangsa itu—saya yakin akan tercapai—diperjuangkan oleh bangsa itu sendiri."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bersifat opsional ('dapat digunakan')."
+    },
+    {
+      "id": "EYD5-III-F-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Pisah (—)",
+      "rujukan": "Bab III, Bagian F, Butir 2 (hlm. 49)",
+      "deskripsi": "Tanda pisah dapat digunakan untuk mengapit keterangan atau penjelasan yang merupakan bagian utama kalimat dan dapat saling menggantikan dengan bagian yang dijelaskan.",
+      "contoh_benar": [
+        "Soekarno-Hatta—Proklamator Kemerdekaan RI—diabadikan menjadi nama jalan di beberapa kota di Indonesia."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bersifat opsional ('dapat digunakan')."
+    },
+    {
+      "id": "EYD5-III-F-03",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Pisah (—)",
+      "rujukan": "Bab III, Bagian F, Butir 3 (hlm. 49)",
+      "deskripsi": "Tanda pisah digunakan di antara dua bilangan, tanggal (hari, bulan, tahun), atau tempat yang berarti 'sampai dengan' atau 'sampai ke'.",
+      "contoh_benar": [
+        "Tahun 2019—2022",
+        "Tanggal 5—10 April 2022",
+        "Senin—Jumat",
+        "Jakarta—Bandung"
+      ],
+      "contoh_salah": [
+        "Tahun 2019-2022",
+        "Senin-Jumat"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Ambiguitas tipografis: di Bab III.F.3 (hlm. 49) contoh memakai tanda pisah panjang (— / em-dash), namun di Bab III.D.5 (hlm. 45) rentang halaman '98–105' dan ayat '2–5' tercetak dengan en-dash (–), dan mahasiswa umumnya mengetik tanda hubung ASCII (-). Ditandai sebagai saran atau tunggu konfirmasi pengguna."
+    },
+    {
+      "id": "EYD5-III-G-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Tanya (?)",
+      "rujukan": "Bab III, Bagian G, Butir 1 (hlm. 49)",
+      "deskripsi": "Tanda tanya digunakan di akhir kalimat tanya.",
+      "contoh_benar": [
+        "Kapan Hari Pendidikan Nasional diperingati?",
+        "Siapa pencipta lagu \"Indonesia Raya\"?"
+      ],
+      "contoh_salah": [
+        "Kapan Hari Pendidikan Nasional diperingati."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Membutuhkan deteksi kalimat interogatif vs pernyataan tidak langsung."
+    },
+    {
+      "id": "EYD5-III-G-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Tanya (?)",
+      "rujukan": "Bab III, Bagian G, Butir 2 (hlm. 49-50)",
+      "deskripsi": "Tanda tanya digunakan di dalam tanda kurung untuk menyatakan bagian kalimat yang diragukan atau yang kurang dapat dibuktikan kebenarannya.",
+      "contoh_benar": [
+        "Monumen Nasional mulai dibangun pada tahun 1961 (?).",
+        "Di Indonesia terdapat 740 (?) bahasa daerah."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Penanda keraguan editorial penulis."
+    },
+    {
+      "id": "EYD5-III-H-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Seru (!)",
+      "rujukan": "Bab III, Bagian H (hlm. 50)",
+      "deskripsi": "Tanda seru digunakan untuk mengakhiri ungkapan yang menggambarkan kekaguman, kesungguhan, emosi yang kuat, seruan, atau perintah.",
+      "contoh_benar": [
+        "Alangkah indahnya Taman Laut Bunaken!",
+        "Merdeka!",
+        "Bayarlah pajak tepat waktu!"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bergantung nada dan maksud penulis."
+    },
+    {
+      "id": "EYD5-III-I-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Elipsis (...)",
+      "rujukan": "Bab III, Bagian I, Butir 1 (hlm. 50)",
+      "deskripsi": "Tanda elipsis digunakan untuk menunjukkan bahwa dalam suatu kalimat atau kutipan ada bagian yang dihilangkan atau tidak disebutkan.",
+      "contoh_benar": [
+        "Penyebab kemerosotan ... akan diteliti lebih lanjut.",
+        "..., lain lubuk lain ikannya."
+      ],
+      "contoh_salah": [
+        "Penyebab kemerosotan .. akan diteliti lebih lanjut."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Tanda elipsis memakai tiga titik (... atau …); dua titik (..) atau empat titik di tengah kalimat merupakan salah ketik."
+    },
+    {
+      "id": "EYD5-III-I-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Elipsis (...)",
+      "rujukan": "Bab III, Bagian I, Butir 2 (hlm. 50)",
+      "deskripsi": "Tanda elipsis digunakan untuk menulis ujaran yang tidak selesai dalam dialog.",
+      "contoh_benar": [
+        "\"Menurut saya, …, seperti …. Bagaimana, Bu?\""
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Penggunaan stilistika dalam dialog."
+    },
+    {
+      "id": "EYD5-III-I-03",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Elipsis (...)",
+      "rujukan": "Bab III, Bagian I, Butir 3 (hlm. 50)",
+      "deskripsi": "Tanda elipsis digunakan untuk menandai jeda dalam tuturan yang dituliskan.",
+      "contoh_benar": [
+        "Maju … jalan!",
+        "Kamera … siap!"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Penanda jeda tuturan."
+    },
+    {
+      "id": "EYD5-III-I-04",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Elipsis (...)",
+      "rujukan": "Bab III, Bagian I, Butir 4 (hlm. 51)",
+      "deskripsi": "Tanda elipsis di akhir kalimat diikuti dengan tanda baca akhir kalimat berupa tanda titik, tanda tanya, atau tanda seru (sehingga menjadi empat titik jika diakhiri titik).",
+      "contoh_benar": [
+        "Dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 disebutkan bahwa bahasa negara ialah ….",
+        "\"Jadi, mengapa selama ini dia bekerja sebagai …?\"",
+        "\"Pergi dari sini jika kamu …!\""
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Membutuhkan konteks akhir kalimat kutipan tak lengkap."
+    },
+    {
+      "id": "EYD5-III-J-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Petik (\"...\")",
+      "rujukan": "Bab III, Bagian J, Butir 1 (hlm. 51)",
+      "deskripsi": "Tanda petik digunakan untuk mengapit petikan langsung yang berasal dari pembicaraan, naskah, atau bahan tertulis lain.",
+      "contoh_benar": [
+        "\"Merdeka atau mati!\" seru Bung Tomo dalam pidatonya.",
+        "\"Kerjakan tugas ini sekarang,\" perintah atasannya, \"karena besok akan dibahas dalam rapat!\""
+      ],
+      "contoh_salah": [
+        "\"Merdeka atau mati! seru Bung Tomo (tanda petik tidak berpasangan)"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Tanda petik ganda yang tidak berpasangan dalam satu paragraf dapat dideteksi sebagai peringatan."
+    },
+    {
+      "id": "EYD5-III-J-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Petik (\"...\")",
+      "rujukan": "Bab III, Bagian J, Butir 2 (hlm. 51)",
+      "deskripsi": "Tanda petik digunakan untuk mengapit judul puisi, judul lagu, judul artikel, judul naskah, judul bab buku, judul pidato/khotbah, atau tema/subtema yang terdapat di dalam kalimat.",
+      "contoh_benar": [
+        "Puisi \"Pahlawanku\" terdapat pada halaman 125 buku itu.",
+        "Saya sedang membaca \"Peningkatan Mutu Daya Ungkap Bahasa Indonesia\" dalam buku Bahasa Indonesia Menuju Masyarakat Madani."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bedakan dengan judul buku/film/media massa yang memakai huruf miring (EYD5-I-G-01)."
+    },
+    {
+      "id": "EYD5-III-J-03",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Petik (\"...\")",
+      "rujukan": "Bab III, Bagian J, Butir 3 (hlm. 51-52)",
+      "deskripsi": "Tanda petik digunakan untuk mengapit istilah ilmiah yang kurang dikenal atau kata yang mempunyai arti khusus.",
+      "contoh_benar": [
+        "\"Peladen\" komputer ini sudah tidak berfungsi.",
+        "Dilarang memberikan \"amplop\" kepada petugas!"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pilihan penekanan makna khusus oleh penulis."
+    },
+    {
+      "id": "EYD5-III-K-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Petik Tunggal ('...')",
+      "rujukan": "Bab III, Bagian K, Butir 1 (hlm. 52)",
+      "deskripsi": "Tanda petik tunggal digunakan untuk mengapit petikan yang terdapat dalam petikan lain.",
+      "contoh_benar": [
+        "Tanya dia, \"Kaudengar bunyi 'kring-kring' tadi?\""
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kutipan bersarang."
+    },
+    {
+      "id": "EYD5-III-K-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Petik Tunggal ('...')",
+      "rujukan": "Bab III, Bagian K, Butir 2 (hlm. 52)",
+      "deskripsi": "Tanda petik tunggal digunakan untuk mengapit makna, padanan, atau penjelasan kata atau ungkapan.",
+      "contoh_benar": [
+        "tergugat 'yang digugat'",
+        "self quarantine 'karantina mandiri'"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Konvensi penulisan glosa makna."
+    },
+    {
+      "id": "EYD5-III-L-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Kurung ((...))",
+      "rujukan": "Bab III, Bagian L, Butir 1 (hlm. 52)",
+      "deskripsi": "Tanda kurung digunakan untuk mengapit keterangan tambahan, seperti singkatan atau padanan kata asing.",
+      "contoh_benar": [
+        "Uji Kemahiran Berbahasa Indonesia (UKBI)",
+        "Banyak pemengaruh (influencer) yang mendapat apresiasi."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Keterangan tambahan opsional."
+    },
+    {
+      "id": "EYD5-III-L-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Kurung ((...))",
+      "rujukan": "Bab III, Bagian L, Butir 2 (hlm. 52-53)",
+      "deskripsi": "Tanda kurung digunakan untuk mengapit keterangan atau penjelasan yang bukan bagian utama kalimat.",
+      "contoh_benar": [
+        "Keterangan itu (lihat Tabel 10) menunjukkan arus perkembangan baru pasar dalam negeri."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Keterangan sisipan."
+    },
+    {
+      "id": "EYD5-III-L-03",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Kurung ((...))",
+      "rujukan": "Bab III, Bagian L, Butir 3 (hlm. 53)",
+      "deskripsi": "Tanda kurung digunakan untuk mengapit kata yang keberadaannya di dalam teks dapat dimunculkan atau dihilangkan.",
+      "contoh_benar": [
+        "Dia berangkat ke kantor dengan (bus) Transjakarta.",
+        "Pesepak bola kenamaan itu berasal dari (Kota) Padang."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pilihan penulisan kata opsional."
+    },
+    {
+      "id": "EYD5-III-L-04",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Kurung ((...))",
+      "rujukan": "Bab III, Bagian L, Butir 4 (hlm. 53)",
+      "deskripsi": "Tanda kurung digunakan untuk mengapit huruf atau angka sebagai penanda perincian yang ditulis ke samping atau ke bawah di dalam kalimat.",
+      "contoh_benar": [
+        "Faktor produksi menyangkut (a) bahan baku, (b) biaya produksi, dan (c) tenaga kerja."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Penanda perincian dengan kurung pembuka dan penutup."
+    },
+    {
+      "id": "EYD5-III-M-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Kurung Siku ([...])",
+      "rujukan": "Bab III, Bagian M, Butir 1 (hlm. 53)",
+      "deskripsi": "Tanda kurung siku digunakan untuk mengapit huruf, kata, atau kelompok kata sebagai koreksi atau tambahan atas kesalahan atau kekurangan di dalam naskah asli yang ditulis orang lain.",
+      "contoh_benar": [
+        "Sang Sapurba men[d]engar bunyi gemerisik.",
+        "Penggunaan bahasa dalam karya ilmiah harus sesuai [dengan] kaidah bahasa Indonesia."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Khusus penyuntingan kutipan/filologi."
+    },
+    {
+      "id": "EYD5-III-M-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Kurung Siku ([...])",
+      "rujukan": "Bab III, Bagian M, Butir 2 (hlm. 53)",
+      "deskripsi": "Tanda kurung siku digunakan untuk mengapit keterangan dalam kalimat penjelas yang terdapat dalam tanda kurung.",
+      "contoh_benar": [
+        "Persamaan kedua proses itu (perbedaannya dibicarakan di dalam Bab II [lihat halaman 35—38]) perlu dibentangkan di sini."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kurung bersarang."
+    },
+    {
+      "id": "EYD5-III-N-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Garis Miring (/)",
+      "rujukan": "Bab III, Bagian N, Butir 1 (hlm. 54)",
+      "deskripsi": "Tanda garis miring digunakan dalam nomor surat, nomor pada alamat, dan penandaan masa 1 tahun yang terbagi dalam 2 tahun takwim.",
+      "contoh_benar": [
+        "Nomor: 7/PK/II/2022",
+        "Jalan Kramat III/10"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Konvensi penomoran surat, alamat, dan tahun ajaran/takwim."
+    },
+    {
+      "id": "EYD5-III-N-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Garis Miring (/)",
+      "rujukan": "Bab III, Bagian N, Butir 2 (hlm. 54)",
+      "deskripsi": "Tanda garis miring digunakan sebagai pengganti kata dan, atau, serta setiap.",
+      "contoh_benar": [
+        "AD/ART",
+        "darat/laut",
+        "dan/atau",
+        "Rp75.000,00/meter",
+        "150 km/jam"
+      ],
+      "contoh_salah": [
+        "dan / atau (dengan spasi yang memecah frasa)"
+      ],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Perhatikan garis miring ditulis tanpa spasi di kedua sisinya."
+    },
+    {
+      "id": "EYD5-III-N-03",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Garis Miring (/)",
+      "rujukan": "Bab III, Bagian N, Butir 3 (hlm. 54-55)",
+      "deskripsi": "Tanda garis miring dapat digunakan untuk mengapit huruf, kata, atau kelompok kata sebagai koreksi atau pengurangan atas kesalahan atau kelebihan di dalam naskah asli yang ditulis orang lain.",
+      "contoh_benar": [
+        "Asmara/n/dana merupakan salah satu tembang macapat budaya Jawa.",
+        "Dia sedang menyelesaikan /h/utangnya di bank."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Khusus penyuntingan teks filologi/naskah asli."
+    },
+    {
+      "id": "EYD5-III-O-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Tanda Apostrof (')",
+      "rujukan": "Bab III, Bagian O (hlm. 55)",
+      "deskripsi": "Tanda apostrof dapat digunakan untuk menunjukkan penghilangan bagian kata atau bagian angka tahun dalam konteks tertentu. Catatan resmi: penggunaan tanda apostrof ini lazim dalam ragam nonstandar.",
+      "contoh_benar": [
+        "Dia 'kan kusurati.",
+        "Malam 'lah tiba.",
+        "5-2-'21"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pada naskah akademik formal, bentuk penyingkatan seperti 'kan atau 'lah tidak lazim karena termasuk ragam nonstandar."
+    },
+    {
+      "id": "TIPO-SPASI-01",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Konvensi Tipografi Spasi",
+      "rujukan": "Konvensi tipografi penulisan (di luar butir bernomor EYD V)",
+      "deskripsi": "Hindari penggunaan spasi ganda (dua spasi atau lebih berturut-turut) di dalam kalimat.",
+      "contoh_benar": [
+        "Mahasiswa itu membaca buku di perpustakaan."
+      ],
+      "contoh_salah": [
+        "Mahasiswa itu  membaca buku di perpustakaan."
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "penuh",
+      "status_implementasi": "diimplementasikan_lapis_1",
+      "catatan": "Dikecualikan untuk blok kode, rumus, atau perataan spasi awal baris jika disengaja."
+    },
+    {
+      "id": "TIPO-SPASI-02",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Konvensi Tipografi Spasi",
+      "rujukan": "Konvensi tipografi penulisan (di luar butir bernomor EYD V)",
+      "deskripsi": "Tidak ada spasi sebelum tanda baca penutup titik (.), koma (,), titik koma (;), titik dua (:), tanda tanya (?), dan tanda seru (!).",
+      "contoh_benar": [
+        "Saya membaca buku, majalah, dan jurnal.",
+        "Apa maksudnya?"
+      ],
+      "contoh_salah": [
+        "Saya membaca buku , majalah , dan jurnal .",
+        "Apa maksudnya ?"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "penuh",
+      "status_implementasi": "diimplementasikan_lapis_1",
+      "catatan": "Dikecualikan untuk elipsis setelah kata ('Penyebab kemerosotan ... akan diteliti') dan format tabel/pemerian yang memang meratakan titik dua seperti pada contoh Bab III.D.3 (hlm. 45)."
+    },
+    {
+      "id": "TIPO-SPASI-03",
+      "kelompok": "D. Pemakaian Tanda Baca",
+      "subkelompok": "Konvensi Tipografi Spasi",
+      "rujukan": "Konvensi tipografi penulisan (di luar butir bernomor EYD V)",
+      "deskripsi": "Gunakan satu spasi sesudah tanda baca koma, titik, titik koma, titik dua, tanda tanya, dan tanda seru yang diikuti kata atau kalimat berikutnya.",
+      "contoh_benar": [
+        "Buku, majalah, dan jurnal.",
+        "Skala peta ini 1:10.000.",
+        "Rp5.000,00"
+      ],
+      "contoh_salah": [
+        "Buku,majalah,dan jurnal.",
+        "Selesai.Selanjutnya kita bahas."
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "penuh",
+      "status_implementasi": "diimplementasikan_lapis_1",
+      "catatan": "Pengecualian ketat: angka desimal/ribuan (12,5 / 13.000), waktu (01.35.20 / 01:35:20), rasio (1:10.000), singkatan bertitik dalam unsur seperti a.n., S.E., Dr., penomoran subbab (2.1.1), tanda tutup kurung/petik (.\") atau (\"), serta URL, email, dan kode."
+    }
+  ]
+}

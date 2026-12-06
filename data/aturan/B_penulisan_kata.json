@@ -1,0 +1,1333 @@
+{
+  "metadata": {
+    "sumber": "SK Kepala Badan Pengembangan dan Pembinaan Bahasa No. 0424/I/BS.00.01/2022 tentang Ejaan Bahasa Indonesia yang Disempurnakan (EYD Edisi V, 16 Agustus 2022)",
+    "file_sumber": "docs/SK_EYD_Edisi_V_16082022.pdf",
+    "kelompok": "B. Penulisan Kata",
+    "bab_eyd": "Bab II",
+    "catatan_umum": "Mencakup Bab II EYD Edisi V (hlm. 17-34): kata dasar, kata turunan (berimbuhan, bentuk ulang, gabungan kata), pemenggalan kata, kata depan, partikel, singkatan dan akronim, angka dan bilangan, kata ganti ku-/kau-/-ku/-mu/-nya, dan kata sandang si dan sang."
+  },
+  "aturan": [
+    {
+      "id": "EYD5-II-A",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Dasar",
+      "rujukan": "Bab II, Bagian A (hlm. 17)",
+      "deskripsi": "Kata dasar ditulis secara mandiri (terpisah dari kata lain).",
+      "contoh_benar": [
+        "kantor",
+        "pergi",
+        "ramai",
+        "sangat"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah dasar penulisan leksikal; salah gabung/pisah spesifik ditangani di kata turunan, kata depan, dan gabungan kata."
+    },
+    {
+      "id": "EYD5-II-B-1a",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Turunan - Kata Berimbuhan",
+      "rujukan": "Bab II, Bagian B, Butir 1.a (hlm. 17)",
+      "deskripsi": "Kata yang mendapat imbuhan (awalan, sisipan, akhiran, serta gabungan awalan dan akhiran) ditulis serangkai dengan imbuhannya.",
+      "contoh_benar": [
+        "berjalan",
+        "mempermudah",
+        "menulis",
+        "dijual",
+        "gelembung",
+        "lukisan",
+        "pemungutan",
+        "perbaikan"
+      ],
+      "contoh_salah": [
+        "di jual",
+        "di tulis",
+        "ke kuat an"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1_dan_2",
+      "catatan": "Pada Lapis 1 diperiksa pola awalan pasif di- yang jelas terpisah (mis. 'di jual', 'di tulis'); kasus ambigu (seperti 'di bagi' vs konteks atau bentuk berhomonim) diperiksa di Lapis 2."
+    },
+    {
+      "id": "EYD5-II-B-1b",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Turunan - Bentuk Terikat",
+      "rujukan": "Bab II, Bagian B, Butir 1.b (hlm. 18)",
+      "deskripsi": "Kata yang mendapat bentuk terikat (seperti adi-, antar-, anti-, bi-, dwi-, eka-, ekstra-, in-, infra-, ko-, kontra-, loka-, makro-, mikro-, multi-, nir-, non-, pari-, pasca-, pra-, pramu-, pro-, purna-, sapta-, semi-, sub-, super-, swa-, tan-, tele-, trans-, tri-, tuna-, ultra-, wira-, -anda, -sentris, -hedron) ditulis serangkai jika mengacu pada konsep keilmuan tertentu.",
+      "contoh_benar": [
+        "antargolongan",
+        "antikekerasan",
+        "ekstrakurikuler",
+        "infrastruktur",
+        "kontraindikasi",
+        "lokakarya",
+        "mikrobiologi",
+        "nonkolaborasi",
+        "pascasarjana",
+        "praanggapan",
+        "subbagian",
+        "swadaya",
+        "ultramodern"
+      ],
+      "contoh_salah": [
+        "antar golongan",
+        "pasca sarjana",
+        "sub bagian",
+        "non kolaborasi"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1",
+      "catatan": "Bentuk terikat yang sering salah dipisah (mis. pasca, sub, antar, non, pra, multi, semi, ultra) dapat dideteksi lewat kamus dan pola tertentu, kecuali jika diikuti kata berhuruf kapital atau miring (lihat 1.c dan 1.d)."
+    },
+    {
+      "id": "EYD5-II-B-1c",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Turunan - Bentuk Terikat + Kapital",
+      "rujukan": "Bab II, Bagian B, Butir 1.c (hlm. 18)",
+      "deskripsi": "Kata yang diawali huruf kapital dan mendapat bentuk terikat dirangkaikan dengan tanda hubung (-).",
+      "contoh_benar": [
+        "non-Indonesia",
+        "pan-Afrika",
+        "pro-Barat",
+        "anti-PKI",
+        "non-ASEAN",
+        "non-Korpri",
+        "pasca-Orba"
+      ],
+      "contoh_salah": [
+        "nonIndonesia",
+        "pro Barat",
+        "non ASEAN"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pola '<bentuk_terikat> <KataKapital>' atau '<bentuk_terikat><KataKapital>' tanpa tanda hubung dapat dideteksi dengan daftar bentuk terikat resmi."
+    },
+    {
+      "id": "EYD5-II-B-1d",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Turunan - Bentuk Terikat + Huruf Miring",
+      "rujukan": "Bab II, Bagian B, Butir 1.d (hlm. 18)",
+      "deskripsi": "Kata yang ditulis dengan huruf miring dan mendapat bentuk terikat dirangkaikan dengan tanda hubung (-).",
+      "contoh_benar": [
+        "anti-mainstream",
+        "pasca-reshuffle",
+        "pra-Aufklaerung",
+        "super-jegeg"
+      ],
+      "contoh_salah": [
+        "antimainstream",
+        "pasca reshuffle"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Membutuhkan deteksi istilah asing/daerah atau gaya huruf miring pada unsur dasarnya."
+    },
+    {
+      "id": "EYD5-II-B-1e",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Turunan - Bentuk Terikat maha-",
+      "rujukan": "Bab II, Bagian B, Butir 1.e (hlm. 19)",
+      "deskripsi": "Bentuk terikat maha- dan kata dasar atau kata berimbuhan yang mengacu pada nama atau sifat Tuhan ditulis terpisah dengan huruf awal kapital sebagai pengkhususan.",
+      "contoh_benar": [
+        "Yang Maha Esa",
+        "Tuhan Yang Maha Kuasa",
+        "Yang Maha Pengasih",
+        "Tuhan Yang Maha Pengampun",
+        "Tuhan Yang Maha Pemberi Rezeki"
+      ],
+      "contoh_salah": [
+        "Tuhan Yang Mahakuasa",
+        "Yang Maha kuasa"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1",
+      "catatan": "Perubahan penting di EYD V (berbeda dari PUEBI 2015 yang merangkaikan 'Mahakuasa'): di EYD V seluruh bentuk 'Maha <Sifat Tuhan>' ditulis terpisah dengan huruf awal kapital (mis. 'Yang Maha Kuasa', 'Yang Maha Esa')."
+    },
+    {
+      "id": "EYD5-II-B-2a",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Turunan - Bentuk Ulang",
+      "rujukan": "Bab II, Bagian B, Butir 2.a (hlm. 19)",
+      "deskripsi": "Bentuk ulang ditulis dengan menggunakan tanda hubung (-) di antara unsur-unsurnya.",
+      "contoh_benar": [
+        "anak-anak",
+        "berjalan-jalan",
+        "mencari-cari",
+        "sayur-mayur",
+        "terus-menerus",
+        "dag-dig-dug"
+      ],
+      "contoh_salah": [
+        "anak anak",
+        "masing masing",
+        "rata2",
+        "anak2"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1",
+      "catatan": "Pada Lapis 1 dapat mendeteksi pengulangan kata identik tanpa tanda hubung (dengan pengecualian kasus sah seperti 'yang yang' tidak ada, tapi hati-hati angka/singkatan atau kata tugas yang berdekatan secara kebetulan seperti 'untuk untuk' atau nama) serta singkatan tidak baku dengan angka '2' (mis. 'anak2')."
+    },
+    {
+      "id": "EYD5-II-B-2b",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Turunan - Bentuk Ulang Gabungan Kata",
+      "rujukan": "Bab II, Bagian B, Butir 2.b (hlm. 19)",
+      "deskripsi": "Bentuk ulang gabungan kata ditulis dengan mengulang unsur pertama.",
+      "contoh_benar": [
+        "kapal-kapal barang",
+        "kereta-kereta api cepat",
+        "rak-rak buku",
+        "surat-surat kabar"
+      ],
+      "contoh_salah": [
+        "kapal barang-kapal barang",
+        "surat kabar-surat kabar"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Membutuhkan analisis struktur frasa nomina melalui konteks."
+    },
+    {
+      "id": "EYD5-II-B-3a",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Turunan - Gabungan Kata",
+      "rujukan": "Bab II, Bagian B, Butir 3.a (hlm. 19-20)",
+      "deskripsi": "Unsur gabungan kata, termasuk istilah khusus, ditulis terpisah.",
+      "contoh_benar": [
+        "cendera mata",
+        "duta besar",
+        "ibu kota",
+        "kambing hitam",
+        "mata acara",
+        "meja tulis",
+        "model linear",
+        "orang tua",
+        "rumah sakit",
+        "segi empat",
+        "simpang lima",
+        "wali kota"
+      ],
+      "contoh_salah": [
+        "ibukota",
+        "orangtua",
+        "walikota",
+        "rumahsakit",
+        "segiempat",
+        "cenderamata"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1",
+      "catatan": "Gabungan kata yang sering salah dirangkai (mis. 'terimakasih', 'kerjasama', 'ibukota', 'orangtua', 'walikota', 'tandatangan') diperiksa via kamus di Lapis 1."
+    },
+    {
+      "id": "EYD5-II-B-3b",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Turunan - Gabungan Kata Bertanda Hubung",
+      "rujukan": "Bab II, Bagian B, Butir 3.b (hlm. 20)",
+      "deskripsi": "Gabungan kata yang dapat menimbulkan salah pengertian ditulis dengan membubuhkan tanda hubung (-) di antara unsur-unsurnya.",
+      "contoh_benar": [
+        "buku-sejarah baru ('buku sejarah yang baru, bukan buku bekas')",
+        "buku sejarah-baru ('buku tentang sejarah baru')",
+        "ibu-bapak kami ('ibu dan bapak kami')",
+        "ibu bapak-kami ('ibu dari bapak kami (nenek)')"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bergantung pada maksud semantik penulis."
+    },
+    {
+      "id": "EYD5-II-B-3c",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Turunan - Gabungan Kata Berimbuhan Awalan & Akhiran",
+      "rujukan": "Bab II, Bagian B, Butir 3.c (hlm. 20)",
+      "deskripsi": "Gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai.",
+      "contoh_benar": [
+        "dilipatgandakan",
+        "menggarisbawahi",
+        "menyebarluaskan",
+        "penghancurleburan",
+        "pertanggungjawaban"
+      ],
+      "contoh_salah": [
+        "di lipat gandakan",
+        "menggaris bawahi",
+        "menyebar luaskan",
+        "pertanggung jawaban"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1",
+      "catatan": "Bentuk-bentuk populer seperti 'pertanggung jawaban', 'menggaris bawahi', 'menyebar luaskan' masuk kamus Lapis 1; kasus produktif lain ditangani Lapis 2."
+    },
+    {
+      "id": "EYD5-II-B-3d",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Turunan - Gabungan Kata Berawalan atau Berakhiran Saja",
+      "rujukan": "Bab II, Bagian B, Butir 3.d (hlm. 20)",
+      "deskripsi": "Gabungan kata yang hanya mendapat awalan atau akhiran ditulis terpisah.",
+      "contoh_benar": [
+        "bertepuk tangan",
+        "menganak sungai",
+        "garis bawahi",
+        "sebar luaskan"
+      ],
+      "contoh_salah": [
+        "bertepuktangan",
+        "garisbawahi",
+        "sebarluaskan"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1",
+      "catatan": "Contoh umum seperti 'bertepuktangan', 'garisbawahi', 'sebarluaskan', 'bertandatangan' diperiksa lewat kamus dan Lapis 2."
+    },
+    {
+      "id": "EYD5-II-B-3e",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Turunan - Gabungan Kata yang Ditulis Serangkai",
+      "rujukan": "Bab II, Bagian B, Butir 3.e (hlm. 20-21)",
+      "deskripsi": "Gabungan kata tertentu yang sudah padu ditulis serangkai: acapkali, adakala, apalagi, bagaimana, barangkali, beasiswa, belasungkawa, bilamana, bumiputra, daripada, darmabakti, dukacita, hulubalang, kacamata, karyawisata, kasatmata, kosakata, manasuka, matahari, olahraga, padahal, peribahasa, perilaku, puspawarna, saputangan, sediakala, segitiga, sukacita, sukarela, syahbandar.",
+      "contoh_benar": [
+        "acapkali",
+        "apalagi",
+        "barangkali",
+        "beasiswa",
+        "daripada",
+        "kacamata",
+        "kosakata",
+        "olahraga",
+        "perilaku",
+        "saputangan",
+        "segitiga",
+        "sukarela"
+      ],
+      "contoh_salah": [
+        "apa lagi (bila bermakna konjungsi penguat, bukan 'apa lagi yang diminta')",
+        "dari pada",
+        "kaca mata",
+        "kosa kata",
+        "olah raga",
+        "peri laku",
+        "sapu tangan",
+        "segi tiga",
+        "suka rela"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1",
+      "catatan": "Sebagian besar pasangan (seperti 'dari pada' -> 'daripada', 'kosa kata' -> 'kosakata', 'olah raga' -> 'olahraga', 'kaca mata' -> 'kacamata') aman diperiksa di Lapis 1; namun frasa seperti 'apa lagi' atau 'mana suka' perlu kehati-hatian konteks."
+    },
+    {
+      "id": "EYD5-II-C-1a",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Kata Dasar",
+      "rujukan": "Bab II, Bagian C, Butir 1.a (hlm. 21)",
+      "deskripsi": "Jika di tengah kata dasar terdapat huruf vokal yang berurutan, pemenggalannya dilakukan di antara kedua huruf vokal itu.",
+      "contoh_benar": [
+        "bu-ah",
+        "ma-in",
+        "ni-at",
+        "sa-at"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pemenggalan kata pada akhir baris tidak dapat dievaluasi secara andal pada naskah digital reflowable (.docx/teks)."
+    },
+    {
+      "id": "EYD5-II-C-1b",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Kata Dasar",
+      "rujukan": "Bab II, Bagian C, Butir 1.b (hlm. 21)",
+      "deskripsi": "Monoftong eu tidak dipenggal.",
+      "contoh_benar": [
+        "ci-leun-cang",
+        "seu-da-ti",
+        "seu-lu-mat"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan pemenggalan baris."
+    },
+    {
+      "id": "EYD5-II-C-1c",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Kata Dasar",
+      "rujukan": "Bab II, Bagian C, Butir 1.c (hlm. 21)",
+      "deskripsi": "Diftong ai, au, ei, dan oi tidak dipenggal.",
+      "contoh_benar": [
+        "pan-dai",
+        "sau-da-ra",
+        "sur-vei",
+        "am-boi"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan pemenggalan baris."
+    },
+    {
+      "id": "EYD5-II-C-1d",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Kata Dasar",
+      "rujukan": "Bab II, Bagian C, Butir 1.d (hlm. 21)",
+      "deskripsi": "Jika di tengah kata dasar terdapat huruf konsonan (termasuk gabungan huruf konsonan) di antara dua huruf vokal, pemenggalannya dilakukan sebelum huruf konsonan itu.",
+      "contoh_benar": [
+        "ba-pak",
+        "de-ngan",
+        "ke-nyang",
+        "la-wan",
+        "mu-ta-khir",
+        "mu-sya-wa-rah"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan pemenggalan baris."
+    },
+    {
+      "id": "EYD5-II-C-1e",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Kata Dasar",
+      "rujukan": "Bab II, Bagian C, Butir 1.e (hlm. 22)",
+      "deskripsi": "Jika di tengah kata dasar terdapat dua huruf konsonan yang berurutan, pemenggalannya dilakukan di antara kedua huruf konsonan itu.",
+      "contoh_benar": [
+        "Ap-ril",
+        "ban-tu",
+        "man-di",
+        "som-bong",
+        "swas-ta"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan pemenggalan baris."
+    },
+    {
+      "id": "EYD5-II-C-1f",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Kata Dasar",
+      "rujukan": "Bab II, Bagian C, Butir 1.f (hlm. 22)",
+      "deskripsi": "Jika di tengah kata dasar terdapat tiga huruf konsonan atau lebih yang masing-masing melambangkan satu bunyi, pemenggalannya dilakukan di antara huruf konsonan pertama dan kedua.",
+      "contoh_benar": [
+        "am-bruk",
+        "ben-trok",
+        "in-fra",
+        "ul-tra",
+        "in-stru-men"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan pemenggalan baris."
+    },
+    {
+      "id": "EYD5-II-C-1g",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Kata Dasar",
+      "rujukan": "Bab II, Bagian C, Butir 1.g (hlm. 22)",
+      "deskripsi": "Gabungan huruf konsonan yang melambangkan satu bunyi tidak dipenggal.",
+      "contoh_benar": [
+        "ba-nyak",
+        "kong-res",
+        "makh-luk",
+        "masy-hur"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan pemenggalan baris."
+    },
+    {
+      "id": "EYD5-II-C-2a",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Kata Berimbuhan",
+      "rujukan": "Bab II, Bagian C, Butir 2.a (hlm. 22-23)",
+      "deskripsi": "Pemenggalan kata berimbuhan dilakukan di antara bentuk dasar dan unsur pembentuknya.",
+      "contoh_benar": [
+        "ber-jalan",
+        "di-ambil",
+        "ke-kasih",
+        "mem-bantu",
+        "makan-an",
+        "di-per-jual-beli-kan"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan pemenggalan baris."
+    },
+    {
+      "id": "EYD5-II-C-2b",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Kata Berimbuhan",
+      "rujukan": "Bab II, Bagian C, Butir 2.b (hlm. 23)",
+      "deskripsi": "Pemenggalan kata berimbuhan yang bentuk dasarnya mengalami perubahan dilakukan seperti pemenggalan pada kata dasar.",
+      "contoh_benar": [
+        "me-ma-kai",
+        "me-ngun-ci",
+        "me-nu-tup",
+        "pe-mi-kir",
+        "pe-nye-but"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan pemenggalan baris."
+    },
+    {
+      "id": "EYD5-II-C-2c",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Kata Berimbuhan",
+      "rujukan": "Bab II, Bagian C, Butir 2.c (hlm. 23)",
+      "deskripsi": "Pemenggalan kata yang mendapat sisipan dilakukan seperti pada kata dasar.",
+      "contoh_benar": [
+        "ge-lem-bung",
+        "ge-mu-ruh",
+        "ge-ri-gi",
+        "si-nam-bung",
+        "te-lun-juk"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan pemenggalan baris."
+    },
+    {
+      "id": "EYD5-II-C-2d",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Kata Berimbuhan",
+      "rujukan": "Bab II, Bagian C, Butir 2.d (hlm. 24)",
+      "deskripsi": "Pemenggalan kata yang menyebabkan munculnya satu huruf di awal atau akhir baris tidak dilakukan.",
+      "contoh_benar": [
+        "Beberapa pendapat mengenai masalah / itu telah disampaikan oleh pembicara.",
+        "Penerapan protokol kesehatan adalah cara termudah meng- / akhiri pandemi ini."
+      ],
+      "contoh_salah": [
+        "Beberapa pendapat mengenai masalah i- / tu telah disampaikan.",
+        "mengakhir- / i pandemi ini."
+      ],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bergantung pada tata letak akhir baris cetak."
+    },
+    {
+      "id": "EYD5-II-C-3",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Kata Gabungan Unsur",
+      "rujukan": "Bab II, Bagian C, Butir 3 (hlm. 24)",
+      "deskripsi": "Jika kata terdiri atas dua unsur atau lebih dan salah satu unsurnya dapat bergabung dengan unsur lain, pemenggalannya dilakukan di antara unsur-unsur itu.",
+      "contoh_benar": [
+        "bio-grafi",
+        "bio-data",
+        "foto-grafi",
+        "foto-kopi",
+        "kilo-meter",
+        "pasca-sarjana"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan pemenggalan baris."
+    },
+    {
+      "id": "EYD5-II-C-4",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Nama Orang",
+      "rujukan": "Bab II, Bagian C, Butir 4 (hlm. 24-25)",
+      "deskripsi": "Nama orang yang terdiri atas dua kata atau lebih pada akhir baris dipenggal di antara kata tersebut.",
+      "contoh_benar": [
+        "... Mohammad / Tabrani.",
+        "... Wage / Rudolf Supratman."
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan tata letak baris."
+    },
+    {
+      "id": "EYD5-II-C-5",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Pemenggalan Singkatan",
+      "rujukan": "Bab II, Bagian C, Butir 5 (hlm. 25)",
+      "deskripsi": "Singkatan tidak dipenggal pada akhir baris.",
+      "contoh_benar": [
+        "Ia telah mengabdi selama sepuluh tahun di / BKKBN.",
+        "... bergelar / R.Ng. Rangga Warsita."
+      ],
+      "contoh_salah": [
+        "Ia telah mengabdi selama sepuluh tahun di BKK- / BN.",
+        "membawa ST- / NK."
+      ],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan tata letak baris."
+    },
+    {
+      "id": "EYD5-II-D",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Depan",
+      "rujukan": "Bab II, Bagian D (hlm. 25)",
+      "deskripsi": "Kata depan, seperti di, ke, dan dari, ditulis terpisah dari kata yang mengikutinya.",
+      "contoh_benar": [
+        "Di mana dia sekarang?",
+        "Mereka ada di mana-mana.",
+        "Kain itu disimpan di dalam lemari.",
+        "Mari, kita berangkat ke kantor.",
+        "Saya pergi ke luar kota.",
+        "Ia keluar dari rumah.",
+        "Cincin itu terbuat dari emas."
+      ],
+      "contoh_salah": [
+        "Dimana dia sekarang?",
+        "disimpan didalam lemari",
+        "berangkat kekantor",
+        "keluar dari rumah -> daripada rumah"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1_dan_2",
+      "catatan": "Pada Lapis 1 diperiksa pola kata tempat/arah yang jelas (seperti 'dimana', 'disini', 'disana', 'disitu', 'didalam', 'diluar', 'diatas', 'dibawah', 'disamping', 'diantara', 'ketengah', 'kekantor', 'kerumah', 'keluar kota', dsb.). Waspadai kata berimbuhan sah seperti 'keluar' (verba), 'kemari', 'kesatuan', 'kepada', 'daripada', 'ketua'."
+    },
+    {
+      "id": "EYD5-II-E-01",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Partikel -lah, -kah, -tah",
+      "rujukan": "Bab II, Bagian E, Butir 1 (hlm. 26)",
+      "deskripsi": "Partikel -lah, -kah, dan -tah ditulis serangkai dengan kata yang mendahuluinya.",
+      "contoh_benar": [
+        "Bacalah buku itu baik-baik!",
+        "Bertepuk tanganlah mengikuti irama!",
+        "Apakah yang tersirat dalam surat itu?",
+        "Siapakah gerangan dia?",
+        "Apatah gunanya bersedih hati?"
+      ],
+      "contoh_salah": [
+        "Baca lah buku itu!",
+        "Apa kah yang tersirat?"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "penuh",
+      "status_implementasi": "diimplementasikan_lapis_1",
+      "catatan": "Pengecualian untuk kata berdiri sendiri yang memang sah atau kutipan bahasa daerah/asing."
+    },
+    {
+      "id": "EYD5-II-E-02",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Partikel pun",
+      "rujukan": "Bab II, Bagian E, Butir 2 (hlm. 26)",
+      "deskripsi": "Partikel pun ditulis terpisah dari kata yang mendahuluinya (kecuali bentuk pun yang merupakan bagian kata penghubung pada butir 3).",
+      "contoh_benar": [
+        "Apa pun permasalahan yang muncul, dia dapat mengatasinya dengan bijaksana.",
+        "Jika kita hendak pulang tengah malam pun, kendaraan masih tersedia.",
+        "Jangankan dua kali, sekali pun engkau belum pernah berkunjung ke rumahku."
+      ],
+      "contoh_salah": [
+        "Apapun permasalahan yang muncul",
+        "siapapun",
+        "dimanapun",
+        "kapanpun"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1_dan_2",
+      "catatan": "Pola umum seperti 'apapun', 'siapapun', 'kapanpun', 'dimanapun', 'kemana pun'/'kemanapun', 'bagaimanapun' vs 'sekali pun' (penekanan jumlah) vs 'sekalipun' (konjungsi 'meskipun') memerlukan konteks di Lapis 2; pasangan tak pernah menjadi konjungsi ('apapun', 'siapapun', 'kapanpun', 'dimanapun') aman di Lapis 1."
+    },
+    {
+      "id": "EYD5-II-E-03",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Partikel pun dalam Kata Penghubung",
+      "rujukan": "Bab II, Bagian E, Butir 3 (hlm. 26)",
+      "deskripsi": "Bentuk pun yang merupakan bagian dari 14 kata penghubung berikut ditulis serangkai: adapun, andaipun, ataupun, bagaimanapun, biarpun, jikapun, kalaupun, kendatipun, maupun, meskipun, sekalipun, sementangpun, sungguhpun, walaupun.",
+      "contoh_benar": [
+        "Meskipun sibuk, dia dapat menyelesaikan tugas tepat pada waktunya.",
+        "Adapun penyebab kemacetan itu belum diketahui.",
+        "Bagaimanapun pekerjaan itu harus selesai minggu depan.",
+        "Sekalipun teman dekat, dia belum pernah sekali pun datang ke rumahku."
+      ],
+      "contoh_salah": [
+        "ada pun",
+        "meski pun",
+        "walau pun",
+        "mau pun",
+        "atau pun",
+        "bagaimana pun"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1_dan_2",
+      "catatan": "Pasangan konjungsi seperti 'meski pun', 'walau pun', 'atau pun', 'mau pun', 'ada pun' pasti salah; untuk 'sekali pun' (sah bila bermakna 'satu kali saja', lihat EYD5-II-E-02) memerlukan konteks."
+    },
+    {
+      "id": "EYD5-II-E-04",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Partikel per",
+      "rujukan": "Bab II, Bagian E, Butir 4 (hlm. 27)",
+      "deskripsi": "Partikel per yang berarti 'demi', 'tiap', 'mulai', atau 'melalui' ditulis terpisah dari kata yang mengikutinya.",
+      "contoh_benar": [
+        "Mereka masuk ke dalam ruang rapat satu per satu.",
+        "Harga kain itu Rp50.000,00 per meter.",
+        "Karyawan itu mendapat kenaikan gaji per 1 Januari.",
+        "Dia menghubungiku per telepon."
+      ],
+      "contoh_salah": [
+        "satu persatu",
+        "permeter",
+        "perbulan"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Hati-hati membedakan partikel 'per' dengan imbuhan 'per-' (mis. 'perhatikan', 'perbaiki', 'perempuan') atau pecahan (EYD5-II-G-08b: 'seperempat', 'persepuluh')."
+    },
+    {
+      "id": "EYD5-II-F-01",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Singkatan Nama Orang, Gelar, Sapaan, Pangkat",
+      "rujukan": "Bab II, Bagian F, Butir 1 (hlm. 27)",
+      "deskripsi": "Singkatan nama orang, gelar, sapaan, atau pangkat diikuti dengan tanda titik di setiap unsur singkatan itu.",
+      "contoh_benar": [
+        "A.H. Nasution",
+        "H. Hamid",
+        "dr. / Dr.",
+        "Dr. (H.C.)",
+        "M.Hum. / M.Si.",
+        "Prof.",
+        "S.E. / S.Kom. / S.Sos.",
+        "Sdr. Lukman",
+        "Kol. Inf. Hendri"
+      ],
+      "contoh_salah": [
+        "S.Kom (tanpa titik di akhir)",
+        "Dr (tanpa titik)",
+        "Prof (tanpa titik)"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Anomali cetak di PDF sumber (hlm. 27): contoh 'S.I.P' tercetak tanpa titik terakhir, padahal bunyi kaidah jelas mewajibkan tanda titik di setiap unsur singkatan gelar."
+    },
+    {
+      "id": "EYD5-II-F-02",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Singkatan Inisial Nama Orang",
+      "rujukan": "Bab II, Bagian F, Butir 2 (hlm. 28)",
+      "deskripsi": "Singkatan nama orang dalam bentuk inisial ditulis tanpa tanda titik.",
+      "contoh_benar": [
+        "LS (Lilis Suryaningsih)",
+        "SDD (Sapardi Djoko Damono)",
+        "STA (Sutan Takdir Alisjahbana)"
+      ],
+      "contoh_salah": [
+        "S.D.D."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Sulit dibedakan secara otomatis dengan singkatan nama yang bukan inisial murni (mis. A.H. Nasution) tanpa pengetahuan niat penulis."
+    },
+    {
+      "id": "EYD5-II-F-03",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Singkatan dan Akronim Huruf Awal Kapital",
+      "rujukan": "Bab II, Bagian F, Butir 3 (hlm. 28)",
+      "deskripsi": "Singkatan, termasuk akronim, yang terdiri atas huruf awal setiap kata ditulis dengan huruf kapital tanpa tanda titik.",
+      "contoh_benar": [
+        "KTP",
+        "KUHP",
+        "NKRI",
+        "PBB",
+        "PT",
+        "UI",
+        "WHO",
+        "BIN",
+        "PAUD",
+        "SIM"
+      ],
+      "contoh_salah": [
+        "K.T.P.",
+        "P.T.",
+        "U.I.",
+        "S.I.M."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Penulisan dengan titik di antara huruf kapital lembaga/singkatan umum (mis. P.T., K.T.P.) bisa dideteksi bila tidak termasuk inisial nama orang."
+    },
+    {
+      "id": "EYD5-II-F-04a",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Singkatan Umum >2 Huruf",
+      "rujukan": "Bab II, Bagian F, Butir 4.a (hlm. 28-29)",
+      "deskripsi": "Singkatan yang terdiri atas lebih dari dua huruf yang lazim digunakan dalam dokumen atau surat-menyurat diikuti dengan tanda titik.",
+      "contoh_benar": [
+        "dkk.",
+        "dll.",
+        "dsb.",
+        "dst.",
+        "hlm.",
+        "sda.",
+        "ttd.",
+        "ybs.",
+        "yth."
+      ],
+      "contoh_salah": [
+        "dkk (tanpa titik)",
+        "dll (tanpa titik)",
+        "dsb (tanpa titik)",
+        "dst (tanpa titik)"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "penuh",
+      "status_implementasi": "diimplementasikan_lapis_1",
+      "catatan": "Daftar tertutup singkatan surat-menyurat (dkk., dll., dsb., dst., hlm., sda., ttd., ybs., yth.) dapat diperiksa akurat di Lapis 1."
+    },
+    {
+      "id": "EYD5-II-F-04b",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Singkatan Umum 2 Huruf",
+      "rujukan": "Bab II, Bagian F, Butir 4.b (hlm. 29)",
+      "deskripsi": "Singkatan yang terdiri atas dua huruf yang lazim digunakan dalam dokumen atau surat-menyurat diikuti tanda titik pada setiap huruf.",
+      "contoh_benar": [
+        "a.n.",
+        "d.a.",
+        "s.d.",
+        "u.b.",
+        "u.p."
+      ],
+      "contoh_salah": [
+        "a/n",
+        "s/d",
+        "u/p",
+        "an.",
+        "sd."
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "penuh",
+      "status_implementasi": "diimplementasikan_lapis_1",
+      "catatan": "Bentuk populer seperti 's/d', 'a/n', 'u/p' terdeteksi pasti di Lapis 1."
+    },
+    {
+      "id": "EYD5-II-F-04c",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Singkatan Alamat",
+      "rujukan": "Bab II, Bagian F, Butir 4.c (hlm. 29)",
+      "deskripsi": "Singkatan yang lazim digunakan dalam penulisan alamat dapat ditulis dengan dua huruf atau lebih dan diakhiri tanda titik.",
+      "contoh_benar": [
+        "Gd. Tabrani",
+        "Jl. Rawamangun",
+        "Gg. Kelinci",
+        "Kav. 5",
+        "Km. 57",
+        "Lt. 2",
+        "No. 9"
+      ],
+      "contoh_salah": [
+        "Jl Rawamangun",
+        "No 9"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Perhatikan 'Km. 57' pada alamat memakai titik, sedangkan 'km' sebagai satuan ukuran (EYD5-II-F-05) tidak memakai titik."
+    },
+    {
+      "id": "EYD5-II-F-05",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Singkatan Satuan, Lambang Kimia, Mata Uang",
+      "rujukan": "Bab II, Bagian F, Butir 5 (hlm. 29)",
+      "deskripsi": "Singkatan satuan ukuran, takaran, dan timbangan; lambang kimia; serta mata uang tidak diikuti tanda titik.",
+      "contoh_benar": [
+        "kVA",
+        "km",
+        "kg",
+        "l",
+        "Cu",
+        "Rp"
+      ],
+      "contoh_salah": [
+        "Rp.",
+        "kg.",
+        "km."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1",
+      "catatan": "Diperiksa terutama 'Rp.' (salah bertitik) dan satuan seperti 'kg.', 'km.', 'cm.', 'gr.' yang bukan berada di akhir kalimat."
+    },
+    {
+      "id": "EYD5-II-F-06",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Akronim Nama Diri",
+      "rujukan": "Bab II, Bagian F, Butir 6 (hlm. 29-30)",
+      "deskripsi": "Akronim nama diri yang berupa gabungan huruf dan suku kata atau gabungan suku kata dari deret kata ditulis dengan huruf awal kapital.",
+      "contoh_benar": [
+        "Bappenas",
+        "Bulog",
+        "Kalteng",
+        "Kowani",
+        "Mabbim",
+        "Suramadu",
+        "Wita"
+      ],
+      "contoh_salah": [
+        "BAPPENAS",
+        "BULOG",
+        "WITA"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Banyak instansi tetap menuliskan akronim resmi mereka seluruhnya kapital di kop/dokumen; pemeriksaan hanya bersifat peringatan/konteks."
+    },
+    {
+      "id": "EYD5-II-F-07",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Akronim Bukan Nama Diri",
+      "rujukan": "Bab II, Bagian F, Butir 7 (hlm. 30)",
+      "deskripsi": "Akronim bukan nama diri yang berupa gabungan huruf dan suku kata atau gabungan suku kata dari deret kata ditulis dengan huruf nonkapital.",
+      "contoh_benar": [
+        "iptek",
+        "pemilu",
+        "puskesmas",
+        "rapim",
+        "rudal",
+        "tilang"
+      ],
+      "contoh_salah": [
+        "IPTEK",
+        "PEMILU",
+        "PUSKESMAS"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kecuali bila berada di awal kalimat atau bagian dari nama diri/judul (mis. Puskesmas Kecamatan X)."
+    },
+    {
+      "id": "EYD5-II-G-01",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Angka dan Bilangan",
+      "rujukan": "Bab II, Bagian G, Butir 1 (hlm. 30)",
+      "deskripsi": "Angka Arab (0-9) atau angka Romawi (I, II, III, IV, V, VI, VII, VIII, IX, X, L, C, D, M) lazim digunakan sebagai lambang bilangan atau nomor.",
+      "contoh_benar": [
+        "0, 1, 2, 3, 4, 5, 6, 7, 8, 9",
+        "I, II, III, IV, V, X, L, C, D, M"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Aturan inventaris lambang angka."
+    },
+    {
+      "id": "EYD5-II-G-02",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Angka dan Bilangan - Satu Kata vs Perincian",
+      "rujukan": "Bab II, Bagian G, Butir 2 (hlm. 30)",
+      "deskripsi": "Bilangan dalam teks yang dapat dinyatakan dengan satu kata ditulis dengan huruf, kecuali jika digunakan secara berurutan seperti dalam perincian.",
+      "contoh_benar": [
+        "Mereka menonton drama itu sampai tiga kali.",
+        "Koleksi pribadi saya lebih dari seribu buku.",
+        "Di antara 72 anggota yang hadir, 52 orang setuju, 15 orang tidak setuju, dan 5 orang abstain."
+      ],
+      "contoh_salah": [
+        "Mereka menonton drama itu sampai 3 kali."
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Harus dikecualikan untuk ukuran/nilai (EYD5-II-G-03), alamat, penomoran bab/tabel, atau bilangan dalam perincian berurutan."
+    },
+    {
+      "id": "EYD5-II-G-03",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Angka dan Bilangan - Ukuran, Nilai Uang, Persentase",
+      "rujukan": "Bab II, Bagian G, Butir 3 (hlm. 30-31)",
+      "deskripsi": "Angka digunakan untuk menyatakan (a) ukuran (panjang, berat, luas, isi, waktu) serta (b) nilai (nilai uang dan persentase). Contoh penulisan: Rp5.000,00; US$3,50; 5%; 7 persen.",
+      "contoh_benar": [
+        "0,5 sentimeter",
+        "5 kilogram",
+        "1 jam 20 menit",
+        "Rp5.000,00",
+        "5%",
+        "7 persen"
+      ],
+      "contoh_salah": [
+        "Rp. 5.000,00",
+        "Rp 5.000,00",
+        "5 %",
+        "7persen"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1",
+      "catatan": "Pada Lapis 1 dapat memeriksa format baku 'Rp<angka>' tanpa titik/spasi setelah Rp, tidak ada spasi sebelum '%', serta pemisahan angka dengan kata 'persen' dan satuan ukuran."
+    },
+    {
+      "id": "EYD5-II-G-04",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Angka dan Bilangan - Awal Kalimat",
+      "rujukan": "Bab II, Bagian G, Butir 4 (hlm. 31)",
+      "deskripsi": "Bilangan berupa angka pada awal kalimat yang terdiri atas lebih dari satu kata didahului kata seperti sebanyak, sejumlah, dan sebesar atau diubah susunan kalimatnya.",
+      "contoh_benar": [
+        "Sebanyak 2.500 orang peserta diundang panitia.",
+        "Sejumlah 25 naskah kuno tersimpan di lemari itu.",
+        "Panitia mengundang 2.500 orang peserta."
+      ],
+      "contoh_salah": [
+        "2.500 orang peserta diundang panitia.",
+        "25 naskah kuno tersimpan di lemari itu."
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "sebagian_lapis_1",
+      "catatan": "Deteksi angka di awal kalimat pada Lapis 1 perlu mengecualikan penomoran daftar (mis. '1. Latar Belakang' atau '2.1 Metodologi') dan tahun/judul."
+    },
+    {
+      "id": "EYD5-II-G-05",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Angka dan Bilangan - Bilangan Besar",
+      "rujukan": "Bab II, Bagian G, Butir 5 (hlm. 31)",
+      "deskripsi": "Angka yang menunjukkan bilangan besar dapat ditulis sebagian dengan huruf supaya lebih mudah dibaca.",
+      "contoh_benar": [
+        "Sebanyak 500 ribu dosis vaksin telah didistribusikan ke beberapa wilayah.",
+        "Dia mendapatkan bantuan 90 juta rupiah untuk mengembangkan usahanya.",
+        "7 triliun rupiah"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bersifat opsional ('dapat ditulis') untuk keterbacaan."
+    },
+    {
+      "id": "EYD5-II-G-06",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Angka dan Bilangan - Alamat",
+      "rujukan": "Bab II, Bagian G, Butir 6 (hlm. 31-32)",
+      "deskripsi": "Angka digunakan sebagai bagian dari alamat, seperti jalan, rumah, apartemen, atau kamar.",
+      "contoh_benar": [
+        "Jalan Kartika I No. 15",
+        "Jalan Kartika I/15",
+        "Hotel Mahameru, Kamar 169",
+        "Gedung Samudra, Lantai II, Ruang 201"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Penanda alamat bergantung konteks."
+    },
+    {
+      "id": "EYD5-II-G-07",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Angka dan Bilangan - Penomoran Karangan & Kitab Suci",
+      "rujukan": "Bab II, Bagian G, Butir 7 (hlm. 32)",
+      "deskripsi": "Angka digunakan untuk menomori bagian karangan atau bagian kitab suci.",
+      "contoh_benar": [
+        "Bab II, Pasal 3, halaman 13",
+        "(Surah Al-'Alaq [96]: 1)",
+        "(Matius 21: 22)"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Konvensi penomoran bagian karangan dan kitab suci."
+    },
+    {
+      "id": "EYD5-II-G-08a",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Angka dan Bilangan - Bilangan Utuh dengan Huruf",
+      "rujukan": "Bab II, Bagian G, Butir 8.a (hlm. 32)",
+      "deskripsi": "Penulisan bilangan utuh dengan huruf (seperti dalam peraturan perundang-undangan, akta, dan kuitansi) ditulis secara mandiri.",
+      "contoh_benar": [
+        "dua belas (12)",
+        "tiga puluh lima (35)",
+        "lima puluh lima ribu (55.000)"
+      ],
+      "contoh_salah": [
+        "duabelas",
+        "tigapuluh lima"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bentuk salah gabung umum (mis. 'duabelas', 'tigapuluh', 'seratuslima') bisa dideteksi."
+    },
+    {
+      "id": "EYD5-II-G-08b",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Angka dan Bilangan - Bilangan Pecahan dengan Huruf",
+      "rujukan": "Bab II, Bagian G, Butir 8.b (hlm. 32)",
+      "deskripsi": "Bilangan pecahan ditulis dengan per- yang dilekatkan pada bilangan penyebut yang mengikutinya.",
+      "contoh_benar": [
+        "setengah atau seperdua (½)",
+        "seperenam belas (1/16)",
+        "tiga perempat (¾)",
+        "dua persepuluh (2/10)",
+        "tiga dua-pertiga (3⅔)",
+        "satu persen (1%)",
+        "satu permil (1‰)"
+      ],
+      "contoh_salah": [
+        "tiga per empat",
+        "dua per sepuluh"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bedakan dengan partikel 'per' yang berarti 'tiap' (EYD5-II-E-04, mis. 'tiga per kelompok')."
+    },
+    {
+      "id": "EYD5-II-G-09",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Angka dan Bilangan - Bilangan Tingkat",
+      "rujukan": "Bab II, Bagian G, Butir 9 (hlm. 32-33)",
+      "deskripsi": "Penulisan bilangan tingkat dapat menggunakan angka Romawi, gabungan awalan ke- dan angka Arab, atau huruf.",
+      "contoh_benar": [
+        "abad VII",
+        "abad ke-7",
+        "abad ketujuh",
+        "Perang Dunia II",
+        "Perang Dunia Ke-2",
+        "Perang Dunia Kedua"
+      ],
+      "contoh_salah": [
+        "abad ke-VII",
+        "abad ke 7",
+        "abad ke tujuh"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "penuh",
+      "status_implementasi": "diimplementasikan_lapis_1",
+      "catatan": "Kesalahan paling sering: mencampur 'ke-' dengan angka Romawi ('ke-II', 'ke-VII') atau menulis 'ke 7' tanpa tanda hubung."
+    },
+    {
+      "id": "EYD5-II-G-10",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Angka dan Bilangan - Angka + Akhiran -an",
+      "rujukan": "Bab II, Bagian G, Butir 10 (hlm. 33)",
+      "deskripsi": "Penulisan angka dan akhiran -an dirangkaikan dengan tanda hubung (-).",
+      "contoh_benar": [
+        "lima lembar uang 5000-an",
+        "seharga 5.000-an",
+        "tahun 2000-an"
+      ],
+      "contoh_salah": [
+        "tahun 2000an",
+        "uang 5000an"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "penuh",
+      "status_implementasi": "diimplementasikan_lapis_1",
+      "catatan": "Di PDF sumber (hlm. 33), contoh mencantumkan baik '5000-an' maupun '5.000-an'. Pengecekan pasti difokuskan pada kurangnya tanda hubung sebelum '-an' (mis. '2000an', '90an')."
+    },
+    {
+      "id": "EYD5-II-G-11",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Angka dan Bilangan - Dokumen Hukum/Keuangan",
+      "rujukan": "Bab II, Bagian G, Butir 11 (hlm. 33)",
+      "deskripsi": "Bilangan seperti yang terdapat dalam peraturan perundang-undangan, akta, atau kuitansi dapat ditulis dengan angka dan diikuti oleh huruf dalam tanda kurung.",
+      "contoh_benar": [
+        "paling lama 1 (satu) tahun",
+        "Rp200.000.000,00 (dua ratus juta rupiah)",
+        "tanggal 13-10-2021 (tiga belas Oktober dua ribu dua puluh satu)"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Konvensi penulisan dokumen hukum/akta/kuitansi."
+    },
+    {
+      "id": "EYD5-II-G-12",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Angka dan Bilangan - Unsur Nama Geografi",
+      "rujukan": "Bab II, Bagian G, Butir 12 (hlm. 33)",
+      "deskripsi": "Bilangan yang digunakan sebagai unsur nama geografi ditulis dengan huruf secara serangkai.",
+      "contoh_benar": [
+        "Kelapadua",
+        "Limapuluhkoto",
+        "Rajaampat",
+        "Simpanglima",
+        "Tigaraksa"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Dalam praktik administrasi resmi beberapa nama daerah tetap memakai spasi (mis. Kabupaten Lima Puluh Kota); jangan diubah otomatis tanpa konteks resmi."
+    },
+    {
+      "id": "EYD5-II-H-01",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Ganti ku-, kau-, -ku, -mu, -nya",
+      "rujukan": "Bab II, Bagian H, Butir 1 (hlm. 34)",
+      "deskripsi": "Kata ganti ku- dan kau- ditulis serangkai dengan kata yang mengikutinya, sedangkan -ku, -mu, dan -nya ditulis serangkai dengan kata yang mendahuluinya.",
+      "contoh_benar": [
+        "Rumah itu telah kujual.",
+        "Majalah ini boleh kaubaca.",
+        "Bukuku, bukumu, dan bukunya tersimpan di perpustakaan.",
+        "Rumahnya sedang diperbaiki."
+      ],
+      "contoh_salah": [
+        "telah ku jual",
+        "boleh kau baca",
+        "buku ku",
+        "rumah nya"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Hati-hati membedakan 'kau-' (bentuk terikat pasif/aktif) dengan kata ganti mandiri 'kau' (lihat EYD5-II-H-02) sebelum verba berimbuhan seperti 'kau mengurus'."
+    },
+    {
+      "id": "EYD5-II-H-02",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Ganti kau Mandiri",
+      "rujukan": "Bab II, Bagian H, Butir 2 (hlm. 34)",
+      "deskripsi": "Kata ganti kau yang bukan bentuk terikat ditulis terpisah dengan kata yang lain.",
+      "contoh_benar": [
+        "Aku ingin kau bersungguh-sungguh dengan apa yang kaukatakan.",
+        "Kau masih muda, Bung.",
+        "Sebaiknya kau mengurus adikmu saja."
+      ],
+      "contoh_salah": [
+        "kaubersungguh-sungguh",
+        "kaumasih muda"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Membutuhkan analisis struktur kalimat di Lapis 2."
+    },
+    {
+      "id": "EYD5-II-I-01",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Sandang si dan sang",
+      "rujukan": "Bab II, Bagian I, Butir 1 (hlm. 34)",
+      "deskripsi": "Kata si dan sang ditulis terpisah dari kata yang mengikutinya.",
+      "contoh_benar": [
+        "Surat itu dikembalikan kepada si pengirim.",
+        "Dalam cerita itu si Pitung berhasil menolong penduduk.",
+        "Ibu itu menghadiahi sang suami kemeja batik.",
+        "Harimau itu marah sekali kepada sang Kancil."
+      ],
+      "contoh_salah": [
+        "sipengirim",
+        "sangsuami"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Jangan salah menandai kata dasar yang kebetulan berawal 'si-' atau 'sang-' (mis. 'sifat', 'sanggar', 'sanggup', 'sikut')."
+    },
+    {
+      "id": "EYD5-II-I-02",
+      "kelompok": "B. Penulisan Kata",
+      "subkelompok": "Kata Sandang sang untuk Tuhan",
+      "rujukan": "Bab II, Bagian I, Butir 2 (hlm. 34)",
+      "deskripsi": "Kata sang ditulis dengan huruf awal kapital jika merupakan unsur nama Tuhan.",
+      "contoh_benar": [
+        "Kita harus berserah diri kepada Sang Pencipta.",
+        "Pura dibangun oleh umat Hindu untuk memuja Sang Hyang Widhi Wasa."
+      ],
+      "contoh_salah": [
+        "berserah diri kepada sang Pencipta"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Memerlukan konteks agar tidak mengapitalkan 'sang' yang merujuk manusia/hewan (mis. 'sang suami', 'sang Kancil')."
+    }
+  ]
+}

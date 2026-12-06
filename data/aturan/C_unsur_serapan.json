@@ -1,0 +1,2121 @@
+{
+  "metadata": {
+    "sumber": "SK Kepala Badan Pengembangan dan Pembinaan Bahasa No. 0424/I/BS.00.01/2022 tentang Ejaan Bahasa Indonesia yang Disempurnakan (EYD Edisi V, 16 Agustus 2022)",
+    "file_sumber": "docs/SK_EYD_Edisi_V_16082022.pdf",
+    "kelompok": "C. Penulisan Unsur Serapan",
+    "bab_eyd": "Bab IV",
+    "catatan_umum": "Mencakup Bab IV EYD Edisi V (hlm. 56-75): prinsip umum taraf integrasi (EYD5-IV-00), 95 kaidah Penulisan Unsur Serapan Umum (A.1-A.95), dan 4 kaidah Penulisan Unsur Serapan Khusus (B.1-B.4). Catatan penting: kaidah imbuhan/akhiran serapan (seperti -is, -isasi, -ik, -if, -al, -tas, -asi) tidak dirinci dalam Lampiran EYD V melainkan dirujuk ke Pedoman Umum Pembentukan Istilah (PUPI, hlm. 56)."
+  },
+  "aturan": [
+    {
+      "id": "EYD5-IV-00",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Prinsip Umum Taraf Integrasi",
+      "rujukan": "Bab IV, Pengantar (hlm. 56)",
+      "deskripsi": "Unsur serapan dibagi menjadi dua kelompok besar: (1) unsur bahasa sumber yang belum diserap ke dalam bahasa Indonesia (ditulis dan dilafalkan menurut cara asing, ditulis miring dalam kalimat) dan (2) unsur yang penulisan serta pelafalannya disesuaikan dengan kaidah bahasa Indonesia. Penyerapan memprioritaskan bentuk (huruf, gabungan huruf, imbuhan merujuk ke PUPI).",
+      "contoh_benar": [
+        "force majeure, de facto, de jure (kelompok pertama, belum diserap)",
+        "sistem, analisis, aktivitas (kelompok kedua, sudah diserap)"
+      ],
+      "contoh_salah": [
+        "force majeur",
+        "de fakto"
+      ],
+      "jenis_pemeriksaan": "konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "diimplementasikan_lapis_2",
+      "catatan": "Kaidah imbuhan/akhiran serapan (-is, -isasi, -ik, -if, -al, -tas, -asi) dirujuk ke Pedoman Umum Pembentukan Istilah (PUPI) dan tidak dirinci di teks SK EYD V; cek akhiran serapan dilakukan via kamus kata baku dan konteks Lapis 2."
+    },
+    {
+      "id": "EYD5-IV-A-01",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 1 (hlm. 56)",
+      "deskripsi": "Harakat fatah atau bunyi /a/ (Arab) yang dilafalkan pendek atau panjang menjadi a.",
+      "contoh_benar": [
+        "umrah",
+        "yatim",
+        "halal",
+        "rida"
+      ],
+      "contoh_salah": [
+        "umroh",
+        "ridho",
+        "halal -> khalal"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan populer (seperti rida vs ridho, umrah vs umroh) ditangani via kamus kata baku di Lapis 1."
+    },
+    {
+      "id": "EYD5-IV-A-02",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 2 (hlm. 57)",
+      "deskripsi": "Huruf 'ain (ع Arab) pada awal suku kata menjadi a, i, atau u.",
+      "contoh_benar": [
+        "ajaib",
+        "saadah",
+        "ilmu",
+        "kaidah",
+        "uzur",
+        "taun"
+      ],
+      "contoh_salah": [
+        "'ajaib",
+        "qaidah"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku Lapis 1 dan Lapis 2."
+    },
+    {
+      "id": "EYD5-IV-A-03",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 3 (hlm. 57)",
+      "deskripsi": "Huruf 'ain (ع Arab) pada akhir suku kata menjadi k.",
+      "contoh_benar": [
+        "iktikad",
+        "takrif",
+        "rukuk",
+        "simak"
+      ],
+      "contoh_salah": [
+        "i'tikad",
+        "ruku'"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pola apostrof sisa transliterasi pada kata baku tertentu dapat diperiksa lewat kamus."
+    },
+    {
+      "id": "EYD5-IV-A-04",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 4 (hlm. 57)",
+      "deskripsi": "Huruf hamzah (ء Arab) yang dibaca vokal menjadi a, i, atau u.",
+      "contoh_benar": [
+        "amar",
+        "masalah",
+        "isyarat",
+        "naib",
+        "ufuk",
+        "usul"
+      ],
+      "contoh_salah": [
+        "mas'alah",
+        "na'ib"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-05",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 5 (hlm. 57)",
+      "deskripsi": "Gabungan huruf aa (Belanda) menjadi a.",
+      "contoh_benar": [
+        "bal",
+        "oktaf",
+        "pal"
+      ],
+      "contoh_salah": [
+        "baal",
+        "octaaf"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kata asli Indonesia seperti 'saat', 'maaf', 'taat' tetap memakai 'aa'."
+    },
+    {
+      "id": "EYD5-IV-A-06",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 6 (hlm. 57)",
+      "deskripsi": "Gabungan huruf ae yang bervariasi dengan e menjadi e.",
+      "contoh_benar": [
+        "estetik",
+        "hemoglobin",
+        "paleografi"
+      ],
+      "contoh_salah": [
+        "aestetik",
+        "haemoglobin"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-07",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 7 (hlm. 58)",
+      "deskripsi": "Gabungan huruf ae yang tidak bervariasi dengan e tetap ae.",
+      "contoh_benar": [
+        "aerob",
+        "aerosol",
+        "taekwondo"
+      ],
+      "contoh_salah": [
+        "erob",
+        "tekwondo"
+      ],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi bentuk."
+    },
+    {
+      "id": "EYD5-IV-A-08",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 8 (hlm. 58)",
+      "deskripsi": "Gabungan huruf ai tetap ai.",
+      "contoh_benar": [
+        "detail",
+        "retail",
+        "trailer"
+      ],
+      "contoh_salah": [
+        "detil"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kesalahan umum 'detil' -> 'detail' ditangani kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-09",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 9 (hlm. 58)",
+      "deskripsi": "Gabungan huruf au tetap au.",
+      "contoh_benar": [
+        "aura",
+        "kaustik",
+        "hidraulik"
+      ],
+      "contoh_salah": [
+        "hidrolik"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bentuk serapan baku 'hidraulik'/'hidraulis' masuk kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-10",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 10 (hlm. 58)",
+      "deskripsi": "Gabungan huruf bl tetap bl.",
+      "contoh_benar": [
+        "bleganjur",
+        "bleketepe",
+        "blok"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi gugus konsonan bl."
+    },
+    {
+      "id": "EYD5-IV-A-11",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 11 (hlm. 58)",
+      "deskripsi": "Huruf c (Inggris) yang diikuti a, o, u, atau konsonan menjadi k.",
+      "contoh_benar": [
+        "kalomel",
+        "katalis",
+        "konstruksi",
+        "konsul",
+        "kubik",
+        "kursor",
+        "kluster",
+        "kristal"
+      ],
+      "contoh_salah": [
+        "calomel",
+        "katalog -> catalog",
+        "klaster -> cluster (dalam ragam Indonesia)"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kata serapan yang masih ditulis dengan c asing (atau tercampur) ditangani via kamus dan konteks Lapis 2."
+    },
+    {
+      "id": "EYD5-IV-A-12",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 12 (hlm. 59)",
+      "deskripsi": "Huruf c yang diikuti e, i, oe, atau y menjadi s.",
+      "contoh_benar": [
+        "sen",
+        "sentral",
+        "sirkulasi",
+        "sirkus",
+        "abiosen",
+        "selom",
+        "siber",
+        "silinder"
+      ],
+      "contoh_salah": [
+        "central",
+        "sirkulasi -> circulatie"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku dan konteks Lapis 2."
+    },
+    {
+      "id": "EYD5-IV-A-13",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 13 (hlm. 59)",
+      "deskripsi": "Gabungan huruf cc yang diikuti o, u, atau konsonan menjadi k.",
+      "contoh_benar": [
+        "akomodasi",
+        "akordeon",
+        "akulturasi",
+        "akumulasi",
+        "aklimatisasi",
+        "akreditasi"
+      ],
+      "contoh_salah": [
+        "akomodasi -> akkomodasi"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-14",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 14 (hlm. 59)",
+      "deskripsi": "Gabungan huruf cc yang diikuti e dan i menjadi ks.",
+      "contoh_benar": [
+        "aksen",
+        "aksesori",
+        "aksidental",
+        "vaksin"
+      ],
+      "contoh_salah": [
+        "accesori",
+        "asesoris"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan 'asesori'/'asesoris' -> 'aksesori' ditangani kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-15",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 15 (hlm. 59)",
+      "deskripsi": "Gabungan huruf cch menjadi k.",
+      "contoh_benar": [
+        "ekimosis",
+        "sakarin",
+        "zukini"
+      ],
+      "contoh_salah": [
+        "sakharin"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-16",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 16 (hlm. 59-60)",
+      "deskripsi": "Gabungan huruf ch yang diikuti a, o, atau konsonan menjadi k.",
+      "contoh_benar": [
+        "karisma",
+        "mekanik",
+        "kolera",
+        "korus",
+        "kromosom",
+        "teknik"
+      ],
+      "contoh_salah": [
+        "kharisma",
+        "tehnik",
+        "tekhnik"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kesalahan sangat umum seperti 'kharisma' dan 'tehnik' ditangani kamus Lapis 1."
+    },
+    {
+      "id": "EYD5-IV-A-17",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 17 (hlm. 60)",
+      "deskripsi": "Gabungan huruf ch yang dilafalkan /s/ atau /sy/ menjadi s.",
+      "contoh_benar": [
+        "atase",
+        "brosur",
+        "eselon"
+      ],
+      "contoh_salah": [
+        "brochur"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-18",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 18 (hlm. 60)",
+      "deskripsi": "Gabungan huruf ch yang dilafalkan /c/ menjadi c.",
+      "contoh_benar": [
+        "carter",
+        "kimci",
+        "moci"
+      ],
+      "contoh_salah": [
+        "charter (bila sudah diserap)",
+        "mochi (bila dipakai sebagai serapan Indonesia)"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "peringatan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bentuk asing utuh bergantung pada apakah penulis memakainya sebagai istilah asing miring atau serapan."
+    },
+    {
+      "id": "EYD5-IV-A-19",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 19 (hlm. 60)",
+      "deskripsi": "Gabungan huruf ck menjadi k.",
+      "contoh_benar": [
+        "cek",
+        "raket",
+        "tiket"
+      ],
+      "contoh_salah": [
+        "check (bila dimaksudkan serapan Indonesia)"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus dan konteks."
+    },
+    {
+      "id": "EYD5-IV-A-20",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 20 (hlm. 60)",
+      "deskripsi": "Gabungan huruf cr (Belanda, Inggris, Prancis) menjadi kr.",
+      "contoh_benar": [
+        "kreatif",
+        "kremasi",
+        "kresol",
+        "kritik",
+        "krep",
+        "kroisan"
+      ],
+      "contoh_salah": [
+        "kreatip",
+        "creatif"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-21",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 21 (hlm. 60-61)",
+      "deskripsi": "Gabungan huruf ct pada akhir kata menjadi k.",
+      "contoh_benar": [
+        "abstrak",
+        "kontak",
+        "kontrak"
+      ],
+      "contoh_salah": [
+        "abstark",
+        "abstrack"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-22",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 22 (hlm. 61)",
+      "deskripsi": "Huruf ç (Sanskerta) menjadi s.",
+      "contoh_benar": [
+        "sabda",
+        "sastra",
+        "rasi"
+      ],
+      "contoh_salah": [
+        "syabda"
+      ],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah serapan historis Sanskerta."
+    },
+    {
+      "id": "EYD5-IV-A-23",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 23 (hlm. 61)",
+      "deskripsi": "Huruf dal dan dad (د dan ض Arab) menjadi d.",
+      "contoh_benar": [
+        "dakwah",
+        "kaidah",
+        "daif",
+        "hadir"
+      ],
+      "contoh_salah": [
+        "dhoif",
+        "dlaif"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-24",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 24 (hlm. 61)",
+      "deskripsi": "Gabungan huruf dh menjadi d.",
+      "contoh_benar": [
+        "dandang",
+        "darma",
+        "dingklik"
+      ],
+      "contoh_salah": [
+        "dharma (di luar nama diri/lembaga)",
+        "dharmabakti"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Nama diri seperti 'Ramadhan' atau nama lembaga resmi yang memakai 'Dharma' tidak diubah otomatis."
+    },
+    {
+      "id": "EYD5-IV-A-25",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 25 (hlm. 61)",
+      "deskripsi": "Huruf e tetap e.",
+      "contoh_benar": [
+        "efek",
+        "regulasi",
+        "sintesis"
+      ],
+      "contoh_salah": [
+        "sintesa"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Bentuk salah umum seperti 'sintesa' -> 'sintesis', 'hipotesa' -> 'hipotesis' ditangani kamus."
+    },
+    {
+      "id": "EYD5-IV-A-26",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 26 (hlm. 61)",
+      "deskripsi": "Gabungan huruf ea yang dilafalkan /i/ menjadi i.",
+      "contoh_benar": [
+        "krim",
+        "gir",
+        "tim"
+      ],
+      "contoh_salah": [
+        "kream"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-27",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 27 (hlm. 61-62)",
+      "deskripsi": "Gabungan huruf ea yang dilafalkan bukan /i/ tetap ea.",
+      "contoh_benar": [
+        "alinea",
+        "pankreas",
+        "teater"
+      ],
+      "contoh_salah": [
+        "alenia"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kesalahan populer 'alenia' -> 'alinea' ditangani kamus Lapis 1."
+    },
+    {
+      "id": "EYD5-IV-A-28",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 28 (hlm. 62)",
+      "deskripsi": "Gabungan huruf ee menjadi e.",
+      "contoh_benar": [
+        "apotek",
+        "ide",
+        "nomine"
+      ],
+      "contoh_salah": [
+        "apotik"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan 'apotik' -> 'apotek' ditangani kamus Lapis 1."
+    },
+    {
+      "id": "EYD5-IV-A-29",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 29 (hlm. 62)",
+      "deskripsi": "Gabungan huruf ei tetap ei.",
+      "contoh_benar": [
+        "eidetik",
+        "meiosis",
+        "protein"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi bentuk."
+    },
+    {
+      "id": "EYD5-IV-A-30",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 30 (hlm. 62)",
+      "deskripsi": "Gabungan huruf eo tetap eo.",
+      "contoh_benar": [
+        "geometri",
+        "stereo",
+        "zeolit"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi bentuk."
+    },
+    {
+      "id": "EYD5-IV-A-31",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 31 (hlm. 62)",
+      "deskripsi": "Gabungan huruf eu tetap eu.",
+      "contoh_benar": [
+        "neutron",
+        "eugenol",
+        "europium"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi bentuk."
+    },
+    {
+      "id": "EYD5-IV-A-32",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 32 (hlm. 62)",
+      "deskripsi": "Gabungan huruf eu (Aceh, Sunda, Rejang) yang dilafalkan /ɘ/ tetap eu.",
+      "contoh_benar": [
+        "meunasah",
+        "keukeuh",
+        "sadeu"
+      ],
+      "contoh_salah": [
+        "kekeh (untuk makna 'bersikeras')"
+      ],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi serapan bahasa daerah."
+    },
+    {
+      "id": "EYD5-IV-A-33",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 33 (hlm. 62)",
+      "deskripsi": "Huruf fa (ف Arab) menjadi f.",
+      "contoh_benar": [
+        "afdal",
+        "arif",
+        "fasih"
+      ],
+      "contoh_salah": [
+        "afdol",
+        "pasih"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan populer seperti 'afdol' -> 'afdal' ditangani kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-34",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 34 (hlm. 63)",
+      "deskripsi": "Huruf f tetap f.",
+      "contoh_benar": [
+        "faktor",
+        "fanatik",
+        "fosil"
+      ],
+      "contoh_salah": [
+        "paktor",
+        "aktip",
+        "kreatip",
+        "pasip"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Penggantian f menjadi p (mis. aktip, kreatip, pasip, efektip, nopember) ditangani via kamus Lapis 1."
+    },
+    {
+      "id": "EYD5-IV-A-35",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 35 (hlm. 63)",
+      "deskripsi": "Gabungan huruf gh menjadi g.",
+      "contoh_benar": [
+        "lagu",
+        "sorgum",
+        "spageti"
+      ],
+      "contoh_salah": [
+        "spaghetti"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-36",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 36 (hlm. 63)",
+      "deskripsi": "Huruf gain (غ Arab) menjadi g.",
+      "contoh_benar": [
+        "gibah",
+        "magfirah",
+        "magrib"
+      ],
+      "contoh_salah": [
+        "ghibah",
+        "maghrib"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan seperti 'ghibah' -> 'gibah', 'maghrib' -> 'magrib', 'ghaib' -> 'gaib' masuk kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-37",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 37 (hlm. 63)",
+      "deskripsi": "Huruf ha dan ha (ح dan ه Arab) menjadi h.",
+      "contoh_benar": [
+        "hakim",
+        "islah",
+        "hawa",
+        "saham"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah padanan huruf Arab ke Latin."
+    },
+    {
+      "id": "EYD5-IV-A-38",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 38 (hlm. 63)",
+      "deskripsi": "Huruf hamzah (ء Arab) pada tengah kata menjadi k.",
+      "contoh_benar": [
+        "makmum",
+        "mukmin",
+        "takwil"
+      ],
+      "contoh_salah": [
+        "ma'mum",
+        "mu'min"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-39",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 39 (hlm. 63)",
+      "deskripsi": "Huruf hamzah (ء Arab) pada akhir kata dihilangkan.",
+      "contoh_benar": [
+        "imla",
+        "munsyi",
+        "wudu"
+      ],
+      "contoh_salah": [
+        "wudhu",
+        "imla'"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-40",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 40 (hlm. 64)",
+      "deskripsi": "Harakat kasrah atau bunyi /i/ (Arab) yang dilafalkan pendek atau panjang menjadi i.",
+      "contoh_benar": [
+        "iktikaf",
+        "kiamat",
+        "nasihat",
+        "sahih"
+      ],
+      "contoh_salah": [
+        "nasehat",
+        "i'tikaf",
+        "shohih"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan seperti 'nasehat' -> 'nasihat', 'hakikat' vs 'hakekat' ditangani kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-41",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 41 (hlm. 64)",
+      "deskripsi": "Huruf i pada awal suku kata dan diikuti a atau o tetap i.",
+      "contoh_benar": [
+        "iambus",
+        "ion",
+        "iota"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi bentuk."
+    },
+    {
+      "id": "EYD5-IV-A-42",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 42 (hlm. 64)",
+      "deskripsi": "Gabungan huruf ie (Belanda) yang dilafalkan /i/ menjadi i.",
+      "contoh_benar": [
+        "favorit",
+        "politik",
+        "rim"
+      ],
+      "contoh_salah": [
+        "riem"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-43",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 43 (hlm. 64)",
+      "deskripsi": "Gabungan huruf ie (Latin) tetap ie.",
+      "contoh_benar": [
+        "karies",
+        "spesies",
+        "varietas"
+      ],
+      "contoh_salah": [
+        "spesis"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-44",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 44 (hlm. 64)",
+      "deskripsi": "Huruf jim (ج Arab) menjadi j.",
+      "contoh_benar": [
+        "hijab",
+        "ijazah",
+        "juz"
+      ],
+      "contoh_salah": [
+        "ijasah"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kesalahan populer 'ijasah' -> 'ijazah' ditangani kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-45",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 45 (hlm. 64)",
+      "deskripsi": "Huruf kha (خ Arab) menjadi kh.",
+      "contoh_benar": [
+        "khusus",
+        "makhluk",
+        "tarikh"
+      ],
+      "contoh_salah": [
+        "kusus",
+        "mahluk"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan seperti 'mahluk' -> 'makhluk', 'ahli' vs 'akhlak'/'ahlak' ditangani kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-46",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 46 (hlm. 65)",
+      "deskripsi": "Gabungan huruf kl tetap kl.",
+      "contoh_benar": [
+        "klem",
+        "klenik",
+        "klinik"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi gugus konsonan kl."
+    },
+    {
+      "id": "EYD5-IV-A-47",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 47 (hlm. 65)",
+      "deskripsi": "Gabungan huruf kr tetap kr.",
+      "contoh_benar": [
+        "krans",
+        "kri",
+        "krida"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi gugus konsonan kr."
+    },
+    {
+      "id": "EYD5-IV-A-48",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 48 (hlm. 65)",
+      "deskripsi": "Huruf n (Jepang, Cina) di depan p menjadi m.",
+      "contoh_benar": [
+        "kempo",
+        "lumpia",
+        "tempura"
+      ],
+      "contoh_salah": [
+        "kenpo",
+        "lunpia",
+        "tenpura"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-49",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 49 (hlm. 65)",
+      "deskripsi": "Gabungan huruf ng tetap ng.",
+      "contoh_benar": [
+        "kontingen",
+        "kongres",
+        "linguistik"
+      ],
+      "contoh_salah": [
+        "konggres"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan 'konggres' -> 'kongres' masuk kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-50",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 50 (hlm. 65)",
+      "deskripsi": "Gabungan huruf oe (oi Yunani) menjadi e.",
+      "contoh_benar": [
+        "ameba",
+        "fetus",
+        "estrogen"
+      ],
+      "contoh_salah": [
+        "amoeba"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-51",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 51 (hlm. 65)",
+      "deskripsi": "Gabungan huruf oi (Belanda, Inggris, Prancis) tetap oi.",
+      "contoh_benar": [
+        "kroisan",
+        "poin",
+        "reservoir"
+      ],
+      "contoh_salah": [
+        "reserver -> reservoir"
+      ],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi bentuk."
+    },
+    {
+      "id": "EYD5-IV-A-52",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 52 (hlm. 66)",
+      "deskripsi": "Gabungan huruf oo (Belanda) menjadi o.",
+      "contoh_benar": [
+        "astrolog",
+        "bioskop",
+        "provos"
+      ],
+      "contoh_salah": [
+        "bioskup"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-53",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 53 (hlm. 66)",
+      "deskripsi": "Gabungan huruf oo yang dilafalkan /u/ menjadi u.",
+      "contoh_benar": [
+        "kartun",
+        "pul",
+        "pruf"
+      ],
+      "contoh_salah": [
+        "cartoon (bila dimaksudkan serapan Indonesia)"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus dan konteks."
+    },
+    {
+      "id": "EYD5-IV-A-54",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 54 (hlm. 66)",
+      "deskripsi": "Gabungan huruf oo (vokal ganda) tetap oo.",
+      "contoh_benar": [
+        "kamomoose",
+        "noosfer",
+        "zoologi"
+      ],
+      "contoh_salah": [
+        "zologi"
+      ],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi vokal ganda oo."
+    },
+    {
+      "id": "EYD5-IV-A-55",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 55 (hlm. 66)",
+      "deskripsi": "Gabungan huruf ou yang dilafalkan /u/ menjadi u.",
+      "contoh_benar": [
+        "kontur",
+        "kupon",
+        "suvenir"
+      ],
+      "contoh_salah": [
+        "souvenir"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan 'souvenir' -> 'suvenir' ditangani kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-56",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 56 (hlm. 66)",
+      "deskripsi": "Gabungan huruf ou yang dilafalkan bukan /u/ tetap ou.",
+      "contoh_benar": [
+        "koulrofobia",
+        "mondou",
+        "voucer"
+      ],
+      "contoh_salah": [
+        "voucher"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan 'voucher' -> 'voucer' (bila dalam konteks Indonesia tanpa miring) masuk kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-57",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 57 (hlm. 66)",
+      "deskripsi": "Gabungan huruf ph menjadi f.",
+      "contoh_benar": [
+        "mikrofon",
+        "fase",
+        "spektograf"
+      ],
+      "contoh_salah": [
+        "phase",
+        "mikrophone",
+        "photo"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku (mis. 'phase' -> 'fase', 'photo' -> 'foto', 'telephon' -> 'telepon')."
+    },
+    {
+      "id": "EYD5-IV-A-58",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 58 (hlm. 67)",
+      "deskripsi": "Gabungan huruf pl tetap pl.",
+      "contoh_benar": [
+        "amplang",
+        "implan",
+        "pleno"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi gugus pl."
+    },
+    {
+      "id": "EYD5-IV-A-59",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 59 (hlm. 67)",
+      "deskripsi": "Gabungan huruf pr tetap pr.",
+      "contoh_benar": [
+        "apron",
+        "praja",
+        "produk"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi gugus pr."
+    },
+    {
+      "id": "EYD5-IV-A-60",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 60 (hlm. 67)",
+      "deskripsi": "Gabungan huruf ps tetap ps.",
+      "contoh_benar": [
+        "pseudonim",
+        "psikiatri",
+        "psikosomatik"
+      ],
+      "contoh_salah": [
+        "sikologi"
+      ],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi gugus ps."
+    },
+    {
+      "id": "EYD5-IV-A-61",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 61 (hlm. 67)",
+      "deskripsi": "Gabungan huruf pt tetap pt.",
+      "contoh_benar": [
+        "pterodaktil",
+        "pteropoda",
+        "ptialin"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi gugus pt."
+    },
+    {
+      "id": "EYD5-IV-A-62",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 62 (hlm. 67)",
+      "deskripsi": "Huruf q menjadi k.",
+      "contoh_benar": [
+        "akuarium",
+        "ekuador",
+        "ekuivalen",
+        "frekuensi"
+      ],
+      "contoh_salah": [
+        "aquarium",
+        "frekwensi",
+        "kwantitas",
+        "kwalitas"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "PDF hlm. 67 mencontohkan 'ekuador -> ekuator'. Pasangan populer (kwalitas/kualitas, kwantitas/kuantitas, frekwensi/frekuensi) ditangani kamus Lapis 1."
+    },
+    {
+      "id": "EYD5-IV-A-63",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 63 (hlm. 67)",
+      "deskripsi": "Huruf qaf (ق Arab) menjadi k.",
+      "contoh_benar": [
+        "makam",
+        "mutlak",
+        "kurun"
+      ],
+      "contoh_salah": [
+        "maqm",
+        "mutlaq"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku (mis. hakikat bukan haqiqat, mutlak bukan mutlaq)."
+    },
+    {
+      "id": "EYD5-IV-A-64",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 64 (hlm. 68)",
+      "deskripsi": "Gabungan huruf rh menjadi r.",
+      "contoh_benar": [
+        "resus",
+        "rinoskop",
+        "rombus"
+      ],
+      "contoh_salah": [
+        "rhesus (bila serapan umum)"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku (mis. ritme bukan rhitme)."
+    },
+    {
+      "id": "EYD5-IV-A-65",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 65 (hlm. 68)",
+      "deskripsi": "Huruf śa, sin, dan ṣad (ث, س, dan ص Arab) menjadi s.",
+      "contoh_benar": [
+        "asiri",
+        "waris",
+        "asas",
+        "silsilah",
+        "khusus",
+        "sah"
+      ],
+      "contoh_salah": [
+        "azas",
+        "syah"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan populer seperti 'azas' -> 'asas' masuk kamus Lapis 1."
+    },
+    {
+      "id": "EYD5-IV-A-66",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 66 (hlm. 68)",
+      "deskripsi": "Huruf syin (ش Arab) menjadi sy.",
+      "contoh_benar": [
+        "arasy",
+        "asyik",
+        "syukur"
+      ],
+      "contoh_salah": [
+        "asik",
+        "sukur"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Waspadai 'asik' yang kadang dipakai dalam ragam percakapan santai."
+    },
+    {
+      "id": "EYD5-IV-A-67",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 67 (hlm. 68)",
+      "deskripsi": "Gabungan huruf sc yang diikuti a, o, u, atau konsonan menjadi sk.",
+      "contoh_benar": [
+        "skalop",
+        "skandium",
+        "skor",
+        "skotopia",
+        "skuba",
+        "skutela",
+        "sklerosis",
+        "manuskrip"
+      ],
+      "contoh_salah": [
+        "score (bila serapan)",
+        "manuscript"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-68",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 68 (hlm. 68-69)",
+      "deskripsi": "Gabungan huruf sc yang diikuti e, i, atau y menjadi s.",
+      "contoh_benar": [
+        "adolesens",
+        "luminesens",
+        "osilator",
+        "sintilasi",
+        "hiosiamina",
+        "sifistoma"
+      ],
+      "contoh_salah": [
+        "oskilator"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-69",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 69 (hlm. 69)",
+      "deskripsi": "Gabungan huruf sch yang diikuti vokal menjadi sk.",
+      "contoh_benar": [
+        "skema",
+        "skizofrenia",
+        "skolastik"
+      ],
+      "contoh_salah": [
+        "shema",
+        "schizophrenia"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-70",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 70 (hlm. 69)",
+      "deskripsi": "Gabungan huruf sr tetap sr.",
+      "contoh_benar": [
+        "asrar",
+        "asri",
+        "srisip"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi gugus sr."
+    },
+    {
+      "id": "EYD5-IV-A-71",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 71 (hlm. 69)",
+      "deskripsi": "Huruf t yang diikuti i dan dilafalkan /s/ menjadi s.",
+      "contoh_benar": [
+        "garansi",
+        "pasien",
+        "polisi"
+      ],
+      "contoh_salah": [
+        "garantie",
+        "pasient"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-72",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 72 (hlm. 69)",
+      "deskripsi": "Huruf ta (ط Arab) menjadi t.",
+      "contoh_benar": [
+        "mutlak",
+        "syarat",
+        "tabib"
+      ],
+      "contoh_salah": [
+        "thabib"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-73",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 73 (hlm. 69)",
+      "deskripsi": "Gabungan huruf th menjadi t.",
+      "contoh_benar": [
+        "batok",
+        "metode",
+        "tesis"
+      ],
+      "contoh_salah": [
+        "methode",
+        "metoda",
+        "thesis"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan seperti 'methode'/'metoda' -> 'metode', 'apotik' -> 'apotek' ditangani kamus Lapis 1."
+    },
+    {
+      "id": "EYD5-IV-A-74",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 74 (hlm. 70)",
+      "deskripsi": "Gabungan huruf tr tetap tr.",
+      "contoh_benar": [
+        "putren",
+        "transfer",
+        "matra"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi gugus tr."
+    },
+    {
+      "id": "EYD5-IV-A-75",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 75 (hlm. 70)",
+      "deskripsi": "Gabungan huruf ts (Jepang) tetap ts.",
+      "contoh_benar": [
+        "jujitsu",
+        "mocitsuki",
+        "tsunami"
+      ],
+      "contoh_salah": [
+        "suniami"
+      ],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi gugus ts."
+    },
+    {
+      "id": "EYD5-IV-A-76",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 76 (hlm. 70)",
+      "deskripsi": "Huruf u tetap u.",
+      "contoh_benar": [
+        "bus",
+        "modus",
+        "unit"
+      ],
+      "contoh_salah": [
+        "bis (untuk kendaraan umum)"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus dan konteks (mis. 'bis' bisa berarti ulangan/tambahan)."
+    },
+    {
+      "id": "EYD5-IV-A-77",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 77 (hlm. 70)",
+      "deskripsi": "Harakat damah atau bunyi /u/ (Arab) yang dilafalkan pendek atau panjang menjadi u.",
+      "contoh_benar": [
+        "mubah",
+        "ufuk",
+        "mafhum",
+        "kamus"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah padanan bunyi /u/ Arab."
+    },
+    {
+      "id": "EYD5-IV-A-78",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 78 (hlm. 70)",
+      "deskripsi": "Gabungan huruf ua tetap ua.",
+      "contoh_benar": [
+        "akuarium",
+        "dualisme",
+        "ekuator"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi vokal ua."
+    },
+    {
+      "id": "EYD5-IV-A-79",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 79 (hlm. 70)",
+      "deskripsi": "Gabungan huruf ue tetap ue.",
+      "contoh_benar": [
+        "konsekuen",
+        "duet",
+        "frekuensi"
+      ],
+      "contoh_salah": [
+        "konsekwen",
+        "frekwensi"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan seperti 'konsekwen' -> 'konsekuen', 'frekwensi' -> 'frekuensi' masuk kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-80",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 80 (hlm. 71)",
+      "deskripsi": "Gabungan huruf ui tetap ui.",
+      "contoh_benar": [
+        "konduite",
+        "ekuinoks",
+        "ekuivalen"
+      ],
+      "contoh_salah": [
+        "ekwivalen"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-81",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 81 (hlm. 71)",
+      "deskripsi": "Gabungan huruf uo tetap uo.",
+      "contoh_benar": [
+        "duodenum",
+        "fluoresens",
+        "kuota"
+      ],
+      "contoh_salah": [
+        "kwota"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-82",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 82 (hlm. 71)",
+      "deskripsi": "Gabungan huruf uu menjadi u.",
+      "contoh_benar": [
+        "lektur",
+        "prematur",
+        "vakum"
+      ],
+      "contoh_salah": [
+        "vacum",
+        "vacuum (bila serapan)"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-83",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 83 (hlm. 71)",
+      "deskripsi": "Huruf v tetap v.",
+      "contoh_benar": [
+        "evakuasi",
+        "visi",
+        "vitamin"
+      ],
+      "contoh_salah": [
+        "aktivitas -> aktifitas",
+        "inovasi -> inopasi",
+        "motivasi -> motifasi"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kesalahan sangat sering seperti 'aktifitas', 'efektifitas', 'produktivitas -> produktifitas', 'universitas -> unipersitas', 'november -> nopember' ditangani kamus Lapis 1."
+    },
+    {
+      "id": "EYD5-IV-A-84",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 84 (hlm. 71)",
+      "deskripsi": "Huruf wau (و Arab) yang tidak terletak pada akhir kata tetap w.",
+      "contoh_benar": [
+        "jadwal",
+        "takwa",
+        "wujud"
+      ],
+      "contoh_salah": [
+        "jadual",
+        "taqwa"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan 'jadual' -> 'jadwal' dan 'taqwa' -> 'takwa' masuk kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-85",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 85 (hlm. 71)",
+      "deskripsi": "Huruf wau (و Arab) yang terdiri atas dua konsonan dan didahului u dihilangkan.",
+      "contoh_benar": [
+        "nubuat",
+        "kuat",
+        "ukhuah"
+      ],
+      "contoh_salah": [
+        "ukhuwah",
+        "nubuwwah"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-86",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 86 (hlm. 72)",
+      "deskripsi": "Huruf x pada awal suku kata tetap x.",
+      "contoh_benar": [
+        "makroxenoglosofobia",
+        "xenon",
+        "xilofon"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi huruf x di awal suku kata."
+    },
+    {
+      "id": "EYD5-IV-A-87",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 87 (hlm. 72)",
+      "deskripsi": "Huruf x pada tengah kata atau akhir suku kata menjadi ks.",
+      "contoh_benar": [
+        "eksekutif",
+        "taksi",
+        "kompleks",
+        "lateks"
+      ],
+      "contoh_salah": [
+        "komplek",
+        "eksekutip"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan seperti 'komplek' -> 'kompleks' (selain kata 'komplek perumahan' yang di KBBI juga merujuk 'kompleks'), 'eksekutip' -> 'eksekutif' masuk kamus."
+    },
+    {
+      "id": "EYD5-IV-A-88",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 88 (hlm. 72)",
+      "deskripsi": "Gabungan huruf xc yang diikuti e atau i menjadi ks.",
+      "contoh_benar": [
+        "eksepsi",
+        "ekses",
+        "eksisi",
+        "eksitasi"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-89",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 89 (hlm. 72)",
+      "deskripsi": "Gabungan huruf xc yang diikuti a, o, u, atau konsonan menjadi ksk.",
+      "contoh_benar": [
+        "ekskalasi",
+        "ekskavasi",
+        "ekskomunikasi",
+        "ekskursi",
+        "eksklusif",
+        "ekskresi"
+      ],
+      "contoh_salah": [
+        "ekslusif",
+        "esklusif"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kesalahan populer 'ekslusif'/'esklusif' -> 'eksklusif' ditangani kamus Lapis 1."
+    },
+    {
+      "id": "EYD5-IV-A-90",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 90 (hlm. 72)",
+      "deskripsi": "Huruf y yang dilafalkan /y/ tetap y.",
+      "contoh_benar": [
+        "yakitori",
+        "yoga",
+        "yuan"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah retensi y."
+    },
+    {
+      "id": "EYD5-IV-A-91",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 91 (hlm. 73)",
+      "deskripsi": "Huruf y yang dilafalkan /ai/ atau /i/ menjadi i.",
+      "contoh_benar": [
+        "siber",
+        "psikodrama",
+        "dinamo",
+        "itrium"
+      ],
+      "contoh_salah": [
+        "systim",
+        "sistim",
+        "obyek",
+        "subyek",
+        "analisa -> analisis"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan umum (sistim->sistem, obyek->objek, subyek->subjek, proyek/proyek tetap proyek sesuai B.4) ditangani kamus Lapis 1."
+    },
+    {
+      "id": "EYD5-IV-A-92",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 92 (hlm. 73)",
+      "deskripsi": "Huruf ya (ي Arab) pada awal suku kata menjadi y.",
+      "contoh_benar": [
+        "hidayah",
+        "yakni",
+        "yakin"
+      ],
+      "contoh_salah": [],
+      "jenis_pemeriksaan": "referensi",
+      "tingkat_keparahan": "saran",
+      "cakupan_otomatis": "belum_otomatis",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kaidah padanan huruf ya."
+    },
+    {
+      "id": "EYD5-IV-A-93",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 93 (hlm. 73)",
+      "deskripsi": "Huruf ya (ي Arab) yang didahului i dihilangkan.",
+      "contoh_benar": [
+        "khianat",
+        "kias",
+        "ziarah"
+      ],
+      "contoh_salah": [
+        "khiyanat",
+        "qiyas"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-94",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 94 (hlm. 73)",
+      "deskripsi": "Huruf z tetap z.",
+      "contoh_benar": [
+        "zenit",
+        "zodiak",
+        "zigot"
+      ],
+      "contoh_salah": [
+        "jinah -> zina"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-A-95",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Umum",
+      "rujukan": "Bab IV, Bagian A, Butir 95 (hlm. 73)",
+      "deskripsi": "Huruf zai, zal, dan za (ز, ذ, dan ظ Arab) menjadi z.",
+      "contoh_benar": [
+        "zaman",
+        "zuhud",
+        "ustaz",
+        "zat",
+        "hafiz",
+        "zalim"
+      ],
+      "contoh_salah": [
+        "jaman",
+        "ijin",
+        "ustadz",
+        "dzalim",
+        "dzat"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan sangat populer (jaman->zaman, ijin->izin, ustadz->ustaz, dzalim->zalim) ditangani kamus Lapis 1."
+    },
+    {
+      "id": "EYD5-IV-B-01",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Khusus",
+      "rujukan": "Bab IV, Bagian B, Butir 1 (hlm. 74)",
+      "deskripsi": "Deret konsonan pada akhir kata bahasa Arab disisipi vokal yang sama dengan vokal sebelumnya (/a/, /i/, atau /u/) di antara deret konsonan tersebut.",
+      "contoh_benar": [
+        "akad",
+        "fajar",
+        "jilid",
+        "milik",
+        "syukur",
+        "umur"
+      ],
+      "contoh_salah": [
+        "akd",
+        "fajr",
+        "syukr"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-B-02",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Khusus",
+      "rujukan": "Bab IV, Bagian B, Butir 2 (hlm. 74)",
+      "deskripsi": "Deret konsonan pada akhir kata bahasa Arab dapat ditambah vokal /u/.",
+      "contoh_benar": [
+        "fardu",
+        "salju",
+        "waktu"
+      ],
+      "contoh_salah": [
+        "fardhu",
+        "waqtu"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Cek via kamus kata baku."
+    },
+    {
+      "id": "EYD5-IV-B-03",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Khusus",
+      "rujukan": "Bab IV, Bagian B, Butir 3 (hlm. 74-75)",
+      "deskripsi": "Konsonan ganda diserap menjadi konsonan tunggal, kecuali jika menimbulkan ketaksaan atau konotasi negatif (manna, massa, teller).",
+      "contoh_benar": [
+        "aki",
+        "balet",
+        "komisi",
+        "efek",
+        "espreso",
+        "kafah",
+        "piza",
+        "tafakur",
+        "tamat",
+        "umat",
+        "manna",
+        "massa",
+        "teller"
+      ],
+      "contoh_salah": [
+        "ummat",
+        "kaffah",
+        "tammat",
+        "pizza (bila serapan Indonesia)",
+        "masa (bila bermakna 'jumlah besar/kerumunan')"
+      ],
+      "jenis_pemeriksaan": "pasti_dan_konteks",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Pasangan jelas seperti 'ummat'->'umat' masuk kamus; pasangan pembeda makna 'massa' vs 'masa' membutuhkan konteks Lapis 2."
+    },
+    {
+      "id": "EYD5-IV-B-04",
+      "kelompok": "C. Penulisan Unsur Serapan",
+      "subkelompok": "Unsur Serapan Khusus",
+      "rujukan": "Bab IV, Bagian B, Butir 4 (hlm. 75)",
+      "deskripsi": "Unsur serapan yang sudah lazim digunakan dan tidak sesuai dengan kaidah umum penulisan unsur serapan tidak diubah: alamat, bengkel, dongkrak, faedah, heran, kabar, Kamis, khotbah, koperasi, lafal, lahir, majedub, majelis, majemuk, majenun, makalah, medan, nalar, napas, paham, perlu, pikir, populer, proyek, Rabu, sahabat, sehat, Selasa, Senin, setan, sirsak, soal, syahadat, telepon, terjemah, trayek.",
+      "contoh_benar": [
+        "alamat",
+        "faedah",
+        "kabar",
+        "khotbah",
+        "majelis",
+        "napas",
+        "paham",
+        "pikir",
+        "populer",
+        "proyek",
+        "telepon",
+        "terjemah"
+      ],
+      "contoh_salah": [
+        "nafas",
+        "faham",
+        "fikir",
+        "khutbah",
+        "telpon",
+        "projek"
+      ],
+      "jenis_pemeriksaan": "pasti",
+      "tingkat_keparahan": "kesalahan",
+      "cakupan_otomatis": "sebagian",
+      "status_implementasi": "belum_diimplementasikan",
+      "catatan": "Kesalahan populer seperti 'nafas'->'napas', 'faham'->'paham', 'fikir'->'pikir', 'khutbah'->'khotbah' wajib dimasukkan dalam kamus Lapis 1."
+    }
+  ]
+}
